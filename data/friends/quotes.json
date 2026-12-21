@@ -1,0 +1,578 @@
+[
+  {
+    "id": "rachel-01",
+    "quote": "It's like all my life everyone has always told me, 'You're a shoe!'",
+    "speaker": "rachel",
+    "season": 1,
+    "difficulty": "easy",
+    "context": "Direkt in der Pilotfolge nach der geplatzten Hochzeit und dem spontanen Neustart in New York."
+  },
+  {
+    "id": "rachel-02",
+    "quote": "No uterus, no opinion!",
+    "speaker": "rachel",
+    "season": 8,
+    "difficulty": "easy",
+    "context": "Klare Ansage, als bei Schwangerschaftsbeschwerden zu viel ungefragter Rat von der Männerseite kommt."
+  },
+  {
+    "id": "rachel-03",
+    "quote": "Isn't that just kick-you-in-the-crotch, spit-on-your-neck fantastic?",
+    "speaker": "rachel",
+    "season": 2,
+    "difficulty": "easy",
+    "context": "Sarkastischer Jubel über die Nachricht, dass ein neues Pärchen zusammen eine Katze adoptiert."
+  },
+  {
+    "id": "rachel-04",
+    "quote": "I got off the plane.",
+    "speaker": "rachel",
+    "season": 10,
+    "difficulty": "easy",
+    "context": "Einer der emotionalsten Sätze überhaupt im großen Serienfinale."
+  },
+  {
+    "id": "rachel-05",
+    "quote": "How do you expect me to grow if you won't let me blow?",
+    "speaker": "rachel",
+    "season": 1,
+    "difficulty": "medium",
+    "context": "Während einer erstaunlich ernst genommenen Pokerrunde gegen die Jungs."
+  },
+  {
+    "id": "rachel-06",
+    "quote": "Oh, I'm sorry. Did my back hurt your knife?",
+    "speaker": "rachel",
+    "season": 2,
+    "difficulty": "medium",
+    "context": "Eiskalte Antwort an eine alte Freundin, die auf der Verlobungsfeier etwas Unschönes ausplaudert."
+  },
+  {
+    "id": "rachel-07",
+    "quote": "He's so pretty I want to cry.",
+    "speaker": "rachel",
+    "season": 7,
+    "difficulty": "medium",
+    "context": "Beim ersten Schwärmen für einen brandneuen, sehr attraktiven Assistenten im Modebüro."
+  },
+  {
+    "id": "rachel-08",
+    "quote": "It tastes like feet!",
+    "speaker": "rachel",
+    "season": 6,
+    "difficulty": "medium",
+    "context": "Das vernichtende Urteil über ein etwas zu kreatives Thanksgiving-Dessert."
+  },
+  {
+    "id": "rachel-09",
+    "quote": "I'm gonna go get one of those job things.",
+    "speaker": "rachel",
+    "season": 1,
+    "difficulty": "hard",
+    "context": "Kurz nachdem alle Kreditkarten feierlich in Stücke geschnitten wurden."
+  },
+  {
+    "id": "rachel-10",
+    "quote": "Well, maybe I don't need your money! Wait, wait, I said maybe!",
+    "speaker": "rachel",
+    "season": 1,
+    "difficulty": "hard",
+    "context": "Panisches Zurückrudern am Telefon während eines hitzigen Gesprächs mit dem Vater."
+  },
+  {
+    "id": "rachel-11",
+    "quote": "That's not even a word!",
+    "speaker": "rachel",
+    "season": 4,
+    "difficulty": "hard",
+    "context": "Verzweifelter Aufschrei mitten in einem berüchtigten Apartment-Quiz."
+  },
+  {
+    "id": "rachel-12",
+    "quote": "I'm not even a waitress anymore — wait, why am I still carrying this tray?",
+    "speaker": "rachel",
+    "season": 3,
+    "difficulty": "hard",
+    "context": "Aus der Zeit des Abschieds vom Kaffeehaus-Job — ein typischer Central-Perk-Moment."
+  },
+  {
+    "id": "monica-01",
+    "quote": "Welcome to the real world. It sucks. You're gonna love it!",
+    "speaker": "monica",
+    "season": 1,
+    "difficulty": "easy",
+    "context": "Aufmunternde Umarmung direkt in der Pilotfolge nach dem Abschied von den Kreditkarten."
+  },
+  {
+    "id": "monica-02",
+    "quote": "I KNOW!",
+    "speaker": "monica",
+    "season": 4,
+    "difficulty": "easy",
+    "context": "Ein lautstarkes Markenzeichen, das in unzähligen Folgen durch das Apartment hallt."
+  },
+  {
+    "id": "monica-03",
+    "quote": "Seven! Seven! Seven! Seven!",
+    "speaker": "monica",
+    "season": 4,
+    "difficulty": "easy",
+    "context": "Unvergessliche Aufzählung der wichtigsten Zahlen auf einer kleinen Skizze."
+  },
+  {
+    "id": "monica-04",
+    "quote": "Rules are good! Rules help control the fun!",
+    "speaker": "monica",
+    "season": 2,
+    "difficulty": "easy",
+    "context": "Voller Überzeugung, als der Rest der Truppe über zu strenge Spiel- und Hausregeln stöhnt."
+  },
+  {
+    "id": "monica-05",
+    "quote": "I'm breezy!",
+    "speaker": "monica",
+    "season": 2,
+    "difficulty": "medium",
+    "context": "Verkrampfter Versuch, beim Hinterlassen einer Mailbox-Nachricht ganz locker zu klingen."
+  },
+  {
+    "id": "monica-06",
+    "quote": "If I'm harsh with you, it's only because you're doing it wrong.",
+    "speaker": "monica",
+    "season": 7,
+    "difficulty": "medium",
+    "context": "Komplett ernst gemeintes Kompliment bei der Organisation einer Feier."
+  },
+  {
+    "id": "monica-07",
+    "quote": "I've got eleven categories of towels!",
+    "speaker": "monica",
+    "season": 4,
+    "difficulty": "medium",
+    "context": "Stolzer Beweis für perfekte Ordnung — von „everyday use“ bis „fancy guest“."
+  },
+  {
+    "id": "monica-08",
+    "quote": "What? I'm not allowed to want things? Fine, I'm loud!",
+    "speaker": "monica",
+    "season": 10,
+    "difficulty": "medium",
+    "context": "Leidenschaftliche Verteidigung der eigenen, eher direkten Art."
+  },
+  {
+    "id": "monica-09",
+    "quote": "Why is your family Scottish?",
+    "speaker": "monica",
+    "season": 7,
+    "difficulty": "hard",
+    "context": "Völlig überforderte Frage bei der Hochzeitsplanung rund um Dudelsäcke."
+  },
+  {
+    "id": "monica-10",
+    "quote": "You can't beat me! I'm the hostess!",
+    "speaker": "monica",
+    "season": 4,
+    "difficulty": "hard",
+    "context": "Ehrgeiziger Ausbruch mitten in einem Spielabend im eigenen Wohnzimmer."
+  },
+  {
+    "id": "monica-11",
+    "quote": "Wait, I'm getting married! I don't want to talk about my cousin's bad hair!",
+    "speaker": "monica",
+    "season": 7,
+    "difficulty": "hard",
+    "context": "Typische Stresswelle kurz vor dem großen Hochzeitstag."
+  },
+  {
+    "id": "monica-12",
+    "quote": "Fine! Judge all you want, but married a lesbian, left a man at the altar, fell in love with a gay ice dancer, threw a girl's wooden leg in a fire, live in a box!",
+    "speaker": "monica",
+    "season": 4,
+    "difficulty": "hard",
+    "context": "Wütendes Gegenfeuer, als die ganze Freundesgruppe ein persönliches Geheimnis belächelt."
+  },
+  {
+    "id": "phoebe-01",
+    "quote": "Smelly cat, smelly cat, what are they feeding you?",
+    "speaker": "phoebe",
+    "season": 2,
+    "difficulty": "easy",
+    "context": "Der wohl berühmteste Gitarren-Hit aus dem Central Perk."
+  },
+  {
+    "id": "phoebe-02",
+    "quote": "He's her lobster!",
+    "speaker": "phoebe",
+    "season": 2,
+    "difficulty": "easy",
+    "context": "Romantische Tier-Metapher für ein Paar, das einfach für immer zusammengehört."
+  },
+  {
+    "id": "phoebe-03",
+    "quote": "Oh, I wish I could, but I don't want to.",
+    "speaker": "phoebe",
+    "season": 1,
+    "difficulty": "easy",
+    "context": "Die ehrlichste Absage der Seriengeschichte auf eine Bitte, beim Zusammenbauen zu helfen."
+  },
+  {
+    "id": "phoebe-04",
+    "quote": "My eyes! My eyes!",
+    "speaker": "phoebe",
+    "season": 5,
+    "difficulty": "easy",
+    "context": "Schockierter Aufschrei beim zufälligen Blick durch das gegenüberliegende Apartment-Fenster."
+  },
+  {
+    "id": "phoebe-05",
+    "quote": "I don't even have a 'pla'.",
+    "speaker": "phoebe",
+    "season": 1,
+    "difficulty": "medium",
+    "context": "Ehrliche Bestandsaufnahme in der großen Lebensplan-Krise auf dem Balkon."
+  },
+  {
+    "id": "phoebe-06",
+    "quote": "They don't know that we know they know we know!",
+    "speaker": "phoebe",
+    "season": 5,
+    "difficulty": "medium",
+    "context": "Aufgeregter Triumph mitten in einem legendären Versteckspiel um ein heimliches Paar."
+  },
+  {
+    "id": "phoebe-07",
+    "quote": "Oh no, I broke my favorite massage table? No, wait, I'm fine, I hate change.",
+    "speaker": "phoebe",
+    "season": 4,
+    "difficulty": "medium",
+    "context": "Eigenwillige Mischung aus Esoterik, Sturheit und trockenem Humor."
+  },
+  {
+    "id": "phoebe-08",
+    "quote": "Come on, Ross, you're a paleontologist. Dig a little deeper.",
+    "speaker": "phoebe",
+    "season": 5,
+    "difficulty": "medium",
+    "context": "Ein herrlich frecher Seitenhieb auf einen Doktor der Dinosaurierkunde."
+  },
+  {
+    "id": "phoebe-09",
+    "quote": "If we were in prison, you guys would be like my bitches.",
+    "speaker": "phoebe",
+    "season": 6,
+    "difficulty": "hard",
+    "context": "Trockene Einschätzung der Gruppendynamik nach einer unangenehmen Erfahrung."
+  },
+  {
+    "id": "phoebe-10",
+    "quote": "Something is wrong with the left phalange!",
+    "speaker": "phoebe",
+    "season": 10,
+    "difficulty": "hard",
+    "context": "Verzweifeltes Ablenkungsmanöver im allerletzten Moment vor dem Abflug nach Paris."
+  },
+  {
+    "id": "phoebe-11",
+    "quote": "Hello, I am Regina Phalange.",
+    "speaker": "phoebe",
+    "season": 5,
+    "difficulty": "hard",
+    "context": "Das wohl berühmteste Alter Ego der ganzen Serie — immer dann, wenn es ernst wird."
+  },
+  {
+    "id": "phoebe-12",
+    "quote": "This is my twin sister Ursula. She's evil.",
+    "speaker": "phoebe",
+    "season": 1,
+    "difficulty": "hard",
+    "context": "Knappe Zusammenfassung eines eher komplizierten Familienverhältnisses."
+  },
+  {
+    "id": "joey-01",
+    "quote": "How you doin'?",
+    "speaker": "joey",
+    "season": 4,
+    "difficulty": "easy",
+    "context": "Der legendärste Flirtspruch der gesamten Serie."
+  },
+  {
+    "id": "joey-02",
+    "quote": "Joey doesn't share food!",
+    "speaker": "joey",
+    "season": 10,
+    "difficulty": "easy",
+    "context": "Wütende Klarstellung bei einem Date, als jemand ungefragt nach den Pommes greift."
+  },
+  {
+    "id": "joey-03",
+    "quote": "It's a moo point. It's like a cow's opinion. It just doesn't matter. It's moo.",
+    "speaker": "joey",
+    "season": 7,
+    "difficulty": "easy",
+    "context": "Völlig überzeugte Lebensweisheit über eine eigentlich längst entschiedene Sache."
+  },
+  {
+    "id": "joey-04",
+    "quote": "Look at me! I'm Chandler! Could I BE wearing any more clothes?",
+    "speaker": "joey",
+    "season": 3,
+    "difficulty": "easy",
+    "context": "Legendäre Racheaktion mit wirklich sehr, sehr vielen Schichten Kleidung und Ausfallschritten."
+  },
+  {
+    "id": "joey-05",
+    "quote": "What's not to like? Custard, good. Jam, good. Meat, good!",
+    "speaker": "joey",
+    "season": 6,
+    "difficulty": "medium",
+    "context": "Unerschütterlicher Appetit bei einem ziemlich missglückten Thanksgiving-Nachtisch."
+  },
+  {
+    "id": "joey-06",
+    "quote": "Paper! Snow! A ghost!",
+    "speaker": "joey",
+    "season": 10,
+    "difficulty": "medium",
+    "context": "Höchst kreative Antworten in einer extrem spannenden TV-Quizshow."
+  },
+  {
+    "id": "joey-07",
+    "quote": "I'm curvy and I like it!",
+    "speaker": "joey",
+    "season": 9,
+    "difficulty": "medium",
+    "context": "Selbstbewusster Spruch, nachdem ein kleines Essen-zu-viel-Problem bemerkt wurde."
+  },
+  {
+    "id": "joey-08",
+    "quote": "Here come the meat sweats.",
+    "speaker": "joey",
+    "season": 8,
+    "difficulty": "medium",
+    "context": "Tapferer Kampf gegen einen riesigen Thanksgiving-Truthahn ganz allein."
+  },
+  {
+    "id": "joey-09",
+    "quote": "You can't just give up! Is that what a dinosaur would do?",
+    "speaker": "joey",
+    "season": 10,
+    "difficulty": "hard",
+    "context": "Rührend-skurrile Motivationsrede für einen niedergeschlagenen besten Freund."
+  },
+  {
+    "id": "joey-10",
+    "quote": "Je m'appelle Claude.",
+    "speaker": "joey",
+    "season": 10,
+    "difficulty": "hard",
+    "context": "Stolzer Versuch, vor einem wichtigen Casting angeblich fließend Französisch zu sprechen."
+  },
+  {
+    "id": "joey-11",
+    "quote": "These are my Thanksgiving pants!",
+    "speaker": "joey",
+    "season": 8,
+    "difficulty": "hard",
+    "context": "Clevere Kleidungsstrategie mit viel Platz für ein üppiges Festmahl."
+  },
+  {
+    "id": "joey-12",
+    "quote": "If he doesn't like you, this is all a moo point anyway — oh, I already have a fork in my pocket.",
+    "speaker": "joey",
+    "season": 7,
+    "difficulty": "hard",
+    "context": "Immer bestens vorbereitet, falls es plötzlich irgendwo Käsekuchen gibt."
+  },
+  {
+    "id": "chandler-01",
+    "quote": "Hi, I'm Chandler. I make jokes when I'm uncomfortable.",
+    "speaker": "chandler",
+    "season": 3,
+    "difficulty": "easy",
+    "context": "Selbsterkenntnis pur nach einem besonders peinlichen Smalltalk-Moment."
+  },
+  {
+    "id": "chandler-02",
+    "quote": "I'm not great at the advice. Can I interest you in a sarcastic comment?",
+    "speaker": "chandler",
+    "season": 8,
+    "difficulty": "easy",
+    "context": "Das ehrlichste Hilfsangebot der ganzen Sitcom-Welt."
+  },
+  {
+    "id": "chandler-03",
+    "quote": "Could this BE any more awkward?",
+    "speaker": "chandler",
+    "season": 1,
+    "difficulty": "easy",
+    "context": "Der typische Sprachrhythmus mit betontem „BE“ in einer unangenehmen Situation."
+  },
+  {
+    "id": "chandler-04",
+    "quote": "I'm hopeless and awkward and desperate for love!",
+    "speaker": "chandler",
+    "season": 6,
+    "difficulty": "easy",
+    "context": "Lautstarke, schonungslose Selbstbeschreibung bei einer Panikattacke über Beziehungen."
+  },
+  {
+    "id": "chandler-05",
+    "quote": "Okay, you have to stop the Q-tip when there's resistance!",
+    "speaker": "chandler",
+    "season": 2,
+    "difficulty": "medium",
+    "context": "Legendärer Seitenhieb, als ein Kumpel mal wieder eine besonders dumme Idee präsentiert."
+  },
+  {
+    "id": "chandler-06",
+    "quote": "It's always better to lie than to have the complicated discussion.",
+    "speaker": "chandler",
+    "season": 7,
+    "difficulty": "medium",
+    "context": "Fragwürdiger Beziehungstipp an einen sehr nervösen Freund."
+  },
+  {
+    "id": "chandler-07",
+    "quote": "What must it be like not to be crippled by fear and self-loathing?",
+    "speaker": "chandler",
+    "season": 2,
+    "difficulty": "medium",
+    "context": "Ehrliche Bewunderung für die scheinbar grenzenlose Lockerheit des Mitbewohners."
+  },
+  {
+    "id": "chandler-08",
+    "quote": "I say more dumb things before 9 A.M. than most people say all day.",
+    "speaker": "chandler",
+    "season": 4,
+    "difficulty": "medium",
+    "context": "Selbstironisches Geständnis nach einem verbalen Fehltritt am frühen Morgen."
+  },
+  {
+    "id": "chandler-09",
+    "quote": "I'm glad we're having a rehearsal dinner. I rarely practice my meals before I eat.",
+    "speaker": "chandler",
+    "season": 7,
+    "difficulty": "hard",
+    "context": "Trockener Humor rund um die Vorbereitungen zur eigenen Hochzeit."
+  },
+  {
+    "id": "chandler-10",
+    "quote": "I'm funny, right? What do you know, you're a door. You just like knock-knock jokes.",
+    "speaker": "chandler",
+    "season": 2,
+    "difficulty": "hard",
+    "context": "Wunderbar schräges Selbstgespräch mit einer verschlossenen Wohnungstür."
+  },
+  {
+    "id": "chandler-11",
+    "quote": "Until I was 25, I thought that the only response to 'I love you' was 'Oh, crap!'",
+    "speaker": "chandler",
+    "season": 5,
+    "difficulty": "hard",
+    "context": "Bitter-komische Reflexion über das eigene Bindungsproblem."
+  },
+  {
+    "id": "chandler-12",
+    "quote": "Gum would be perfection.",
+    "speaker": "chandler",
+    "season": 1,
+    "difficulty": "hard",
+    "context": "Hochnervöses Stammeln während eines legendären Blackouts im Geldautomaten-Vorraum."
+  },
+  {
+    "id": "ross-01",
+    "quote": "We were on a break!",
+    "speaker": "ross",
+    "season": 3,
+    "difficulty": "easy",
+    "context": "Der wohl am häufigsten geschriene Satz in der gesamten Seriengeschichte."
+  },
+  {
+    "id": "ross-02",
+    "quote": "Pivot! Pivot! PIVOT! Shut up! Shut up! Shut up!",
+    "speaker": "ross",
+    "season": 5,
+    "difficulty": "easy",
+    "context": "Beim völlig aussichtslosen Versuch, ein neues Sofa durch ein enges Treppenhaus zu bugsieren."
+  },
+  {
+    "id": "ross-03",
+    "quote": "Unagi! A state of total awareness.",
+    "speaker": "ross",
+    "season": 6,
+    "difficulty": "easy",
+    "context": "Selbstbewusster Vortrag über Selbstverteidigung — der leider eher an Sushi erinnert."
+  },
+  {
+    "id": "ross-04",
+    "quote": "MY SANDWICH?!!",
+    "speaker": "ross",
+    "season": 5,
+    "difficulty": "easy",
+    "context": "Dramatischer Wutausbruch, der selbst die Tauben im Park erschreckt."
+  },
+  {
+    "id": "ross-05",
+    "quote": "I'm fine! Totally fine! I don't know why it's coming out all loud and squeaky!",
+    "speaker": "ross",
+    "season": 10,
+    "difficulty": "medium",
+    "context": "Nervöses Abendessen mit viel zu heißen Fajitas und sehr hoher Stimme."
+  },
+  {
+    "id": "ross-06",
+    "quote": "I am a neat guy!",
+    "speaker": "ross",
+    "season": 6,
+    "difficulty": "medium",
+    "context": "Leidenschaftlicher Versuch, vor dem Vater der neuen Freundin einen guten Eindruck zu machen."
+  },
+  {
+    "id": "ross-07",
+    "quote": "I grew up with Monica. If you didn't eat fast, you didn't eat.",
+    "speaker": "ross",
+    "season": 3,
+    "difficulty": "medium",
+    "context": "Verständliche Erklärung für das eigene, erstaunlich hohe Ess-Tempo."
+  },
+  {
+    "id": "ross-08",
+    "quote": "The lotion and the powder have made a paste!",
+    "speaker": "ross",
+    "season": 5,
+    "difficulty": "medium",
+    "context": "Panischer Hilferuf per Telefon aus einem Badezimmer wegen einer zu engen Lederhose."
+  },
+  {
+    "id": "ross-09",
+    "quote": "I'm the holiday armadillo!",
+    "speaker": "ross",
+    "season": 7,
+    "difficulty": "hard",
+    "context": "Kreative Kostüm-Notlösung zu Weihnachten und Chanukka."
+  },
+  {
+    "id": "ross-10",
+    "quote": "Mississippilessly?!",
+    "speaker": "ross",
+    "season": 10,
+    "difficulty": "hard",
+    "context": "Fassungslose Nachfrage im Sonnenstudio, nachdem beim Zählen etwas schiefgelaufen ist."
+  },
+  {
+    "id": "ross-11",
+    "quote": "You threw my sandwich away! My sandwich? My sandwich!",
+    "speaker": "ross",
+    "season": 5,
+    "difficulty": "hard",
+    "context": "Die Tragödie um das heilige Reste-Sandwich mit dem „Moist Maker“."
+  },
+  {
+    "id": "ross-12",
+    "quote": "Red Ross!",
+    "speaker": "ross",
+    "season": 3,
+    "difficulty": "hard",
+    "context": "Dramatischer Spitzname für den Moment, in dem die Beherrschung endgültig reißt."
+  }
+]

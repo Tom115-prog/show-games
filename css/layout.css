@@ -1,0 +1,639 @@
+/* ==========================================================================
+   Layout — Header, Footer, Hub View & Show Lobby
+   ========================================================================== */
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(250, 244, 234, 0.92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 2px solid var(--border-color);
+}
+
+.header-inner {
+  min-height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.32rem;
+  letter-spacing: -0.025em;
+  color: var(--ink-primary);
+}
+
+.brand-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.22rem;
+  padding: 0.35rem 0.55rem;
+  background: var(--bg-surface);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-pill);
+  box-shadow: 2px 2px 0 var(--shadow-color);
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.nav-crumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 0.35rem 0.8rem;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--border-color);
+  background: var(--bg-surface);
+  transition: background-color 0.14s ease, transform 0.14s ease;
+}
+
+.nav-crumb:hover {
+  background: var(--accent-yellow-soft);
+  transform: translateY(-1px);
+}
+
+.nav-crumb svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Main */
+.site-main {
+  flex: 1;
+  padding: 2rem 0 3.5rem;
+  outline: none;
+}
+
+/* Footer */
+.site-footer {
+  border-top: 2px dashed #D3C0AA;
+  padding: 1.5rem 0 2rem;
+  color: var(--ink-secondary);
+  font-size: 0.86rem;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.footer-note a {
+  color: var(--ink-primary);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--accent-yellow);
+  text-decoration-thickness: 2.5px;
+  text-underline-offset: 2px;
+}
+
+/* Hub Hero */
+.hub-hero {
+  position: relative;
+  text-align: center;
+  padding: 1.75rem 1.25rem 2.25rem;
+  max-width: 700px;
+  margin: 0 auto 2rem;
+}
+
+.hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.3rem 0.9rem;
+  background: var(--accent-yellow-soft);
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-pill);
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  box-shadow: 2px 2px 0 var(--shadow-color);
+}
+
+.hub-hero h1 {
+  font-size: clamp(2.15rem, 5.4vw, 3.45rem);
+  margin-bottom: 0.85rem;
+}
+
+.hub-hero .highlight {
+  position: relative;
+  display: inline-block;
+  z-index: 1;
+}
+
+.hub-hero .highlight::after {
+  content: '';
+  position: absolute;
+  left: -4px;
+  right: -4px;
+  bottom: 0.08em;
+  height: 0.34em;
+  background: var(--accent-yellow);
+  z-index: -1;
+  border-radius: 4px;
+  transform: rotate(-1deg);
+}
+
+.hub-subtitle {
+  font-size: clamp(1rem, 2.2vw, 1.15rem);
+  color: var(--ink-secondary);
+  max-width: 540px;
+  margin: 0 auto;
+}
+
+/* Section Header */
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 1.15rem;
+}
+
+.section-head h2 {
+  font-size: 1.45rem;
+}
+
+.section-head span {
+  font-size: 0.9rem;
+  color: var(--ink-secondary);
+  font-weight: 600;
+}
+
+/* Hub Show Grid */
+.show-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 1.35rem;
+}
+
+.show-card-featured {
+  grid-column: span 12;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(240px, 0.95fr);
+}
+
+.show-card-visual {
+  position: relative;
+  background: var(--accent-purple);
+  background-image:
+    radial-gradient(rgba(255, 253, 248, 0.16) 1.5px, transparent 1.5px);
+  background-size: 18px 18px;
+  padding: 2rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+  border-left: 2px solid var(--border-color);
+  color: var(--ink-on-dark);
+}
+
+.peephole-emblem {
+  width: 118px;
+  height: 142px;
+  filter: drop-shadow(4px 5px 0 rgba(43, 33, 41, 0.35));
+  transition: transform 0.25s ease;
+}
+
+.show-card-featured:hover .peephole-emblem {
+  transform: rotate(-3deg) scale(1.04);
+}
+
+.show-visual-caption {
+  font-family: var(--font-hand);
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--accent-yellow-soft);
+  text-align: center;
+  letter-spacing: 0.01em;
+}
+
+.show-card-body {
+  padding: 2rem 2rem 1.85rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.show-card-top {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.show-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.show-title-stylized {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.2rem;
+}
+
+.show-title-stylized .sep-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border-color);
+  display: inline-block;
+  margin: 0 0.08rem;
+}
+
+.show-card-desc {
+  color: var(--ink-secondary);
+  font-size: 1rem;
+  max-width: 48ch;
+}
+
+.show-stats-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.mini-stat {
+  background: var(--bg-canvas);
+  border: 1.5px solid var(--border-soft);
+  border-radius: var(--radius-sm);
+  padding: 0.45rem 0.75rem;
+  font-size: 0.85rem;
+  color: var(--ink-secondary);
+}
+
+.mini-stat strong {
+  color: var(--ink-primary);
+  font-weight: 800;
+}
+
+.show-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* Coming Soon Cards */
+.show-card-soon {
+  grid-column: span 4;
+  padding: 1.35rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.9rem;
+  color: var(--ink-secondary);
+}
+
+.show-card-soon h3 {
+  font-size: 1.25rem;
+  color: #594A52;
+}
+
+.show-card-soon p {
+  font-size: 0.9rem;
+}
+
+/* Show Lobby Banner */
+.lobby-back-row {
+  margin-bottom: 1.15rem;
+}
+
+.show-banner {
+  background: var(--show-accent);
+  background-image: radial-gradient(rgba(255, 253, 248, 0.14) 1.4px, transparent 1.4px);
+  background-size: 20px 20px;
+  color: var(--ink-on-dark);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-card);
+  padding: 1.85rem 2rem;
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.show-banner-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  max-width: 640px;
+}
+
+.show-banner h1 {
+  color: var(--ink-on-dark);
+  font-size: clamp(2rem, 4.5vw, 2.9rem);
+  letter-spacing: 0.05em;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.2rem;
+}
+
+.show-banner h1 .sep-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border-color);
+  display: inline-block;
+  margin: 0 0.06rem;
+}
+
+.show-banner-sub {
+  color: rgba(255, 253, 248, 0.92);
+  font-size: 1.02rem;
+}
+
+.show-banner-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.data-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.78rem;
+  font-weight: 700;
+  background: rgba(255, 253, 248, 0.95);
+  color: var(--ink-primary);
+  border: 1.5px solid var(--border-color);
+}
+
+.data-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-green);
+}
+
+.data-status-dot.is-cache {
+  background: var(--accent-blue);
+}
+
+.data-status-dot.is-fallback {
+  background: var(--accent-yellow);
+}
+
+.refresh-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.78rem;
+  font-weight: 700;
+  background: rgba(43, 33, 41, 0.24);
+  color: var(--ink-on-dark);
+  border: 1.5px solid rgba(255, 253, 248, 0.45);
+  transition: background-color 0.14s ease;
+}
+
+.refresh-icon-btn:hover {
+  background: rgba(43, 33, 41, 0.42);
+}
+
+.refresh-icon-btn svg {
+  width: 14px;
+  height: 14px;
+}
+
+.show-banner-emblem {
+  width: 96px;
+  height: 116px;
+  flex-shrink: 0;
+  filter: drop-shadow(3px 4px 0 rgba(43, 33, 41, 0.35));
+}
+
+/* Games Grid in Show Lobby */
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.35rem;
+}
+
+.game-card {
+  padding: 1.65rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.game-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 7px;
+  background: var(--card-stripe, var(--accent-yellow));
+  border-bottom: 1.5px solid var(--border-color);
+}
+
+.game-card-stripe-purple { --card-stripe: var(--accent-purple); }
+.game-card-stripe-yellow { --card-stripe: var(--accent-yellow); }
+
+.game-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 0.25rem;
+}
+
+.game-icon-box {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--border-color);
+  background: var(--accent-yellow-soft);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  box-shadow: 2px 2px 0 var(--shadow-color);
+  flex-shrink: 0;
+}
+
+.game-card-stripe-purple .game-icon-box {
+  background: var(--accent-purple-soft);
+}
+
+.game-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.35rem;
+}
+
+.game-card-desc {
+  color: var(--ink-secondary);
+  font-size: 0.96rem;
+}
+
+.game-card-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.stat-tile {
+  background: var(--bg-canvas);
+  border: 1.5px solid var(--border-soft);
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 0.75rem;
+}
+
+.stat-tile-label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-secondary);
+}
+
+.stat-tile-value {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--ink-primary);
+}
+
+.games-upcoming-card {
+  grid-column: span 2;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+  color: var(--ink-secondary);
+}
+
+.games-upcoming-card strong {
+  color: var(--ink-primary);
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 860px) {
+  .show-card-featured {
+    grid-template-columns: 1fr;
+  }
+
+  .show-card-visual {
+    border-left: none;
+    border-top: 2px solid var(--border-color);
+    padding: 1.5rem;
+    flex-direction: row;
+    gap: 1.25rem;
+  }
+
+  .peephole-emblem {
+    width: 84px;
+    height: 102px;
+  }
+
+  .show-card-soon {
+    grid-column: span 6;
+  }
+
+  .games-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .games-upcoming-card {
+    grid-column: span 1;
+  }
+}
+
+@media (max-width: 600px) {
+  .site-main {
+    padding: 1.25rem 0 2.5rem;
+  }
+
+  .header-inner {
+    min-height: 60px;
+  }
+
+  .brand {
+    font-size: 1.15rem;
+  }
+
+  .show-card-body {
+    padding: 1.4rem;
+  }
+
+  .show-card-visual {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .show-card-soon {
+    grid-column: span 12;
+  }
+
+  .show-banner {
+    padding: 1.4rem;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .show-banner-emblem {
+    display: none;
+  }
+
+  .game-card {
+    padding: 1.35rem;
+  }
+}

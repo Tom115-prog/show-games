@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FAF4EA">
+  <meta name="description" content="Show Games — Liebevoll gestaltete Minispiele rund um deine Lieblingsserien. Aktuell spielbar: Friends.">
+  <title>Show Games — Minispiele rund um Lieblingsserien</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238B6BB8'/%3E%3Crect x='14' y='10' width='36' height='44' rx='8' fill='%23F2C14E' stroke='%232B2129' stroke-width='3'/%3E%3Crect x='21' y='17' width='22' height='30' rx='4' fill='%23FAF4EA' stroke='%232B2129' stroke-width='2.5'/%3E%3Ccircle cx='22' cy='57' r='2.5' fill='%23E34B4B'/%3E%3Ccircle cx='32' cy='57' r='2.5' fill='%23F2C14E'/%3E%3Ccircle cx='42' cy='57' r='2.5' fill='%233B9AD9'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/games.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header id="app-header" class="site-header">
+      <div class="container header-inner">
+        <a href="#/" class="brand" aria-label="Show Games Startseite">
+          <span class="brand-badge" aria-hidden="true">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-blue"></span>
+          </span>
+          <span class="brand-wordmark">Show Games</span>
+        </a>
+        <nav id="header-nav" class="header-nav" aria-label="Navigation"></nav>
+      </div>
+    </header>
+
+    <main id="app-main" class="site-main" tabindex="-1">
+      <div class="container">
+        <div class="loader-card">
+          <div class="friends-dots loader-dots" aria-hidden="true">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-blue"></span>
+          </div>
+          <p>Einen Espresso bitte … gleich geht’s los.</p>
+        </div>
+      </div>
+    </main>
+
+    <footer id="app-footer" class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-note">
+          Episoden- &amp; Cast-Daten via
+          <a href="https://www.tvmaze.com/" target="_blank" rel="noopener noreferrer">TVMaze API</a>
+          · Alle Spielstände bleiben lokal in deinem Browser.
+        </p>
+        <p class="footer-credit">
+          Gebaut mit Kaffee &amp; 90s-Nostalgie
+          <span class="friends-dots inline-dots" aria-hidden="true">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-blue"></span>
+          </span>
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+  <div id="confetti-root" class="confetti-root" aria-hidden="true"></div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

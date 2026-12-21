@@ -1,0 +1,79 @@
+/* ==========================================================================
+   Design Tokens — Warm 90s NYC (Central Perk × Monica's Apartment)
+   ========================================================================== */
+
+:root {
+  /* Surfaces */
+  --bg-canvas: #FAF4EA;
+  --bg-surface: #FFFDF8;
+  --bg-muted: #EFE5D5;
+  --bg-paper-line: #E5D8C5;
+
+  /* Ink */
+  --ink-primary: #2B2129;
+  --ink-secondary: #6B5B63;
+  --ink-on-accent: #2B2129;
+  --ink-on-dark: #FFFDF8;
+
+  /* Signature Palette */
+  --accent-purple: #8B6BB8;
+  --accent-purple-soft: #EAE1F7;
+  --accent-purple-deep: #5B3F87;
+
+  --accent-yellow: #F2C14E;
+  --accent-yellow-hover: #E8B135;
+  --accent-yellow-soft: #FDF3D6;
+
+  --accent-red: #E34B4B;
+  --accent-red-soft: #FDEAEA;
+
+  --accent-blue: #3B9AD9;
+  --accent-blue-soft: #E8F4FC;
+
+  --accent-green: #2E8B6E;
+  --accent-green-soft: #E4F5EE;
+
+  /* Tactile Borders & Shadows */
+  --border-color: #2B2129;
+  --border-soft: #D7C6B0;
+  --shadow-color: #DFCBB0;
+  --shadow-card: 4px 4px 0 var(--shadow-color);
+  --shadow-card-hover: 6px 6px 0 var(--shadow-color);
+  --shadow-ink: 3px 3px 0 var(--ink-primary);
+  --shadow-ink-sm: 2px 2px 0 var(--ink-primary);
+
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-hand: 'Caveat', 'Segoe Print', cursive;
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  /* Spacing & Layout */
+  --container-max: 1060px;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+
+  /* Active Show Theme (defaults) */
+  --show-accent: var(--accent-purple);
+  --show-accent-soft: var(--accent-purple-soft);
+  --show-accent-deep: var(--accent-purple-deep);
+}
+
+/* Per-Show Theme Hooks — extend cleanly for future shows */
+[data-show="friends"] {
+  --show-accent: #8B6BB8;
+  --show-accent-soft: #EAE1F7;
+  --show-accent-deep: #5B3F87;
+}

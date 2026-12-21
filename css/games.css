@@ -1,0 +1,729 @@
+/* ==========================================================================
+   Shared Game Stage + Who Said It + Real or Fake Styles
+   ========================================================================== */
+
+.game-stage {
+  max-width: 820px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.game-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.game-title-block h1 {
+  font-size: clamp(1.55rem, 3.6vw, 2.15rem);
+  margin-bottom: 0.15rem;
+}
+
+.game-title-block p {
+  font-size: 0.92rem;
+  color: var(--ink-secondary);
+}
+
+/* Segmented Mode / Difficulty Switcher */
+.mode-pills {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  padding: 0.3rem;
+  background: var(--bg-muted);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-pill);
+}
+
+.mode-pill {
+  min-height: 36px;
+  padding: 0.3rem 0.95rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--ink-secondary);
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.mode-pill:hover {
+  color: var(--ink-primary);
+}
+
+.mode-pill.is-active {
+  background: var(--bg-surface);
+  color: var(--ink-primary);
+  border: 1.5px solid var(--border-color);
+  box-shadow: 1px 1px 0 var(--shadow-color);
+}
+
+/* HUD Status Bar */
+.game-hud {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+
+.hud-box {
+  background: var(--bg-surface);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 0.65rem 0.85rem;
+  box-shadow: 3px 3px 0 var(--shadow-color);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.15rem;
+}
+
+.hud-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-secondary);
+}
+
+.hud-value {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  line-height: 1.2;
+}
+
+.combo-badge {
+  font-family: var(--font-body);
+  font-size: 0.74rem;
+  font-weight: 800;
+  padding: 0.12rem 0.45rem;
+  border-radius: var(--radius-pill);
+  background: var(--accent-yellow);
+  color: var(--ink-primary);
+  border: 1.5px solid var(--border-color);
+}
+
+.coffee-lives {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.coffee-cup {
+  width: 24px;
+  height: 24px;
+  transition: transform 0.2s ease, opacity 0.25s ease;
+}
+
+.coffee-cup.is-lost {
+  opacity: 0.22;
+  transform: scale(0.86);
+}
+
+/* ==========================================================================
+   Game #2: Who Said It? — Central Perk Note & Character Badges
+   ========================================================================== */
+
+.quote-note-card {
+  position: relative;
+  background: #FFFBF0;
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-card);
+  padding: 2rem 2rem 1.65rem;
+  text-align: center;
+  animation: fade-up 0.26s ease-out;
+}
+
+.quote-note-tape {
+  position: absolute;
+  top: -11px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-1.5deg);
+  width: 92px;
+  height: 22px;
+  background: rgba(242, 193, 78, 0.72);
+  border: 1.5px solid rgba(43, 33, 41, 0.3);
+  border-radius: 3px;
+}
+
+.quote-note-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 1.1rem;
+}
+
+.quote-text {
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 3.2vw, 1.95rem);
+  font-weight: 700;
+  line-height: 1.32;
+  color: var(--ink-primary);
+  max-width: 28ch;
+  margin: 0 auto 1.15rem;
+}
+
+.quote-hint-area {
+  min-height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.quote-hint-box {
+  background: var(--accent-blue-soft);
+  border: 1.5px solid var(--accent-blue);
+  color: #1A4E73;
+  border-radius: var(--radius-md);
+  padding: 0.55rem 0.95rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  animation: pop-in 0.2s ease-out;
+}
+
+.characters-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.character-btn {
+  position: relative;
+  background: var(--bg-surface);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  padding: 1rem 0.75rem 0.9rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 118px;
+  transition: transform 0.14s ease, box-shadow 0.14s ease, background-color 0.16s ease, border-color 0.16s ease, opacity 0.2s ease;
+}
+
+.character-btn:hover:not(:disabled) {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-card-hover);
+  background: var(--accent-yellow-soft);
+}
+
+.character-btn:active:not(:disabled) {
+  transform: translate(1px, 1px);
+  box-shadow: 2px 2px 0 var(--shadow-color);
+}
+
+.character-key {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.55rem;
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-muted);
+  border: 1.5px solid var(--border-soft);
+  color: var(--ink-secondary);
+}
+
+.character-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  border: 3px solid var(--char-ring, var(--accent-purple));
+  background: var(--bg-muted);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 0 rgba(43, 33, 41, 0.12);
+  flex-shrink: 0;
+}
+
+.character-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.character-monogram {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--ink-primary);
+}
+
+.character-name {
+  font-weight: 800;
+  font-size: 1rem;
+  letter-spacing: -0.01em;
+}
+
+.character-btn.is-correct {
+  background: var(--accent-green-soft);
+  border-color: var(--accent-green);
+  box-shadow: 4px 4px 0 rgba(46, 139, 110, 0.35);
+  animation: pop-in 0.24s ease-out;
+}
+
+.character-btn.is-wrong {
+  background: var(--accent-red-soft);
+  border-color: var(--accent-red);
+  box-shadow: 4px 4px 0 rgba(227, 75, 75, 0.32);
+  animation: card-shake 0.38s ease;
+}
+
+.character-btn.is-dimmed {
+  opacity: 0.48;
+}
+
+/* ==========================================================================
+   Game #5: Real or Fake — TV Guide Card & Polaroid Reveal
+   ========================================================================== */
+
+.tvguide-card {
+  position: relative;
+  background: var(--bg-surface);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  animation: fade-up 0.25s ease-out;
+}
+
+.tvguide-strip {
+  background: var(--accent-purple);
+  color: var(--ink-on-dark);
+  border-bottom: 2px solid var(--border-color);
+  padding: 0.6rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.tvguide-channel {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.tvguide-body {
+  padding: 2.25rem 1.75rem 2rem;
+  text-align: center;
+}
+
+.tvguide-eyebrow {
+  font-family: var(--font-hand);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--accent-purple-deep);
+  margin-bottom: 0.45rem;
+}
+
+.tvguide-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 4vw, 2.35rem);
+  font-weight: 800;
+  line-height: 1.2;
+  max-width: 24ch;
+  margin: 0 auto;
+}
+
+.choice-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.choice-btn {
+  min-height: 68px;
+  padding: 0.95rem 1.25rem;
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--border-color);
+  box-shadow: var(--shadow-ink);
+  font-size: 1.12rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  transition: transform 0.14s ease, box-shadow 0.14s ease, background-color 0.14s ease, opacity 0.2s ease;
+}
+
+.choice-btn-real {
+  background: var(--accent-green-soft);
+  color: #164C3B;
+}
+
+.choice-btn-real:hover:not(:disabled) {
+  background: #D0EDE1;
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 var(--ink-primary);
+}
+
+.choice-btn-fake {
+  background: var(--accent-red-soft);
+  color: #821D1D;
+}
+
+.choice-btn-fake:hover:not(:disabled) {
+  background: #FAD6D6;
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 var(--ink-primary);
+}
+
+.choice-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--ink-primary);
+}
+
+.choice-btn:disabled {
+  cursor: default;
+}
+
+.choice-btn.is-picked-correct {
+  background: var(--accent-green);
+  color: var(--ink-on-dark);
+  animation: pop-in 0.22s ease-out;
+}
+
+.choice-btn.is-picked-wrong {
+  background: var(--accent-red);
+  color: var(--ink-on-dark);
+  animation: card-shake 0.36s ease;
+}
+
+.choice-btn.is-unpicked {
+  opacity: 0.5;
+}
+
+.choice-key {
+  font-size: 0.72rem;
+  padding: 0.12rem 0.42rem;
+  border-radius: 5px;
+  background: rgba(43, 33, 41, 0.1);
+  border: 1px solid rgba(43, 33, 41, 0.2);
+}
+
+/* Feedback & Reveal Panel */
+.feedback-card {
+  background: var(--bg-surface);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-card);
+  padding: 1.4rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  animation: pop-in 0.24s ease-out;
+}
+
+.feedback-card.is-correct {
+  border-color: var(--accent-green);
+  background: #F6FBF9;
+}
+
+.feedback-card.is-wrong {
+  border-color: var(--accent-red);
+  background: #FEF7F7;
+}
+
+.feedback-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+}
+
+.feedback-verdict {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 800;
+}
+
+.feedback-card.is-correct .feedback-verdict {
+  color: #1B5E49;
+}
+
+.feedback-card.is-wrong .feedback-verdict {
+  color: #9E2626;
+}
+
+.feedback-copy {
+  color: var(--ink-primary);
+  font-size: 0.96rem;
+}
+
+/* Polaroid Reveal (for Real Episodes) */
+.polaroid-reveal {
+  display: grid;
+  grid-template-columns: minmax(180px, 240px) minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: center;
+}
+
+.polaroid {
+  background: #FFFDF8;
+  border: 2px solid var(--border-color);
+  border-radius: 6px;
+  padding: 0.6rem 0.6rem 0.5rem;
+  box-shadow: 4px 5px 0 rgba(43, 33, 41, 0.16);
+  transform: rotate(-1.5deg);
+}
+
+.polaroid-photo {
+  aspect-ratio: 16 / 10;
+  background: var(--bg-muted);
+  border: 1.5px solid var(--border-color);
+  border-radius: 3px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.polaroid-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.polaroid-fallback {
+  font-family: var(--font-hand);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--ink-secondary);
+  text-align: center;
+  padding: 0.75rem;
+}
+
+.polaroid-caption {
+  font-family: var(--font-hand);
+  font-size: 1.35rem;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 0.45rem;
+  color: var(--ink-primary);
+}
+
+.episode-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.episode-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.episode-summary {
+  color: var(--ink-secondary);
+  font-size: 0.93rem;
+  line-height: 1.55;
+}
+
+/* Fake Stamp Reveal */
+.fake-reveal {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.fake-stamp {
+  flex-shrink: 0;
+  padding: 0.5rem 1rem;
+  border: 3px solid var(--accent-red);
+  border-radius: var(--radius-sm);
+  color: var(--accent-red);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.05rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transform: rotate(-7deg);
+  background: rgba(253, 234, 234, 0.75);
+  animation: stamp-pop 0.34s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.feedback-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.65rem;
+}
+
+/* Game Over / Summary Screen */
+.summary-card {
+  background: var(--bg-surface);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-card);
+  padding: 2.25rem 1.75rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.15rem;
+  animation: pop-in 0.28s ease-out;
+}
+
+.summary-card h2 {
+  font-size: clamp(1.75rem, 4vw, 2.35rem);
+}
+
+.summary-subtitle {
+  color: var(--ink-secondary);
+  max-width: 44ch;
+}
+
+.summary-grid {
+  width: 100%;
+  max-width: 560px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.summary-stat {
+  background: var(--bg-canvas);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 0.9rem 0.6rem;
+  box-shadow: 2px 2px 0 var(--shadow-color);
+}
+
+.summary-stat-value {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 800;
+}
+
+.summary-stat-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--ink-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.summary-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 0.25rem;
+}
+
+/* Keyboard Hint */
+.keyboard-hint {
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--ink-secondary);
+}
+
+.keyboard-hint kbd {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 0.75rem;
+  padding: 0.1rem 0.42rem;
+  border-radius: 5px;
+  background: var(--bg-surface);
+  border: 1.5px solid var(--border-soft);
+}
+
+/* Responsive */
+@media (max-width: 680px) {
+  .game-hud {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .characters-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+
+  .character-btn {
+    padding: 0.85rem 0.55rem 0.75rem;
+    min-height: 108px;
+  }
+
+  .character-avatar {
+    width: 62px;
+    height: 62px;
+  }
+
+  .polaroid-reveal {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+  }
+
+  .polaroid {
+    width: min(100%, 260px);
+  }
+
+  .episode-badges {
+    justify-content: center;
+  }
+
+  .fake-reveal {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .summary-grid {
+    grid-template-columns: 1fr;
+    max-width: 280px;
+  }
+}
+
+@media (max-width: 520px) {
+  .quote-note-card {
+    padding: 1.6rem 1.2rem 1.35rem;
+  }
+
+  .tvguide-body {
+    padding: 1.65rem 1.15rem 1.5rem;
+  }
+
+  .choice-row {
+    grid-template-columns: 1fr;
+  }
+
+  .keyboard-hint {
+    display: none;
+  }
+
+  .feedback-actions {
+    justify-content: stretch;
+  }
+
+  .feedback-actions .btn {
+    width: 100%;
+  }
+}
