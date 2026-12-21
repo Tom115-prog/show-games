@@ -4,20 +4,24 @@
  */
 
 import { escapeHtml } from '../core/utils.js';
+import { getOptionalStillsCount } from '../core/imagePool.js';
 
-function getDataSourceMeta(source, episodeCount) {
+function getDataSourceMeta(source, episodeCount, stillsCount = 0) {
+  const stillsSuffix = stillsCount > 0 ? ` · ${stillsCount} Bilder` : '';
   if (source === 'live') {
-    return { dotClass: '', label: `${episodeCount} Episoden · TVMaze Live` };
+    return { dotClass: '', label: `${episodeCount} Episoden${stillsSuffix} · TVMaze Live` };
   }
   if (source === 'cache') {
-    return { dotClass: 'is-cache', label: `${episodeCount} Episoden · Im Cache` };
+    return { dotClass: 'is-cache', label: `${episodeCount} Episoden${stillsSuffix} · Im Cache` };
   }
-  return { dotClass: 'is-fallback', label: `${episodeCount} Episoden · Offline-Modus` };
+  return { dotClass: 'is-fallback', label: `${episodeCount} Episoden${stillsSuffix} · Offline-Modus` };
 }
 
 export function renderShowView(container, { show, showResult, storage, ui, onRefresh }) {
-  const episodeCount = showResult?.data?.episodes?.length || 0;
-  const sourceMeta = getDataSourceMeta(showResult?.source, episodeCount);
+  const episodes = showResult?.data?.episodes || [];
+  const episodeCount = episodes.length;
+  const tvMazeImageCount = episodes.filter((ep) => Boolean(ep?.imageOriginal || ep?.image)).length;
+  const sourceMeta = getDataSourceMeta(showResult?.source, episodeCount, tvMazeImageCount);
   const titleMarkup =
     show.id === 'friends' ? ui.stylizedFriendsTitleHtml() : escapeHtml(show.title);
 
@@ -72,7 +76,7 @@ export function renderShowView(container, { show, showResult, storage, ui, onRef
             <span class="pill pill-yellow">${escapeHtml(show.years)}</span>
             <span class="data-status-pill">
               <span class="data-status-dot ${sourceMeta.dotClass}" aria-hidden="true"></span>
-              <span>${escapeHtml(sourceMeta.label)}</span>
+              <span id="data-status-text">${escapeHtml(sourceMeta.label)}</span>
             </span>
             <button type="button" class="refresh-icon-btn" id="refresh-tvmaze-btn" title="Episodendaten neu von TVMaze laden">
               ${ui.refreshSvg()}
@@ -96,7 +100,7 @@ export function renderShowView(container, { show, showResult, storage, ui, onRef
             <div>
               <strong>Weitere Friends-Minispiele folgen bald …</strong>
               <p style="font-size: 0.9rem; margin-top: 0.15rem;">
-                Schon in Planung: Polaroid-Detektiv, Higher or Lower (Episoden-Duell) &amp; Couch-Chronologie.
+                Nächste Ideen: Higher or Lower (Episoden-Rating-Duell) &amp; Couch-Chronologie.
               </p>
             </div>
             <span class="pill pill-muted">Nächste Ausbaustufe</span>
@@ -106,6 +110,16 @@ export function renderShowView(container, { show, showResult, storage, ui, onRef
     </div>
   `;
 
+  let isMounted = true;
+  getOptionalStillsCount(show.id).then((tmdbCount) => {
+    if (!isMounted || tmdbCount <= 0) return;
+    const statusTextEl = container.querySelector('#data-status-text');
+    if (statusTextEl) {
+      const updated = getDataSourceMeta(showResult?.source, episodeCount, tvMazeImageCount + tmdbCount);
+      statusTextEl.textContent = updated.label;
+    }
+  });
+
   const refreshBtn = container.querySelector('#refresh-tvmaze-btn');
   const handleClick = () => {
     if (typeof onRefresh === 'function') onRefresh();
@@ -113,6 +127,7 @@ export function renderShowView(container, { show, showResult, storage, ui, onRef
   refreshBtn?.addEventListener('click', handleClick);
 
   return () => {
+    isMounted = false;
     refreshBtn?.removeEventListener('click', handleClick);
   };
 }

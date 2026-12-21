@@ -1,578 +1,3950 @@
 [
-  {
-    "id": "rachel-01",
-    "quote": "It's like all my life everyone has always told me, 'You're a shoe!'",
-    "speaker": "rachel",
-    "season": 1,
-    "difficulty": "easy",
-    "context": "Direkt in der Pilotfolge nach der geplatzten Hochzeit und dem spontanen Neustart in New York."
-  },
-  {
-    "id": "rachel-02",
-    "quote": "No uterus, no opinion!",
-    "speaker": "rachel",
-    "season": 8,
-    "difficulty": "easy",
-    "context": "Klare Ansage, als bei Schwangerschaftsbeschwerden zu viel ungefragter Rat von der Männerseite kommt."
-  },
-  {
-    "id": "rachel-03",
-    "quote": "Isn't that just kick-you-in-the-crotch, spit-on-your-neck fantastic?",
-    "speaker": "rachel",
-    "season": 2,
-    "difficulty": "easy",
-    "context": "Sarkastischer Jubel über die Nachricht, dass ein neues Pärchen zusammen eine Katze adoptiert."
-  },
-  {
-    "id": "rachel-04",
-    "quote": "I got off the plane.",
-    "speaker": "rachel",
-    "season": 10,
-    "difficulty": "easy",
-    "context": "Einer der emotionalsten Sätze überhaupt im großen Serienfinale."
-  },
-  {
-    "id": "rachel-05",
-    "quote": "How do you expect me to grow if you won't let me blow?",
-    "speaker": "rachel",
-    "season": 1,
-    "difficulty": "medium",
-    "context": "Während einer erstaunlich ernst genommenen Pokerrunde gegen die Jungs."
-  },
-  {
-    "id": "rachel-06",
-    "quote": "Oh, I'm sorry. Did my back hurt your knife?",
-    "speaker": "rachel",
-    "season": 2,
-    "difficulty": "medium",
-    "context": "Eiskalte Antwort an eine alte Freundin, die auf der Verlobungsfeier etwas Unschönes ausplaudert."
-  },
-  {
-    "id": "rachel-07",
-    "quote": "He's so pretty I want to cry.",
-    "speaker": "rachel",
-    "season": 7,
-    "difficulty": "medium",
-    "context": "Beim ersten Schwärmen für einen brandneuen, sehr attraktiven Assistenten im Modebüro."
-  },
-  {
-    "id": "rachel-08",
-    "quote": "It tastes like feet!",
-    "speaker": "rachel",
-    "season": 6,
-    "difficulty": "medium",
-    "context": "Das vernichtende Urteil über ein etwas zu kreatives Thanksgiving-Dessert."
-  },
-  {
-    "id": "rachel-09",
-    "quote": "I'm gonna go get one of those job things.",
-    "speaker": "rachel",
-    "season": 1,
-    "difficulty": "hard",
-    "context": "Kurz nachdem alle Kreditkarten feierlich in Stücke geschnitten wurden."
-  },
-  {
-    "id": "rachel-10",
-    "quote": "Well, maybe I don't need your money! Wait, wait, I said maybe!",
-    "speaker": "rachel",
-    "season": 1,
-    "difficulty": "hard",
-    "context": "Panisches Zurückrudern am Telefon während eines hitzigen Gesprächs mit dem Vater."
-  },
-  {
-    "id": "rachel-11",
-    "quote": "That's not even a word!",
-    "speaker": "rachel",
-    "season": 4,
-    "difficulty": "hard",
-    "context": "Verzweifelter Aufschrei mitten in einem berüchtigten Apartment-Quiz."
-  },
-  {
-    "id": "rachel-12",
-    "quote": "I'm not even a waitress anymore — wait, why am I still carrying this tray?",
-    "speaker": "rachel",
-    "season": 3,
-    "difficulty": "hard",
-    "context": "Aus der Zeit des Abschieds vom Kaffeehaus-Job — ein typischer Central-Perk-Moment."
-  },
-  {
-    "id": "monica-01",
-    "quote": "Welcome to the real world. It sucks. You're gonna love it!",
-    "speaker": "monica",
-    "season": 1,
-    "difficulty": "easy",
-    "context": "Aufmunternde Umarmung direkt in der Pilotfolge nach dem Abschied von den Kreditkarten."
-  },
-  {
-    "id": "monica-02",
-    "quote": "I KNOW!",
-    "speaker": "monica",
-    "season": 4,
-    "difficulty": "easy",
-    "context": "Ein lautstarkes Markenzeichen, das in unzähligen Folgen durch das Apartment hallt."
-  },
-  {
-    "id": "monica-03",
-    "quote": "Seven! Seven! Seven! Seven!",
-    "speaker": "monica",
-    "season": 4,
-    "difficulty": "easy",
-    "context": "Unvergessliche Aufzählung der wichtigsten Zahlen auf einer kleinen Skizze."
-  },
-  {
-    "id": "monica-04",
-    "quote": "Rules are good! Rules help control the fun!",
-    "speaker": "monica",
-    "season": 2,
-    "difficulty": "easy",
-    "context": "Voller Überzeugung, als der Rest der Truppe über zu strenge Spiel- und Hausregeln stöhnt."
-  },
-  {
-    "id": "monica-05",
-    "quote": "I'm breezy!",
-    "speaker": "monica",
-    "season": 2,
-    "difficulty": "medium",
-    "context": "Verkrampfter Versuch, beim Hinterlassen einer Mailbox-Nachricht ganz locker zu klingen."
-  },
-  {
-    "id": "monica-06",
-    "quote": "If I'm harsh with you, it's only because you're doing it wrong.",
-    "speaker": "monica",
-    "season": 7,
-    "difficulty": "medium",
-    "context": "Komplett ernst gemeintes Kompliment bei der Organisation einer Feier."
-  },
-  {
-    "id": "monica-07",
-    "quote": "I've got eleven categories of towels!",
-    "speaker": "monica",
-    "season": 4,
-    "difficulty": "medium",
-    "context": "Stolzer Beweis für perfekte Ordnung — von „everyday use“ bis „fancy guest“."
-  },
-  {
-    "id": "monica-08",
-    "quote": "What? I'm not allowed to want things? Fine, I'm loud!",
-    "speaker": "monica",
-    "season": 10,
-    "difficulty": "medium",
-    "context": "Leidenschaftliche Verteidigung der eigenen, eher direkten Art."
-  },
-  {
-    "id": "monica-09",
-    "quote": "Why is your family Scottish?",
-    "speaker": "monica",
-    "season": 7,
-    "difficulty": "hard",
-    "context": "Völlig überforderte Frage bei der Hochzeitsplanung rund um Dudelsäcke."
-  },
-  {
-    "id": "monica-10",
-    "quote": "You can't beat me! I'm the hostess!",
-    "speaker": "monica",
-    "season": 4,
-    "difficulty": "hard",
-    "context": "Ehrgeiziger Ausbruch mitten in einem Spielabend im eigenen Wohnzimmer."
-  },
-  {
-    "id": "monica-11",
-    "quote": "Wait, I'm getting married! I don't want to talk about my cousin's bad hair!",
-    "speaker": "monica",
-    "season": 7,
-    "difficulty": "hard",
-    "context": "Typische Stresswelle kurz vor dem großen Hochzeitstag."
-  },
-  {
-    "id": "monica-12",
-    "quote": "Fine! Judge all you want, but married a lesbian, left a man at the altar, fell in love with a gay ice dancer, threw a girl's wooden leg in a fire, live in a box!",
-    "speaker": "monica",
-    "season": 4,
-    "difficulty": "hard",
-    "context": "Wütendes Gegenfeuer, als die ganze Freundesgruppe ein persönliches Geheimnis belächelt."
-  },
-  {
-    "id": "phoebe-01",
-    "quote": "Smelly cat, smelly cat, what are they feeding you?",
-    "speaker": "phoebe",
-    "season": 2,
-    "difficulty": "easy",
-    "context": "Der wohl berühmteste Gitarren-Hit aus dem Central Perk."
-  },
-  {
-    "id": "phoebe-02",
-    "quote": "He's her lobster!",
-    "speaker": "phoebe",
-    "season": 2,
-    "difficulty": "easy",
-    "context": "Romantische Tier-Metapher für ein Paar, das einfach für immer zusammengehört."
-  },
-  {
-    "id": "phoebe-03",
-    "quote": "Oh, I wish I could, but I don't want to.",
-    "speaker": "phoebe",
-    "season": 1,
-    "difficulty": "easy",
-    "context": "Die ehrlichste Absage der Seriengeschichte auf eine Bitte, beim Zusammenbauen zu helfen."
-  },
-  {
-    "id": "phoebe-04",
-    "quote": "My eyes! My eyes!",
-    "speaker": "phoebe",
-    "season": 5,
-    "difficulty": "easy",
-    "context": "Schockierter Aufschrei beim zufälligen Blick durch das gegenüberliegende Apartment-Fenster."
-  },
-  {
-    "id": "phoebe-05",
-    "quote": "I don't even have a 'pla'.",
-    "speaker": "phoebe",
-    "season": 1,
-    "difficulty": "medium",
-    "context": "Ehrliche Bestandsaufnahme in der großen Lebensplan-Krise auf dem Balkon."
-  },
-  {
-    "id": "phoebe-06",
-    "quote": "They don't know that we know they know we know!",
-    "speaker": "phoebe",
-    "season": 5,
-    "difficulty": "medium",
-    "context": "Aufgeregter Triumph mitten in einem legendären Versteckspiel um ein heimliches Paar."
-  },
-  {
-    "id": "phoebe-07",
-    "quote": "Oh no, I broke my favorite massage table? No, wait, I'm fine, I hate change.",
-    "speaker": "phoebe",
-    "season": 4,
-    "difficulty": "medium",
-    "context": "Eigenwillige Mischung aus Esoterik, Sturheit und trockenem Humor."
-  },
-  {
-    "id": "phoebe-08",
-    "quote": "Come on, Ross, you're a paleontologist. Dig a little deeper.",
-    "speaker": "phoebe",
-    "season": 5,
-    "difficulty": "medium",
-    "context": "Ein herrlich frecher Seitenhieb auf einen Doktor der Dinosaurierkunde."
-  },
-  {
-    "id": "phoebe-09",
-    "quote": "If we were in prison, you guys would be like my bitches.",
-    "speaker": "phoebe",
-    "season": 6,
-    "difficulty": "hard",
-    "context": "Trockene Einschätzung der Gruppendynamik nach einer unangenehmen Erfahrung."
-  },
-  {
-    "id": "phoebe-10",
-    "quote": "Something is wrong with the left phalange!",
-    "speaker": "phoebe",
-    "season": 10,
-    "difficulty": "hard",
-    "context": "Verzweifeltes Ablenkungsmanöver im allerletzten Moment vor dem Abflug nach Paris."
-  },
-  {
-    "id": "phoebe-11",
-    "quote": "Hello, I am Regina Phalange.",
-    "speaker": "phoebe",
-    "season": 5,
-    "difficulty": "hard",
-    "context": "Das wohl berühmteste Alter Ego der ganzen Serie — immer dann, wenn es ernst wird."
-  },
-  {
-    "id": "phoebe-12",
-    "quote": "This is my twin sister Ursula. She's evil.",
-    "speaker": "phoebe",
-    "season": 1,
-    "difficulty": "hard",
-    "context": "Knappe Zusammenfassung eines eher komplizierten Familienverhältnisses."
-  },
-  {
-    "id": "joey-01",
-    "quote": "How you doin'?",
-    "speaker": "joey",
-    "season": 4,
-    "difficulty": "easy",
-    "context": "Der legendärste Flirtspruch der gesamten Serie."
-  },
-  {
-    "id": "joey-02",
-    "quote": "Joey doesn't share food!",
-    "speaker": "joey",
-    "season": 10,
-    "difficulty": "easy",
-    "context": "Wütende Klarstellung bei einem Date, als jemand ungefragt nach den Pommes greift."
-  },
-  {
-    "id": "joey-03",
-    "quote": "It's a moo point. It's like a cow's opinion. It just doesn't matter. It's moo.",
-    "speaker": "joey",
-    "season": 7,
-    "difficulty": "easy",
-    "context": "Völlig überzeugte Lebensweisheit über eine eigentlich längst entschiedene Sache."
-  },
-  {
-    "id": "joey-04",
-    "quote": "Look at me! I'm Chandler! Could I BE wearing any more clothes?",
-    "speaker": "joey",
-    "season": 3,
-    "difficulty": "easy",
-    "context": "Legendäre Racheaktion mit wirklich sehr, sehr vielen Schichten Kleidung und Ausfallschritten."
-  },
-  {
-    "id": "joey-05",
-    "quote": "What's not to like? Custard, good. Jam, good. Meat, good!",
-    "speaker": "joey",
-    "season": 6,
-    "difficulty": "medium",
-    "context": "Unerschütterlicher Appetit bei einem ziemlich missglückten Thanksgiving-Nachtisch."
-  },
-  {
-    "id": "joey-06",
-    "quote": "Paper! Snow! A ghost!",
-    "speaker": "joey",
-    "season": 10,
-    "difficulty": "medium",
-    "context": "Höchst kreative Antworten in einer extrem spannenden TV-Quizshow."
-  },
-  {
-    "id": "joey-07",
-    "quote": "I'm curvy and I like it!",
-    "speaker": "joey",
-    "season": 9,
-    "difficulty": "medium",
-    "context": "Selbstbewusster Spruch, nachdem ein kleines Essen-zu-viel-Problem bemerkt wurde."
-  },
-  {
-    "id": "joey-08",
-    "quote": "Here come the meat sweats.",
-    "speaker": "joey",
-    "season": 8,
-    "difficulty": "medium",
-    "context": "Tapferer Kampf gegen einen riesigen Thanksgiving-Truthahn ganz allein."
-  },
-  {
-    "id": "joey-09",
-    "quote": "You can't just give up! Is that what a dinosaur would do?",
-    "speaker": "joey",
-    "season": 10,
-    "difficulty": "hard",
-    "context": "Rührend-skurrile Motivationsrede für einen niedergeschlagenen besten Freund."
-  },
-  {
-    "id": "joey-10",
-    "quote": "Je m'appelle Claude.",
-    "speaker": "joey",
-    "season": 10,
-    "difficulty": "hard",
-    "context": "Stolzer Versuch, vor einem wichtigen Casting angeblich fließend Französisch zu sprechen."
-  },
-  {
-    "id": "joey-11",
-    "quote": "These are my Thanksgiving pants!",
-    "speaker": "joey",
-    "season": 8,
-    "difficulty": "hard",
-    "context": "Clevere Kleidungsstrategie mit viel Platz für ein üppiges Festmahl."
-  },
-  {
-    "id": "joey-12",
-    "quote": "If he doesn't like you, this is all a moo point anyway — oh, I already have a fork in my pocket.",
-    "speaker": "joey",
-    "season": 7,
-    "difficulty": "hard",
-    "context": "Immer bestens vorbereitet, falls es plötzlich irgendwo Käsekuchen gibt."
-  },
-  {
-    "id": "chandler-01",
-    "quote": "Hi, I'm Chandler. I make jokes when I'm uncomfortable.",
-    "speaker": "chandler",
-    "season": 3,
-    "difficulty": "easy",
-    "context": "Selbsterkenntnis pur nach einem besonders peinlichen Smalltalk-Moment."
-  },
-  {
-    "id": "chandler-02",
-    "quote": "I'm not great at the advice. Can I interest you in a sarcastic comment?",
-    "speaker": "chandler",
-    "season": 8,
-    "difficulty": "easy",
-    "context": "Das ehrlichste Hilfsangebot der ganzen Sitcom-Welt."
-  },
-  {
-    "id": "chandler-03",
-    "quote": "Could this BE any more awkward?",
-    "speaker": "chandler",
-    "season": 1,
-    "difficulty": "easy",
-    "context": "Der typische Sprachrhythmus mit betontem „BE“ in einer unangenehmen Situation."
-  },
-  {
-    "id": "chandler-04",
-    "quote": "I'm hopeless and awkward and desperate for love!",
-    "speaker": "chandler",
-    "season": 6,
-    "difficulty": "easy",
-    "context": "Lautstarke, schonungslose Selbstbeschreibung bei einer Panikattacke über Beziehungen."
-  },
-  {
-    "id": "chandler-05",
-    "quote": "Okay, you have to stop the Q-tip when there's resistance!",
-    "speaker": "chandler",
-    "season": 2,
-    "difficulty": "medium",
-    "context": "Legendärer Seitenhieb, als ein Kumpel mal wieder eine besonders dumme Idee präsentiert."
-  },
-  {
-    "id": "chandler-06",
-    "quote": "It's always better to lie than to have the complicated discussion.",
-    "speaker": "chandler",
-    "season": 7,
-    "difficulty": "medium",
-    "context": "Fragwürdiger Beziehungstipp an einen sehr nervösen Freund."
-  },
-  {
-    "id": "chandler-07",
-    "quote": "What must it be like not to be crippled by fear and self-loathing?",
-    "speaker": "chandler",
-    "season": 2,
-    "difficulty": "medium",
-    "context": "Ehrliche Bewunderung für die scheinbar grenzenlose Lockerheit des Mitbewohners."
-  },
-  {
-    "id": "chandler-08",
-    "quote": "I say more dumb things before 9 A.M. than most people say all day.",
-    "speaker": "chandler",
-    "season": 4,
-    "difficulty": "medium",
-    "context": "Selbstironisches Geständnis nach einem verbalen Fehltritt am frühen Morgen."
-  },
-  {
-    "id": "chandler-09",
-    "quote": "I'm glad we're having a rehearsal dinner. I rarely practice my meals before I eat.",
-    "speaker": "chandler",
-    "season": 7,
-    "difficulty": "hard",
-    "context": "Trockener Humor rund um die Vorbereitungen zur eigenen Hochzeit."
-  },
-  {
-    "id": "chandler-10",
-    "quote": "I'm funny, right? What do you know, you're a door. You just like knock-knock jokes.",
-    "speaker": "chandler",
-    "season": 2,
-    "difficulty": "hard",
-    "context": "Wunderbar schräges Selbstgespräch mit einer verschlossenen Wohnungstür."
-  },
-  {
-    "id": "chandler-11",
-    "quote": "Until I was 25, I thought that the only response to 'I love you' was 'Oh, crap!'",
-    "speaker": "chandler",
-    "season": 5,
-    "difficulty": "hard",
-    "context": "Bitter-komische Reflexion über das eigene Bindungsproblem."
-  },
-  {
-    "id": "chandler-12",
-    "quote": "Gum would be perfection.",
-    "speaker": "chandler",
-    "season": 1,
-    "difficulty": "hard",
-    "context": "Hochnervöses Stammeln während eines legendären Blackouts im Geldautomaten-Vorraum."
-  },
-  {
-    "id": "ross-01",
-    "quote": "We were on a break!",
-    "speaker": "ross",
-    "season": 3,
-    "difficulty": "easy",
-    "context": "Der wohl am häufigsten geschriene Satz in der gesamten Seriengeschichte."
-  },
-  {
-    "id": "ross-02",
-    "quote": "Pivot! Pivot! PIVOT! Shut up! Shut up! Shut up!",
-    "speaker": "ross",
-    "season": 5,
-    "difficulty": "easy",
-    "context": "Beim völlig aussichtslosen Versuch, ein neues Sofa durch ein enges Treppenhaus zu bugsieren."
-  },
-  {
-    "id": "ross-03",
-    "quote": "Unagi! A state of total awareness.",
-    "speaker": "ross",
-    "season": 6,
-    "difficulty": "easy",
-    "context": "Selbstbewusster Vortrag über Selbstverteidigung — der leider eher an Sushi erinnert."
-  },
-  {
-    "id": "ross-04",
-    "quote": "MY SANDWICH?!!",
-    "speaker": "ross",
-    "season": 5,
-    "difficulty": "easy",
-    "context": "Dramatischer Wutausbruch, der selbst die Tauben im Park erschreckt."
-  },
-  {
-    "id": "ross-05",
-    "quote": "I'm fine! Totally fine! I don't know why it's coming out all loud and squeaky!",
-    "speaker": "ross",
-    "season": 10,
-    "difficulty": "medium",
-    "context": "Nervöses Abendessen mit viel zu heißen Fajitas und sehr hoher Stimme."
-  },
-  {
-    "id": "ross-06",
-    "quote": "I am a neat guy!",
-    "speaker": "ross",
-    "season": 6,
-    "difficulty": "medium",
-    "context": "Leidenschaftlicher Versuch, vor dem Vater der neuen Freundin einen guten Eindruck zu machen."
-  },
-  {
-    "id": "ross-07",
-    "quote": "I grew up with Monica. If you didn't eat fast, you didn't eat.",
-    "speaker": "ross",
-    "season": 3,
-    "difficulty": "medium",
-    "context": "Verständliche Erklärung für das eigene, erstaunlich hohe Ess-Tempo."
-  },
-  {
-    "id": "ross-08",
-    "quote": "The lotion and the powder have made a paste!",
-    "speaker": "ross",
-    "season": 5,
-    "difficulty": "medium",
-    "context": "Panischer Hilferuf per Telefon aus einem Badezimmer wegen einer zu engen Lederhose."
-  },
-  {
-    "id": "ross-09",
-    "quote": "I'm the holiday armadillo!",
-    "speaker": "ross",
-    "season": 7,
-    "difficulty": "hard",
-    "context": "Kreative Kostüm-Notlösung zu Weihnachten und Chanukka."
-  },
-  {
-    "id": "ross-10",
-    "quote": "Mississippilessly?!",
-    "speaker": "ross",
-    "season": 10,
-    "difficulty": "hard",
-    "context": "Fassungslose Nachfrage im Sonnenstudio, nachdem beim Zählen etwas schiefgelaufen ist."
-  },
-  {
-    "id": "ross-11",
-    "quote": "You threw my sandwich away! My sandwich? My sandwich!",
-    "speaker": "ross",
-    "season": 5,
-    "difficulty": "hard",
-    "context": "Die Tragödie um das heilige Reste-Sandwich mit dem „Moist Maker“."
-  },
-  {
-    "id": "ross-12",
-    "quote": "Red Ross!",
-    "speaker": "ross",
-    "season": 3,
-    "difficulty": "hard",
-    "context": "Dramatischer Spitzname für den Moment, in dem die Beherrschung endgültig reißt."
-  }
+    {
+        "id":  "rachel-01",
+        "quote":  "It\u0027s like all my life everyone has always told me, \u0027You\u0027re a shoe!\u0027",
+        "speaker":  "rachel",
+        "season":  1,
+        "difficulty":  "easy",
+        "context":  "Direkt in der Pilotfolge nach der geplatzten Hochzeit und dem spontanen Neustart in New York.",
+        "curated":  true
+    },
+    {
+        "id":  "rachel-02",
+        "quote":  "No uterus, no opinion!",
+        "speaker":  "rachel",
+        "season":  8,
+        "difficulty":  "easy",
+        "context":  "Klare Ansage, als bei Schwangerschaftsbeschwerden zu viel ungefragter Rat von der Männerseite kommt.",
+        "curated":  true
+    },
+    {
+        "id":  "rachel-03",
+        "quote":  "Isn\u0027t that just kick-you-in-the-crotch, spit-on-your-neck fantastic?",
+        "speaker":  "rachel",
+        "season":  2,
+        "difficulty":  "easy",
+        "context":  "Sarkastischer Jubel über die Nachricht, dass ein neues Pärchen zusammen eine Katze adoptiert.",
+        "curated":  true
+    },
+    {
+        "id":  "rachel-04",
+        "quote":  "I got off the plane.",
+        "speaker":  "rachel",
+        "season":  10,
+        "difficulty":  "easy",
+        "context":  "Einer der emotionalsten Sätze überhaupt im großen Serienfinale.",
+        "curated":  true
+    },
+    {
+        "id":  "rachel-05",
+        "quote":  "How do you expect me to grow if you won\u0027t let me blow?",
+        "speaker":  "rachel",
+        "season":  1,
+        "difficulty":  "medium",
+        "context":  "Während einer erstaunlich ernst genommenen Pokerrunde gegen die Jungs.",
+        "curated":  true
+    },
+    {
+        "id":  "rachel-06",
+        "quote":  "Oh, I\u0027m sorry. Did my back hurt your knife?",
+        "speaker":  "rachel",
+        "season":  2,
+        "difficulty":  "medium",
+        "context":  "Eiskalte Antwort an eine alte Freundin, die auf der Verlobungsfeier etwas Unschönes ausplaudert.",
+        "curated":  true
+    },
+    {
+        "id":  "rachel-07",
+        "quote":  "He\u0027s so pretty I want to cry.",
+        "speaker":  "rachel",
+        "season":  7,
+        "difficulty":  "medium",
+        "context":  "Beim ersten Schwärmen für einen brandneuen, sehr attraktiven Assistenten im Modebüro.",
+        "curated":  true
+    },
+    {
+        "id":  "rachel-08",
+        "quote":  "It tastes like feet!",
+        "speaker":  "rachel",
+        "season":  6,
+        "difficulty":  "medium",
+        "context":  "Das vernichtende Urteil über ein etwas zu kreatives Thanksgiving-Dessert.",
+        "curated":  true
+    },
+    {
+        "id":  "rachel-09",
+        "quote":  "I\u0027m gonna go get one of those job things.",
+        "speaker":  "rachel",
+        "season":  1,
+        "difficulty":  "hard",
+        "context":  "Kurz nachdem alle Kreditkarten feierlich in Stücke geschnitten wurden.",
+        "curated":  true
+    },
+    {
+        "id":  "rachel-10",
+        "quote":  "Well, maybe I don\u0027t need your money! Wait, wait, I said maybe!",
+        "speaker":  "rachel",
+        "season":  1,
+        "difficulty":  "hard",
+        "context":  "Panisches Zurückrudern am Telefon während eines hitzigen Gesprächs mit dem Vater.",
+        "curated":  true
+    },
+    {
+        "id":  "rachel-11",
+        "quote":  "That\u0027s not even a word!",
+        "speaker":  "rachel",
+        "season":  4,
+        "difficulty":  "hard",
+        "context":  "Verzweifelter Aufschrei mitten in einem berüchtigten Apartment-Quiz.",
+        "curated":  true
+    },
+    {
+        "id":  "rachel-12",
+        "quote":  "I\u0027m not even a waitress anymore — wait, why am I still carrying this tray?",
+        "speaker":  "rachel",
+        "season":  3,
+        "difficulty":  "hard",
+        "context":  "Aus der Zeit des Abschieds vom Kaffeehaus-Job — ein typischer Central-Perk-Moment.",
+        "curated":  true
+    },
+    {
+        "id":  "monica-01",
+        "quote":  "Welcome to the real world. It sucks. You\u0027re gonna love it!",
+        "speaker":  "monica",
+        "season":  1,
+        "difficulty":  "easy",
+        "context":  "Aufmunternde Umarmung direkt in der Pilotfolge nach dem Abschied von den Kreditkarten.",
+        "curated":  true
+    },
+    {
+        "id":  "monica-02",
+        "quote":  "I KNOW!",
+        "speaker":  "monica",
+        "season":  4,
+        "difficulty":  "easy",
+        "context":  "Ein lautstarkes Markenzeichen, das in unzähligen Folgen durch das Apartment hallt.",
+        "curated":  true
+    },
+    {
+        "id":  "monica-03",
+        "quote":  "Seven! Seven! Seven! Seven!",
+        "speaker":  "monica",
+        "season":  4,
+        "difficulty":  "easy",
+        "context":  "Unvergessliche Aufzählung der wichtigsten Zahlen auf einer kleinen Skizze.",
+        "curated":  true
+    },
+    {
+        "id":  "monica-04",
+        "quote":  "Rules are good! Rules help control the fun!",
+        "speaker":  "monica",
+        "season":  2,
+        "difficulty":  "easy",
+        "context":  "Voller Überzeugung, als der Rest der Truppe über zu strenge Spiel- und Hausregeln stöhnt.",
+        "curated":  true
+    },
+    {
+        "id":  "monica-05",
+        "quote":  "I\u0027m breezy!",
+        "speaker":  "monica",
+        "season":  2,
+        "difficulty":  "medium",
+        "context":  "Verkrampfter Versuch, beim Hinterlassen einer Mailbox-Nachricht ganz locker zu klingen.",
+        "curated":  true
+    },
+    {
+        "id":  "monica-06",
+        "quote":  "If I\u0027m harsh with you, it\u0027s only because you\u0027re doing it wrong.",
+        "speaker":  "monica",
+        "season":  7,
+        "difficulty":  "medium",
+        "context":  "Komplett ernst gemeintes Kompliment bei der Organisation einer Feier.",
+        "curated":  true
+    },
+    {
+        "id":  "monica-07",
+        "quote":  "I\u0027ve got eleven categories of towels!",
+        "speaker":  "monica",
+        "season":  4,
+        "difficulty":  "medium",
+        "context":  "Stolzer Beweis für perfekte Ordnung — von „everyday use“ bis „fancy guest“.",
+        "curated":  true
+    },
+    {
+        "id":  "monica-08",
+        "quote":  "What? I\u0027m not allowed to want things? Fine, I\u0027m loud!",
+        "speaker":  "monica",
+        "season":  10,
+        "difficulty":  "medium",
+        "context":  "Leidenschaftliche Verteidigung der eigenen, eher direkten Art.",
+        "curated":  true
+    },
+    {
+        "id":  "monica-09",
+        "quote":  "Why is your family Scottish?",
+        "speaker":  "monica",
+        "season":  7,
+        "difficulty":  "hard",
+        "context":  "Völlig überforderte Frage bei der Hochzeitsplanung rund um Dudelsäcke.",
+        "curated":  true
+    },
+    {
+        "id":  "monica-10",
+        "quote":  "You can\u0027t beat me! I\u0027m the hostess!",
+        "speaker":  "monica",
+        "season":  4,
+        "difficulty":  "hard",
+        "context":  "Ehrgeiziger Ausbruch mitten in einem Spielabend im eigenen Wohnzimmer.",
+        "curated":  true
+    },
+    {
+        "id":  "monica-11",
+        "quote":  "Wait, I\u0027m getting married! I don\u0027t want to talk about my cousin\u0027s bad hair!",
+        "speaker":  "monica",
+        "season":  7,
+        "difficulty":  "hard",
+        "context":  "Typische Stresswelle kurz vor dem großen Hochzeitstag.",
+        "curated":  true
+    },
+    {
+        "id":  "monica-12",
+        "quote":  "Fine! Judge all you want, but married a lesbian, left a man at the altar, fell in love with a gay ice dancer, threw a girl\u0027s wooden leg in a fire, live in a box!",
+        "speaker":  "monica",
+        "season":  4,
+        "difficulty":  "hard",
+        "context":  "Wütendes Gegenfeuer, als die ganze Freundesgruppe ein persönliches Geheimnis belächelt.",
+        "curated":  true
+    },
+    {
+        "id":  "phoebe-01",
+        "quote":  "Smelly cat, smelly cat, what are they feeding you?",
+        "speaker":  "phoebe",
+        "season":  2,
+        "difficulty":  "easy",
+        "context":  "Der wohl berühmteste Gitarren-Hit aus dem Central Perk.",
+        "curated":  true
+    },
+    {
+        "id":  "phoebe-02",
+        "quote":  "He\u0027s her lobster!",
+        "speaker":  "phoebe",
+        "season":  2,
+        "difficulty":  "easy",
+        "context":  "Romantische Tier-Metapher für ein Paar, das einfach für immer zusammengehört.",
+        "curated":  true
+    },
+    {
+        "id":  "phoebe-03",
+        "quote":  "Oh, I wish I could, but I don\u0027t want to.",
+        "speaker":  "phoebe",
+        "season":  1,
+        "difficulty":  "easy",
+        "context":  "Die ehrlichste Absage der Seriengeschichte auf eine Bitte, beim Zusammenbauen zu helfen.",
+        "curated":  true
+    },
+    {
+        "id":  "phoebe-04",
+        "quote":  "My eyes! My eyes!",
+        "speaker":  "phoebe",
+        "season":  5,
+        "difficulty":  "easy",
+        "context":  "Schockierter Aufschrei beim zufälligen Blick durch das gegenüberliegende Apartment-Fenster.",
+        "curated":  true
+    },
+    {
+        "id":  "phoebe-05",
+        "quote":  "I don\u0027t even have a \u0027pla\u0027.",
+        "speaker":  "phoebe",
+        "season":  1,
+        "difficulty":  "medium",
+        "context":  "Ehrliche Bestandsaufnahme in der großen Lebensplan-Krise auf dem Balkon.",
+        "curated":  true
+    },
+    {
+        "id":  "phoebe-06",
+        "quote":  "They don\u0027t know that we know they know we know!",
+        "speaker":  "phoebe",
+        "season":  5,
+        "difficulty":  "medium",
+        "context":  "Aufgeregter Triumph mitten in einem legendären Versteckspiel um ein heimliches Paar.",
+        "curated":  true
+    },
+    {
+        "id":  "phoebe-07",
+        "quote":  "Oh no, I broke my favorite massage table? No, wait, I\u0027m fine, I hate change.",
+        "speaker":  "phoebe",
+        "season":  4,
+        "difficulty":  "medium",
+        "context":  "Eigenwillige Mischung aus Esoterik, Sturheit und trockenem Humor.",
+        "curated":  true
+    },
+    {
+        "id":  "phoebe-08",
+        "quote":  "Come on, Ross, you\u0027re a paleontologist. Dig a little deeper.",
+        "speaker":  "phoebe",
+        "season":  5,
+        "difficulty":  "medium",
+        "context":  "Ein herrlich frecher Seitenhieb auf einen Doktor der Dinosaurierkunde.",
+        "curated":  true
+    },
+    {
+        "id":  "phoebe-09",
+        "quote":  "If we were in prison, you guys would be like my bitches.",
+        "speaker":  "phoebe",
+        "season":  6,
+        "difficulty":  "hard",
+        "context":  "Trockene Einschätzung der Gruppendynamik nach einer unangenehmen Erfahrung.",
+        "curated":  true
+    },
+    {
+        "id":  "phoebe-10",
+        "quote":  "Something is wrong with the left phalange!",
+        "speaker":  "phoebe",
+        "season":  10,
+        "difficulty":  "hard",
+        "context":  "Verzweifeltes Ablenkungsmanöver im allerletzten Moment vor dem Abflug nach Paris.",
+        "curated":  true
+    },
+    {
+        "id":  "phoebe-11",
+        "quote":  "Hello, I am Regina Phalange.",
+        "speaker":  "phoebe",
+        "season":  5,
+        "difficulty":  "hard",
+        "context":  "Das wohl berühmteste Alter Ego der ganzen Serie — immer dann, wenn es ernst wird.",
+        "curated":  true
+    },
+    {
+        "id":  "phoebe-12",
+        "quote":  "This is my twin sister Ursula. She\u0027s evil.",
+        "speaker":  "phoebe",
+        "season":  1,
+        "difficulty":  "hard",
+        "context":  "Knappe Zusammenfassung eines eher komplizierten Familienverhältnisses.",
+        "curated":  true
+    },
+    {
+        "id":  "joey-01",
+        "quote":  "How you doin\u0027?",
+        "speaker":  "joey",
+        "season":  4,
+        "difficulty":  "easy",
+        "context":  "Der legendärste Flirtspruch der gesamten Serie.",
+        "curated":  true
+    },
+    {
+        "id":  "joey-02",
+        "quote":  "Joey doesn\u0027t share food!",
+        "speaker":  "joey",
+        "season":  10,
+        "difficulty":  "easy",
+        "context":  "Wütende Klarstellung bei einem Date, als jemand ungefragt nach den Pommes greift.",
+        "curated":  true
+    },
+    {
+        "id":  "joey-03",
+        "quote":  "It\u0027s a moo point. It\u0027s like a cow\u0027s opinion. It just doesn\u0027t matter. It\u0027s moo.",
+        "speaker":  "joey",
+        "season":  7,
+        "difficulty":  "easy",
+        "context":  "Völlig überzeugte Lebensweisheit über eine eigentlich längst entschiedene Sache.",
+        "curated":  true
+    },
+    {
+        "id":  "joey-04",
+        "quote":  "Look at me! I\u0027m Chandler! Could I BE wearing any more clothes?",
+        "speaker":  "joey",
+        "season":  3,
+        "difficulty":  "easy",
+        "context":  "Legendäre Racheaktion mit wirklich sehr, sehr vielen Schichten Kleidung und Ausfallschritten.",
+        "curated":  true
+    },
+    {
+        "id":  "joey-05",
+        "quote":  "What\u0027s not to like? Custard, good. Jam, good. Meat, good!",
+        "speaker":  "joey",
+        "season":  6,
+        "difficulty":  "medium",
+        "context":  "Unerschütterlicher Appetit bei einem ziemlich missglückten Thanksgiving-Nachtisch.",
+        "curated":  true
+    },
+    {
+        "id":  "joey-06",
+        "quote":  "Paper! Snow! A ghost!",
+        "speaker":  "joey",
+        "season":  10,
+        "difficulty":  "medium",
+        "context":  "Höchst kreative Antworten in einer extrem spannenden TV-Quizshow.",
+        "curated":  true
+    },
+    {
+        "id":  "joey-07",
+        "quote":  "I\u0027m curvy and I like it!",
+        "speaker":  "joey",
+        "season":  9,
+        "difficulty":  "medium",
+        "context":  "Selbstbewusster Spruch, nachdem ein kleines Essen-zu-viel-Problem bemerkt wurde.",
+        "curated":  true
+    },
+    {
+        "id":  "joey-08",
+        "quote":  "Here come the meat sweats.",
+        "speaker":  "joey",
+        "season":  8,
+        "difficulty":  "medium",
+        "context":  "Tapferer Kampf gegen einen riesigen Thanksgiving-Truthahn ganz allein.",
+        "curated":  true
+    },
+    {
+        "id":  "joey-09",
+        "quote":  "You can\u0027t just give up! Is that what a dinosaur would do?",
+        "speaker":  "joey",
+        "season":  10,
+        "difficulty":  "hard",
+        "context":  "Rührend-skurrile Motivationsrede für einen niedergeschlagenen besten Freund.",
+        "curated":  true
+    },
+    {
+        "id":  "joey-10",
+        "quote":  "Je m\u0027appelle Claude.",
+        "speaker":  "joey",
+        "season":  10,
+        "difficulty":  "hard",
+        "context":  "Stolzer Versuch, vor einem wichtigen Casting angeblich fließend Französisch zu sprechen.",
+        "curated":  true
+    },
+    {
+        "id":  "joey-11",
+        "quote":  "These are my Thanksgiving pants!",
+        "speaker":  "joey",
+        "season":  8,
+        "difficulty":  "hard",
+        "context":  "Clevere Kleidungsstrategie mit viel Platz für ein üppiges Festmahl.",
+        "curated":  true
+    },
+    {
+        "id":  "joey-12",
+        "quote":  "If he doesn\u0027t like you, this is all a moo point anyway — oh, I already have a fork in my pocket.",
+        "speaker":  "joey",
+        "season":  7,
+        "difficulty":  "hard",
+        "context":  "Immer bestens vorbereitet, falls es plötzlich irgendwo Käsekuchen gibt.",
+        "curated":  true
+    },
+    {
+        "id":  "chandler-01",
+        "quote":  "Hi, I\u0027m Chandler. I make jokes when I\u0027m uncomfortable.",
+        "speaker":  "chandler",
+        "season":  3,
+        "difficulty":  "easy",
+        "context":  "Selbsterkenntnis pur nach einem besonders peinlichen Smalltalk-Moment.",
+        "curated":  true
+    },
+    {
+        "id":  "chandler-02",
+        "quote":  "I\u0027m not great at the advice. Can I interest you in a sarcastic comment?",
+        "speaker":  "chandler",
+        "season":  8,
+        "difficulty":  "easy",
+        "context":  "Das ehrlichste Hilfsangebot der ganzen Sitcom-Welt.",
+        "curated":  true
+    },
+    {
+        "id":  "chandler-03",
+        "quote":  "Could this BE any more awkward?",
+        "speaker":  "chandler",
+        "season":  1,
+        "difficulty":  "easy",
+        "context":  "Der typische Sprachrhythmus mit betontem „BE“ in einer unangenehmen Situation.",
+        "curated":  true
+    },
+    {
+        "id":  "chandler-04",
+        "quote":  "I\u0027m hopeless and awkward and desperate for love!",
+        "speaker":  "chandler",
+        "season":  6,
+        "difficulty":  "easy",
+        "context":  "Lautstarke, schonungslose Selbstbeschreibung bei einer Panikattacke über Beziehungen.",
+        "curated":  true
+    },
+    {
+        "id":  "chandler-05",
+        "quote":  "Okay, you have to stop the Q-tip when there\u0027s resistance!",
+        "speaker":  "chandler",
+        "season":  2,
+        "difficulty":  "medium",
+        "context":  "Legendärer Seitenhieb, als ein Kumpel mal wieder eine besonders dumme Idee präsentiert.",
+        "curated":  true
+    },
+    {
+        "id":  "chandler-06",
+        "quote":  "It\u0027s always better to lie than to have the complicated discussion.",
+        "speaker":  "chandler",
+        "season":  7,
+        "difficulty":  "medium",
+        "context":  "Fragwürdiger Beziehungstipp an einen sehr nervösen Freund.",
+        "curated":  true
+    },
+    {
+        "id":  "chandler-07",
+        "quote":  "What must it be like not to be crippled by fear and self-loathing?",
+        "speaker":  "chandler",
+        "season":  2,
+        "difficulty":  "medium",
+        "context":  "Ehrliche Bewunderung für die scheinbar grenzenlose Lockerheit des Mitbewohners.",
+        "curated":  true
+    },
+    {
+        "id":  "chandler-08",
+        "quote":  "I say more dumb things before 9 A.M. than most people say all day.",
+        "speaker":  "chandler",
+        "season":  4,
+        "difficulty":  "medium",
+        "context":  "Selbstironisches Geständnis nach einem verbalen Fehltritt am frühen Morgen.",
+        "curated":  true
+    },
+    {
+        "id":  "chandler-09",
+        "quote":  "I\u0027m glad we\u0027re having a rehearsal dinner. I rarely practice my meals before I eat.",
+        "speaker":  "chandler",
+        "season":  7,
+        "difficulty":  "hard",
+        "context":  "Trockener Humor rund um die Vorbereitungen zur eigenen Hochzeit.",
+        "curated":  true
+    },
+    {
+        "id":  "chandler-10",
+        "quote":  "I\u0027m funny, right? What do you know, you\u0027re a door. You just like knock-knock jokes.",
+        "speaker":  "chandler",
+        "season":  2,
+        "difficulty":  "hard",
+        "context":  "Wunderbar schräges Selbstgespräch mit einer verschlossenen Wohnungstür.",
+        "curated":  true
+    },
+    {
+        "id":  "chandler-11",
+        "quote":  "Until I was 25, I thought that the only response to \u0027I love you\u0027 was \u0027Oh, crap!\u0027",
+        "speaker":  "chandler",
+        "season":  5,
+        "difficulty":  "hard",
+        "context":  "Bitter-komische Reflexion über das eigene Bindungsproblem.",
+        "curated":  true
+    },
+    {
+        "id":  "chandler-12",
+        "quote":  "Gum would be perfection.",
+        "speaker":  "chandler",
+        "season":  1,
+        "difficulty":  "hard",
+        "context":  "Hochnervöses Stammeln während eines legendären Blackouts im Geldautomaten-Vorraum.",
+        "curated":  true
+    },
+    {
+        "id":  "ross-01",
+        "quote":  "We were on a break!",
+        "speaker":  "ross",
+        "season":  3,
+        "difficulty":  "easy",
+        "context":  "Der wohl am häufigsten geschriene Satz in der gesamten Seriengeschichte.",
+        "curated":  true
+    },
+    {
+        "id":  "ross-02",
+        "quote":  "Pivot! Pivot! PIVOT! Shut up! Shut up! Shut up!",
+        "speaker":  "ross",
+        "season":  5,
+        "difficulty":  "easy",
+        "context":  "Beim völlig aussichtslosen Versuch, ein neues Sofa durch ein enges Treppenhaus zu bugsieren.",
+        "curated":  true
+    },
+    {
+        "id":  "ross-03",
+        "quote":  "Unagi! A state of total awareness.",
+        "speaker":  "ross",
+        "season":  6,
+        "difficulty":  "easy",
+        "context":  "Selbstbewusster Vortrag über Selbstverteidigung — der leider eher an Sushi erinnert.",
+        "curated":  true
+    },
+    {
+        "id":  "ross-04",
+        "quote":  "MY SANDWICH?!!",
+        "speaker":  "ross",
+        "season":  5,
+        "difficulty":  "easy",
+        "context":  "Dramatischer Wutausbruch, der selbst die Tauben im Park erschreckt.",
+        "curated":  true
+    },
+    {
+        "id":  "ross-05",
+        "quote":  "I\u0027m fine! Totally fine! I don\u0027t know why it\u0027s coming out all loud and squeaky!",
+        "speaker":  "ross",
+        "season":  10,
+        "difficulty":  "medium",
+        "context":  "Nervöses Abendessen mit viel zu heißen Fajitas und sehr hoher Stimme.",
+        "curated":  true
+    },
+    {
+        "id":  "ross-06",
+        "quote":  "I am a neat guy!",
+        "speaker":  "ross",
+        "season":  6,
+        "difficulty":  "medium",
+        "context":  "Leidenschaftlicher Versuch, vor dem Vater der neuen Freundin einen guten Eindruck zu machen.",
+        "curated":  true
+    },
+    {
+        "id":  "ross-07",
+        "quote":  "I grew up with Monica. If you didn\u0027t eat fast, you didn\u0027t eat.",
+        "speaker":  "ross",
+        "season":  3,
+        "difficulty":  "medium",
+        "context":  "Verständliche Erklärung für das eigene, erstaunlich hohe Ess-Tempo.",
+        "curated":  true
+    },
+    {
+        "id":  "ross-08",
+        "quote":  "The lotion and the powder have made a paste!",
+        "speaker":  "ross",
+        "season":  5,
+        "difficulty":  "medium",
+        "context":  "Panischer Hilferuf per Telefon aus einem Badezimmer wegen einer zu engen Lederhose.",
+        "curated":  true
+    },
+    {
+        "id":  "ross-09",
+        "quote":  "I\u0027m the holiday armadillo!",
+        "speaker":  "ross",
+        "season":  7,
+        "difficulty":  "hard",
+        "context":  "Kreative Kostüm-Notlösung zu Weihnachten und Chanukka.",
+        "curated":  true
+    },
+    {
+        "id":  "ross-10",
+        "quote":  "Mississippilessly?!",
+        "speaker":  "ross",
+        "season":  10,
+        "difficulty":  "hard",
+        "context":  "Fassungslose Nachfrage im Sonnenstudio, nachdem beim Zählen etwas schiefgelaufen ist.",
+        "curated":  true
+    },
+    {
+        "id":  "ross-11",
+        "quote":  "You threw my sandwich away! My sandwich? My sandwich!",
+        "speaker":  "ross",
+        "season":  5,
+        "difficulty":  "hard",
+        "context":  "Die Tragödie um das heilige Reste-Sandwich mit dem „Moist Maker“.",
+        "curated":  true
+    },
+    {
+        "id":  "ross-12",
+        "quote":  "Red Ross!",
+        "speaker":  "ross",
+        "season":  3,
+        "difficulty":  "hard",
+        "context":  "Dramatischer Spitzname für den Moment, in dem die Beherrschung endgültig reißt.",
+        "curated":  true
+    },
+    {
+        "id":  "rachel-t001",
+        "quote":  "Daddy... Daddy... Daddy, why whyyy would I sleep with Billy Dreskin? His father tried to put you out of business!...dead!",
+        "speaker":  "rachel",
+        "season":  1,
+        "episode":  17,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 17 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t002",
+        "quote":  "He just kept asking, and asking, and asking, and asking, and asking, and asking.",
+        "speaker":  "rachel",
+        "season":  2,
+        "episode":  13,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 13 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t003",
+        "quote":  "That\u0027s all right. I mean hard is it to get a couple drinks right, huh?",
+        "speaker":  "rachel",
+        "season":  3,
+        "episode":  6,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 3, Folge 6 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t004",
+        "quote":  "Y\u0027know when I locked myself in the bathroom at my wedding, it was because I was trying to pop the window out of the frame.",
+        "speaker":  "rachel",
+        "season":  4,
+        "episode":  24,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 24 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t005",
+        "quote":  "That\u0027s crazy! You can\u0027t do that! What are you going to tell her? Oh God. Ohh, you already agreed to this, haven\u0027t you?",
+        "speaker":  "rachel",
+        "season":  5,
+        "episode":  5,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 5, Folge 5 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t006",
+        "quote":  "You guys! It was bananas, cream, and beef! I-I just cannot believe that you ate that so that I wouldn\u0027t feel bad!",
+        "speaker":  "rachel",
+        "season":  6,
+        "episode":  9,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 6, Folge 9 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t007",
+        "quote":  "Me either. Umm, all right, first thing I need you to do is go downstairs and find a women named Hilda and tell her to go home.",
+        "speaker":  "rachel",
+        "season":  7,
+        "episode":  4,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 7, Folge 4 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t008",
+        "quote":  "I don\u0027t know, I\u0027d leave it on the changing table? What?! What\u0027d I do? What\u0027d I do?!",
+        "speaker":  "rachel",
+        "season":  8,
+        "episode":  20,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 8, Folge 20 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t009",
+        "quote":  "whhh wait, you\u0027re gonna leave my party to take care of a box of rats?",
+        "speaker":  "rachel",
+        "season":  9,
+        "episode":  12,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 9, Folge 12 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t010",
+        "quote":  "When the Louis Vuitton people found out that Ralph Lauren wanted me back, the offered me more money! Isn\u0027t that great?",
+        "speaker":  "rachel",
+        "season":  10,
+        "episode":  15,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 10, Folge 15 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t011",
+        "quote":  "Look-look-look-look-look, my first pay check! Look at the window, there\u0027s my name! Hi, me!",
+        "speaker":  "rachel",
+        "season":  1,
+        "episode":  4,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 4 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t012",
+        "quote":  "Cats, how long do they live figuring you don\u0027t... y\u0027know, throw \u0027em under a bus or something?",
+        "speaker":  "rachel",
+        "season":  2,
+        "episode":  7,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 7 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t013",
+        "quote":  "I\u0027m training to be better at a job that I hate, my life officially sucks.",
+        "speaker":  "rachel",
+        "season":  3,
+        "episode":  10,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 3, Folge 10 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t014",
+        "quote":  "When she sees that you\u0027re gone, she\u0027s gonna know that I let you out, and that I was in here, and I\u0027m gonna get fired!",
+        "speaker":  "rachel",
+        "season":  4,
+        "episode":  3,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 3 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t015",
+        "quote":  "That\u0027s good enough. Right? Okay, well umm, I\u0027m gonna go look at my books!",
+        "speaker":  "rachel",
+        "season":  5,
+        "episode":  12,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 5, Folge 12 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t016",
+        "quote":  "Now, she thinks that I made out with him and I did it to get her job.",
+        "speaker":  "rachel",
+        "season":  6,
+        "episode":  8,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 6, Folge 8 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t017",
+        "quote":  "I can\u0027t let him go out that way, he\u0027s got a meeting. You\u0027ve got something here on your back.",
+        "speaker":  "rachel",
+        "season":  7,
+        "episode":  16,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 7, Folge 16 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t018",
+        "quote":  "Whoa! My God! So what, you all just joined together to hate me?! Who else was in this club?",
+        "speaker":  "rachel",
+        "season":  8,
+        "episode":  9,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 8, Folge 9 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t019",
+        "quote":  "Not working with me, Joe! Here\u0027s the thing: lately I have been having thoughts musings, if you will!",
+        "speaker":  "rachel",
+        "season":  9,
+        "episode":  24,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 9, Folge 24 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t020",
+        "quote":  "I am sorry, I don\u0027t know, I am sorry, I don\u0027t know why I did that!",
+        "speaker":  "rachel",
+        "season":  10,
+        "episode":  3,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 10, Folge 3 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t021",
+        "quote":  "They\u0027re my new \u0027I don\u0027t need a job, I don\u0027t need my parents, I\u0027ve got great boots\u0027 boots!",
+        "speaker":  "rachel",
+        "season":  1,
+        "episode":  1,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 1 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t022",
+        "quote":  "I can see that. I... just one phone call, I\u0027ll be very quick, I\u0027ll even pay for it myself. OK, you\u0027re bein\u0027 a little weird about your phone.",
+        "speaker":  "rachel",
+        "season":  2,
+        "episode":  7,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 7 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t023",
+        "quote":  "Honey um, honey, you do realise that we don\u0027t keep the women\u0027s lingerie here in the office?",
+        "speaker":  "rachel",
+        "season":  3,
+        "episode":  20,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 3, Folge 20 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t024",
+        "quote":  "I mean maybe you didn\u0027t hear about a serious relationship called me and Joshua?",
+        "speaker":  "rachel",
+        "season":  4,
+        "episode":  20,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 20 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t025",
+        "quote":  "Excuse me, can I, can I bum one of those? Y\u0027know what, actually... Okay, okay, okay, what\u0027s so funny over here?",
+        "speaker":  "rachel",
+        "season":  5,
+        "episode":  18,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 5, Folge 18 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t026",
+        "quote":  "Really? Okay. Okay, I-I\u0027ll go upstairs. If-if you get me something from the car.",
+        "speaker":  "rachel",
+        "season":  6,
+        "episode":  22,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 6, Folge 22 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t027",
+        "quote":  "The logic is, that there are two of us and we are both strong enough to break a chair in half!",
+        "speaker":  "rachel",
+        "season":  7,
+        "episode":  13,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 7, Folge 13 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t028",
+        "quote":  "I\u0027ve just been thinking about how my baby and I are gonna be all alone.",
+        "speaker":  "rachel",
+        "season":  8,
+        "episode":  24,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 8, Folge 24 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t029",
+        "quote":  "Jealous of what? Of your lack of responsiblity? You, your immaturity? Your total disregard of other people\u0027s feelings?",
+        "speaker":  "rachel",
+        "season":  9,
+        "episode":  8,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 9, Folge 8 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t030",
+        "quote":  "I don\u0027t care that you left. I\u0027m just glad that you\u0027re here. Thanks you guys!",
+        "speaker":  "rachel",
+        "season":  10,
+        "episode":  4,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 10, Folge 4 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t031",
+        "quote":  "Really? Just casually strewn about in that reckless haphazard manner?",
+        "speaker":  "rachel",
+        "season":  1,
+        "episode":  6,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 1, Folge 6 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t032",
+        "quote":  "I know you did. I\u0027m just gonna deal with it, I\u0027m just gonna deal with it. I gotta get out of here.",
+        "speaker":  "rachel",
+        "season":  2,
+        "episode":  1,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 1 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t033",
+        "quote":  "Here we go. I\u0027m serving my last cup of coffee. There you go. Enjoy.",
+        "speaker":  "rachel",
+        "season":  3,
+        "episode":  10,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 3, Folge 10 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t034",
+        "quote":  "I did it! Oh! I finished it! I did it all by myself! And there\u0027s nobody to hug!",
+        "speaker":  "rachel",
+        "season":  4,
+        "episode":  6,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 6 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t035",
+        "quote":  "Be-because I didn\u0027t want him to think I was stupid! I mean, that was really embarrassing what happened to you!",
+        "speaker":  "rachel",
+        "season":  5,
+        "episode":  9,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 5, Folge 9 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t036",
+        "quote":  "No-no! Big bear! Big bear outside! I think I-I-would you-actually, would you go check on that?",
+        "speaker":  "rachel",
+        "season":  6,
+        "episode":  22,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 6, Folge 22 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t037",
+        "quote":  "Do you really not know where I\u0027m going with this? It left! It\u0027s one huge room!",
+        "speaker":  "rachel",
+        "season":  7,
+        "episode":  10,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 7, Folge 10 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t038",
+        "quote":  "I know, I lied! I didn\u0027t want her to think I was a terrible mother! I can\u0027t even see my own baby!",
+        "speaker":  "rachel",
+        "season":  8,
+        "episode":  3,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 8, Folge 3 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t039",
+        "quote":  "She\u0027s ok, I just don\u0027t get a really good vibe from her!",
+        "speaker":  "rachel",
+        "season":  9,
+        "episode":  22,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 9, Folge 22 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t040",
+        "quote":  "Wha... My resume? I wouldn\u0027t... I wouldn\u0027t call my online dating profile a resume.",
+        "speaker":  "rachel",
+        "season":  10,
+        "episode":  14,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 10, Folge 14 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t041",
+        "quote":  "God, the first time he smiled at me... those three seconds were more exciting than three weeks in Bermuda with Barry.",
+        "speaker":  "rachel",
+        "season":  1,
+        "episode":  7,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 7 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t042",
+        "quote":  "Basically, there\u0027s the thing, and then there\u0027s the stuff after the thing.",
+        "speaker":  "rachel",
+        "season":  2,
+        "episode":  5,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 2, Folge 5 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t043",
+        "quote":  "Hello? Yeah, this is she. Oh! You\u0027re kidding! You\u0027re kidding! Oh thank you! I love you!",
+        "speaker":  "rachel",
+        "season":  3,
+        "episode":  10,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 3, Folge 10 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t044",
+        "quote":  "He didn\u0027t turn me down! He\u0027s at the game isn\u0027t he? I got the date, I\u0027m just not on it!",
+        "speaker":  "rachel",
+        "season":  4,
+        "episode":  13,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 13 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t045",
+        "quote":  "Umm, well I would have to say that it\u0027s a, it\u0027s tragic love story.",
+        "speaker":  "rachel",
+        "season":  5,
+        "episode":  9,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 5, Folge 9 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t046",
+        "quote":  "Honey, no one thinks you\u0027re a pansy, but we do think you need a tissue.",
+        "speaker":  "rachel",
+        "season":  6,
+        "episode":  13,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 6, Folge 13 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t047",
+        "quote":  "I found him! Very funny, come here! That is exactly why I\u0027ve come here to talk to you okay?",
+        "speaker":  "rachel",
+        "season":  7,
+        "episode":  16,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 7, Folge 16 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t048",
+        "quote":  "What?! It goes ten times a day! What are we feeding this baby?! Indian food?!",
+        "speaker":  "rachel",
+        "season":  8,
+        "episode":  20,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 8, Folge 20 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t049",
+        "quote":  "Are you gonna... you\u0027re going to take Hugsy away from a little child?",
+        "speaker":  "rachel",
+        "season":  9,
+        "episode":  17,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 9, Folge 17 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t050",
+        "quote":  "Amy, you know what? I was thinking that maybe now it\u0027d be a good time for us to sit down and, you know, talk about your future.",
+        "speaker":  "rachel",
+        "season":  10,
+        "episode":  5,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 10, Folge 5 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t051",
+        "quote":  "I don\u0027t know, I mean, this is just my initial gut feeling... but I\u0027m thinking... oh, I\u0027m thinking it\u0027d be really great.",
+        "speaker":  "rachel",
+        "season":  1,
+        "episode":  24,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 24 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t052",
+        "quote":  "Saving, saving, saving me from the pleasant conversation with the interesting man, saving me?",
+        "speaker":  "rachel",
+        "season":  2,
+        "episode":  14,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 14 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t053",
+        "quote":  "Honey, honey, I\u0027m sorry, I know it\u0027s our anniversary but I told you on the phone I don\u0027t have time to stop.",
+        "speaker":  "rachel",
+        "season":  3,
+        "episode":  15,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 3, Folge 15 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t054",
+        "quote":  "I don\u0027t know, his uh, his hair never really bothered me that much, and y\u0027know it was always more crunchy than it was greasy.",
+        "speaker":  "rachel",
+        "season":  4,
+        "episode":  23,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 23 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "rachel-t055",
+        "quote":  "I know, I know. And oh, and this time Chip promised that-that this time it will last at least for an entire song!",
+        "speaker":  "rachel",
+        "season":  5,
+        "episode":  8,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 5, Folge 8 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t001",
+        "quote":  "How she drove you crazy, picking on every little detail, like your hair... for example.",
+        "speaker":  "monica",
+        "season":  1,
+        "episode":  8,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 8 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t002",
+        "quote":  "The muscles from Brussels, wham bam Van Damme, did you see Time Cop?",
+        "speaker":  "monica",
+        "season":  2,
+        "episode":  13,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 2, Folge 13 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t003",
+        "quote":  "It\u0027s weird, but you know what I don\u0027t wanna throw this away. I mean this is like all I have left of him, gross, drain hair. Ooh!",
+        "speaker":  "monica",
+        "season":  3,
+        "episode":  1,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 3, Folge 1 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t004",
+        "quote":  "Sweetie, with you it\u0027s gonna be different. The sex is gonna be great, \u0027cause you-you guys are in love.",
+        "speaker":  "monica",
+        "season":  4,
+        "episode":  11,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 11 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t005",
+        "quote":  "I know, but y\u0027know, this time you\u0027re gonna definitely know whether or not you did it!",
+        "speaker":  "monica",
+        "season":  5,
+        "episode":  8,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 5, Folge 8 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t006",
+        "quote":  "Yeah-Oh that\u0027s right. You, you always wanted me too. Hey, I see you got your mustache back.",
+        "speaker":  "monica",
+        "season":  6,
+        "episode":  24,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 6, Folge 24 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t007",
+        "quote":  "I\u0027m fine now, but it was really scary there for a while. I mean, someone slipped a-a threatening note under the door.",
+        "speaker":  "monica",
+        "season":  7,
+        "episode":  9,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 7, Folge 9 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t008",
+        "quote":  "That\u0027s it. I\u0027m done. I don\u0027t care when the baby comes, no more betting.",
+        "speaker":  "monica",
+        "season":  8,
+        "episode":  22,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 8, Folge 22 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t009",
+        "quote":  "I\u0027m not going to be a part of this! You can\u0027t just bring some random guy at home and expect him to be our sperm donor!",
+        "speaker":  "monica",
+        "season":  9,
+        "episode":  22,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 9, Folge 22 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t010",
+        "quote":  "Uhm, we just wanna give you a heads-up. Bill and Colleen hate us.",
+        "speaker":  "monica",
+        "season":  10,
+        "episode":  2,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 10, Folge 2 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t011",
+        "quote":  "I know being spit on is probably not what you need right now. Um... how long?",
+        "speaker":  "monica",
+        "season":  1,
+        "episode":  1,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 1 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t012",
+        "quote":  "Really? I\u0027m perfectly comfortable. Hey, hey, hey, get in line buddy, I was next.",
+        "speaker":  "monica",
+        "season":  2,
+        "episode":  9,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 9 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t013",
+        "quote":  "It\u0027s not a date, okay. I\u0027m just gonna teach him how to make lasagne for some pot luck dinner he has.",
+        "speaker":  "monica",
+        "season":  3,
+        "episode":  13,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 3, Folge 13 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t014",
+        "quote":  "Now everybody knows the basic erogenous zones. You got one, two three, four, five, six, and seven!",
+        "speaker":  "monica",
+        "season":  4,
+        "episode":  11,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 11 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t015",
+        "quote":  "You better believe he\u0027s tired, after the day we had! If you know what I mean. You know what I mean?",
+        "speaker":  "monica",
+        "season":  5,
+        "episode":  17,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 5, Folge 17 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t016",
+        "quote":  "Do you remember that jacket that you love so much, that you thought was too expensive?",
+        "speaker":  "monica",
+        "season":  6,
+        "episode":  17,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 6, Folge 17 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t017",
+        "quote":  "I cannot believe that I just spent the last two days trying to figure out the recipe and it was in my cupboard the whole time!",
+        "speaker":  "monica",
+        "season":  7,
+        "episode":  3,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 7, Folge 3 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t018",
+        "quote":  "That\u0027s right. That is right, you go over there and tell her you don\u0027t want her to live with you. Do not take no for an answer!",
+        "speaker":  "monica",
+        "season":  8,
+        "episode":  20,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 8, Folge 20 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t019",
+        "quote":  "Guys can fake it? Unbelievable. The one thing that\u0027s ours! Besides, why would you fake it when we\u0027re trying to have a baby?",
+        "speaker":  "monica",
+        "season":  9,
+        "episode":  11,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 9, Folge 11 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t020",
+        "quote":  "Ours is so much better! This living room is smaller, the dining room looks like a cave! What a hole!",
+        "speaker":  "monica",
+        "season":  10,
+        "episode":  15,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 10, Folge 15 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t021",
+        "quote":  "Didn\u0027t you listen to the story? I mean, this is twisted! How could you get involved with a woman like this?",
+        "speaker":  "monica",
+        "season":  1,
+        "episode":  6,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 6 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t022",
+        "quote":  "They love each other, and they wanna celebrate that love with the people that are close with them.",
+        "speaker":  "monica",
+        "season":  2,
+        "episode":  11,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 11 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t023",
+        "quote":  "I just checked my messages, and he said that when he gets back from Atlanta, we need to talk.",
+        "speaker":  "monica",
+        "season":  3,
+        "episode":  23,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 3, Folge 23 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t024",
+        "quote":  "Good! Now, take those salads to table 4, And you! Get the swordfish! And you! Get a haircut!",
+        "speaker":  "monica",
+        "season":  4,
+        "episode":  10,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 10 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t025",
+        "quote":  "Hello Dan! I\u0027m really looking forward to Saturday night! Really, really!",
+        "speaker":  "monica",
+        "season":  5,
+        "episode":  3,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 5, Folge 3 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t026",
+        "quote":  "I\u0027m sick of the signs! It\u0027s too fast, I\u0027m happy the way things are!",
+        "speaker":  "monica",
+        "season":  6,
+        "episode":  1,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 6, Folge 1 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t027",
+        "quote":  "The basket is totally empty! My God, the neighbors ate all the candy!",
+        "speaker":  "monica",
+        "season":  7,
+        "episode":  9,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 7, Folge 9 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t028",
+        "quote":  "You don\u0027t think that umm, \"The chef\u0027s Mahi Mahi was awful awful,\" is bad press?",
+        "speaker":  "monica",
+        "season":  8,
+        "episode":  21,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 8, Folge 21 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t029",
+        "quote":  "Anyway erm, are you going to get a handyman to install this stuff?",
+        "speaker":  "monica",
+        "season":  9,
+        "episode":  16,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 9, Folge 16 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t030",
+        "quote":  "Maybe you don\u0027t need him to propose to you, maybe you can propose to him!",
+        "speaker":  "monica",
+        "season":  10,
+        "episode":  5,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 10, Folge 5 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t031",
+        "quote":  "Be that as it may, d\u0027you think you could just help us out here on that monkey thing? Y\u0027know, just for old times\u0027 sake? Go Bobcats?",
+        "speaker":  "monica",
+        "season":  1,
+        "episode":  19,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 19 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t032",
+        "quote":  "You guys haven\u0027t gotten your presents yet? Tomorrow\u0027s Christmas Eve, what\u0027re ya gonna do?",
+        "speaker":  "monica",
+        "season":  2,
+        "episode":  9,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 9 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t033",
+        "quote":  "That\u0027s okay, this is more important than fruit on my ceiling! You broke up?!",
+        "speaker":  "monica",
+        "season":  3,
+        "episode":  16,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 3, Folge 16 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t034",
+        "quote":  "I got it! How about, if we win, they have to get rid of the rooster?",
+        "speaker":  "monica",
+        "season":  4,
+        "episode":  12,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 4, Folge 12 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t035",
+        "quote":  "Ohh, he\u0027s really shy. I-I don\u0027t think he\u0027s up to meeting everyone yet.",
+        "speaker":  "monica",
+        "season":  5,
+        "episode":  4,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 5, Folge 4 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t036",
+        "quote":  "Honey, we were at this beautiful place, and I-I-I just put our names down for fun! I mean, what\u0027s the harm in that?",
+        "speaker":  "monica",
+        "season":  6,
+        "episode":  22,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 6, Folge 22 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t037",
+        "quote":  "No!! Why didn\u0027t you make a copy and-and keep it in a fireproof box and keep it at least a hundred yards from the original?!!",
+        "speaker":  "monica",
+        "season":  7,
+        "episode":  3,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 7, Folge 3 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t038",
+        "quote":  "Wow! A star! I know you all hate me and-and I\u0027m sorry, but I don\u0027t care.",
+        "speaker":  "monica",
+        "season":  8,
+        "episode":  21,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 8, Folge 21 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t039",
+        "quote":  "Fine! Don\u0027t be my friends! I\u0027ll buy new friends! Yeah, and then I\u0027ll pay for their plastic surgery so they\u0027d look just like you!",
+        "speaker":  "monica",
+        "season":  9,
+        "episode":  18,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 9, Folge 18 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t040",
+        "quote":  "There\u0027s something that we wanna tell you. We decided to name the girl-baby Erica.",
+        "speaker":  "monica",
+        "season":  10,
+        "episode":  17,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 10, Folge 17 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t041",
+        "quote":  "Did anybody else feel they just wanted to peel the skin off their body, to have something else to do?",
+        "speaker":  "monica",
+        "season":  1,
+        "episode":  6,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 6 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t042",
+        "quote":  "Rose Marie really belongs on a smaller screen, doesn\u0027t she?",
+        "speaker":  "monica",
+        "season":  2,
+        "episode":  15,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 2, Folge 15 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t043",
+        "quote":  "No-no-no, that\u0027s a video-phone. But hey guys you\u0027re not supposed to be here, so please, do not touch anything.",
+        "speaker":  "monica",
+        "season":  3,
+        "episode":  23,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 3, Folge 23 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t044",
+        "quote":  "I don\u0027t know how museums work in England but, here, you\u0027re not supposed to take stuff.",
+        "speaker":  "monica",
+        "season":  4,
+        "episode":  16,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 16 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t045",
+        "quote":  "What-what\u0027s the matter? Is there, is there something on my dress?",
+        "speaker":  "monica",
+        "season":  5,
+        "episode":  8,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 5, Folge 8 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t046",
+        "quote":  "Y\u0027know, I don\u0027t have an appointment, but I sure could use a physical. Are you sure you\u0027re okay?",
+        "speaker":  "monica",
+        "season":  6,
+        "episode":  16,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 6, Folge 16 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t047",
+        "quote":  "I\u0027m glad you\u0027re here, we have a couple of things to ask you about the wedding ceremony.",
+        "speaker":  "monica",
+        "season":  7,
+        "episode":  15,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 7, Folge 15 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t048",
+        "quote":  "You ordered a stripper for the shower?! That is totally inappropriate!",
+        "speaker":  "monica",
+        "season":  8,
+        "episode":  20,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 8, Folge 20 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t049",
+        "quote":  "You call eight hours alone with my label maker wasted time? Ooh, now I get to use my shredder!",
+        "speaker":  "monica",
+        "season":  9,
+        "episode":  11,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 9, Folge 11 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t050",
+        "quote":  "I love you. Oh, wait, wait, wait! No hugs. The dresses... Oh what the hell.",
+        "speaker":  "monica",
+        "season":  10,
+        "episode":  12,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 10, Folge 12 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t051",
+        "quote":  "I am not \u0027so\u0027! OK, I was a teensy bit weird at first, but... I\u0027ll be good. I promise.",
+        "speaker":  "monica",
+        "season":  1,
+        "episode":  24,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 24 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t052",
+        "quote":  "She\u0027s the actress that was in Disclosure, Indecent Proposal, Ghost!",
+        "speaker":  "monica",
+        "season":  2,
+        "episode":  1,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 2, Folge 1 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t053",
+        "quote":  "Y\u0027know in a weird way, you have too much power. Look, you\u0027re gonna have to help me out here, \u0027cause I only have three.",
+        "speaker":  "monica",
+        "season":  3,
+        "episode":  13,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 3, Folge 13 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t054",
+        "quote":  "Just go up to her and ask her out. Oh, what\u0027s the worst thing that could happen?",
+        "speaker":  "monica",
+        "season":  4,
+        "episode":  5,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 5 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "monica-t055",
+        "quote":  "It\u0027s my new perfume. Why don\u0027t you come closer where you can really appreciate it?",
+        "speaker":  "monica",
+        "season":  5,
+        "episode":  10,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 5, Folge 10 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t001",
+        "quote":  "A-ha! And... what is bluffing? Is it not another word for... lying?",
+        "speaker":  "phoebe",
+        "season":  1,
+        "episode":  18,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 1, Folge 18 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t002",
+        "quote":  "You guys, um I know that this really doesn\u0027t have anything to do with me, but um I love you guys too. Oh, I really needed that.",
+        "speaker":  "phoebe",
+        "season":  2,
+        "episode":  2,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 2 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t003",
+        "quote":  "Wow, a house for dolls, that is so cool! When I was kid, I had a barrel.",
+        "speaker":  "phoebe",
+        "season":  3,
+        "episode":  20,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 3, Folge 20 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t004",
+        "quote":  "Y\u0027know it doesn\u0027t matter how much I\u0027m craving it. Y\u0027know why I\u0027m never gonna eat meat? Because it\u0027s murder, cold blooded murder.",
+        "speaker":  "phoebe",
+        "season":  4,
+        "episode":  16,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 16 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t005",
+        "quote":  "I know. But don\u0027t you think that it should be called Order and Law?",
+        "speaker":  "phoebe",
+        "season":  5,
+        "episode":  19,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 5, Folge 19 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t006",
+        "quote":  "A real man wouldn\u0027t just run to the hospital! No! What would, what would Krog do?",
+        "speaker":  "phoebe",
+        "season":  6,
+        "episode":  5,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 6, Folge 5 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t007",
+        "quote":  "Y\u0027know, you\u0027re friend\u0027s getting married, it\u0027s gotta change things.",
+        "speaker":  "phoebe",
+        "season":  7,
+        "episode":  21,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 7, Folge 21 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t008",
+        "quote":  "Honey, I wish you would get over her. I hate seeing you like this. Is there anything I can do for you? Do you want to look down my top?",
+        "speaker":  "phoebe",
+        "season":  8,
+        "episode":  15,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 8, Folge 15 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t009",
+        "quote":  "I know! I guess I am! Oh my god! Load up the Volvo I want to be a soccer mom!",
+        "speaker":  "phoebe",
+        "season":  9,
+        "episode":  16,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 9, Folge 16 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t010",
+        "quote":  "Wh.. what? No wait, you don\u0027t get to leave! I\u0027ve got a massage client waiting outside my door any minute!",
+        "speaker":  "phoebe",
+        "season":  10,
+        "episode":  4,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 10, Folge 4 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t011",
+        "quote":  "You guys, you know what I just realized? \u0027Joker\u0027 is \u0027poker\u0027 with a \u0027J.\u0027 Coincidence?",
+        "speaker":  "phoebe",
+        "season":  1,
+        "episode":  18,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 18 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t012",
+        "quote":  "Shh. In a minute, I\u0027m gonna create a diversion. When I do, walk quickly to the door and don\u0027t look back.",
+        "speaker":  "phoebe",
+        "season":  2,
+        "episode":  22,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 22 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t013",
+        "quote":  "Umm, this stuffing is amazing. Do you think we should bring them some?",
+        "speaker":  "phoebe",
+        "season":  3,
+        "episode":  9,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 3, Folge 9 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t014",
+        "quote":  "My sticky shoes, my sticky-sticky shoes, why do you stick on me, ba-a-by! Thanks for the lights honey.",
+        "speaker":  "phoebe",
+        "season":  4,
+        "episode":  5,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 5 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t015",
+        "quote":  "As a masseuse and a human, I\u0027m begging you, never do that to anyone!",
+        "speaker":  "phoebe",
+        "season":  5,
+        "episode":  13,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 5, Folge 13 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t016",
+        "quote":  "Some guy bought it. I\u0027m sorry. I tired to stop it but they put me in jail!",
+        "speaker":  "phoebe",
+        "season":  6,
+        "episode":  23,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 6, Folge 23 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t017",
+        "quote":  "I know! You see it is stuff like this which is why you\u0027re burning in hell!!",
+        "speaker":  "phoebe",
+        "season":  7,
+        "episode":  3,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 7, Folge 3 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t018",
+        "quote":  "Fine! Then you tell Roger because he was really looking forward to this!",
+        "speaker":  "phoebe",
+        "season":  8,
+        "episode":  11,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 8, Folge 11 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t019",
+        "quote":  "I\u0027ll find Bob, I\u0027ll get him. Bob? Bob! Robert! Oh wait, I think I hear him. Oh - Oh my god! Bob had babies! Bob\u0027s a mom!",
+        "speaker":  "phoebe",
+        "season":  9,
+        "episode":  12,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 9, Folge 12 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t020",
+        "quote":  "Just one? I drive you all the way down here, and I don\u0027t get to see how it works out?",
+        "speaker":  "phoebe",
+        "season":  10,
+        "episode":  18,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 10, Folge 18 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t021",
+        "quote":  "Ooh! Ooh! And I brought Operation! But, um, I lost the tweezers, so we can\u0027t operate. But we can prep the guy!",
+        "speaker":  "phoebe",
+        "season":  1,
+        "episode":  4,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 4 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t022",
+        "quote":  "Ooh, ooh, ooh, ooh, ooh. Ugly Naked Guy is decorating his tree. Oh my God, you should see the size of his Christmas Balls.",
+        "speaker":  "phoebe",
+        "season":  2,
+        "episode":  9,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 9 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t023",
+        "quote":  "Ooh. Oh. It looks like, like a tiny little person drowning in your cereal.",
+        "speaker":  "phoebe",
+        "season":  3,
+        "episode":  1,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 3, Folge 1 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t024",
+        "quote":  "Five? Okay, where am I giving birth, a hospital or a big box under the stairs?",
+        "speaker":  "phoebe",
+        "season":  4,
+        "episode":  12,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 12 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t025",
+        "quote":  "G-sharp? Have you been studying the real names of the chords? Have you? Oh my God!",
+        "speaker":  "phoebe",
+        "season":  5,
+        "episode":  11,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 5, Folge 11 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t026",
+        "quote":  "All better! Back to work! Except this clown from research told me I was fired. He should do his research, huh?",
+        "speaker":  "phoebe",
+        "season":  6,
+        "episode":  16,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 6, Folge 16 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t027",
+        "quote":  "You guys kissed!!!!! What does this mean?!! Are you, are you getting back together?! Can I sing at your wedding?",
+        "speaker":  "phoebe",
+        "season":  7,
+        "episode":  1,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 7, Folge 1 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t028",
+        "quote":  "You\u0027re right, that was wrong. I\u0027m sorry. I\u0027m so sorry. It\u0027s just that I liked you so much. Can we just, can we just start over?",
+        "speaker":  "phoebe",
+        "season":  8,
+        "episode":  24,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 8, Folge 24 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t029",
+        "quote":  "Not if nothing happens. Why can\u0027t... why can\u0027t we just hang out as friends?",
+        "speaker":  "phoebe",
+        "season":  9,
+        "episode":  17,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 9, Folge 17 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t030",
+        "quote":  "That woman at the game didn\u0027t know what she was talking about. Mike, obviously you have balls.",
+        "speaker":  "phoebe",
+        "season":  10,
+        "episode":  5,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 10, Folge 5 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t031",
+        "quote":  "Nuh-uh. I don\u0027t think any of our lives are ever gonna be the same ever again.",
+        "speaker":  "phoebe",
+        "season":  1,
+        "episode":  24,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 24 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t032",
+        "quote":  "I can\u0027t believe it. Did you tell your board about how kids want to hear the truth?",
+        "speaker":  "phoebe",
+        "season":  2,
+        "episode":  12,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 12 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t033",
+        "quote":  "Wow! And I\u0027m a vegetarian! All right, all right, well I\u0027m sorry, we\u0027ll put some ice on it.",
+        "speaker":  "phoebe",
+        "season":  3,
+        "episode":  7,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 3, Folge 7 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t034",
+        "quote":  "If you wanted to punish them, you should\u0027ve just made them hang out here!",
+        "speaker":  "phoebe",
+        "season":  4,
+        "episode":  13,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 4, Folge 13 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t035",
+        "quote":  "It\u0027s okay, I mean she had a really incredible life. And it\u0027s not like I\u0027m never gonna see her again, y\u0027know she\u0027s gonna visit.",
+        "speaker":  "phoebe",
+        "season":  5,
+        "episode":  13,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 5, Folge 13 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t036",
+        "quote":  "Fine! I\u0027ll do it without you! I don\u0027t need you or anybody else! I\u0027m gonna make it on my own! You\u0027ll see!! You\u0027ll all see!!",
+        "speaker":  "phoebe",
+        "season":  6,
+        "episode":  20,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 6, Folge 20 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t037",
+        "quote":  "Plus, it totally ruined my schedule! I...I haven\u0027t done any of the things I wanted to do by the time I was 31!",
+        "speaker":  "phoebe",
+        "season":  7,
+        "episode":  14,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 7, Folge 14 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t038",
+        "quote":  "Uh-hmm. Okay. Well then, could we reschedule? For say, Friday night perhaps at 8 o\u0027clock?",
+        "speaker":  "phoebe",
+        "season":  8,
+        "episode":  10,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 8, Folge 10 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t039",
+        "quote":  "Because I just didn\u0027t know how much I wanted it. And I love you, and I wanted to live with you.",
+        "speaker":  "phoebe",
+        "season":  9,
+        "episode":  16,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 9, Folge 16 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t040",
+        "quote":  "That\u0027s it? That\u0027s why you won\u0027t go out with her again? So, she took some fries, big deal!",
+        "speaker":  "phoebe",
+        "season":  10,
+        "episode":  9,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 10, Folge 9 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t041",
+        "quote":  "Nothing, I just thought I\u0027d stop by.. y\u0027know, after the uh... that I.. y\u0027know, so what are you doing here?",
+        "speaker":  "phoebe",
+        "season":  1,
+        "episode":  11,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 11 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t042",
+        "quote":  "Uhh, I can\u0027t stop thinking about it. It\u0027s just so hard. I just wanna grab all these houses and rub \u0027em all over my body.",
+        "speaker":  "phoebe",
+        "season":  2,
+        "episode":  23,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 23 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t043",
+        "quote":  "I don\u0027t know, he just started kissing me. Get him! Get him, Vince!",
+        "speaker":  "phoebe",
+        "season":  3,
+        "episode":  23,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 3, Folge 23 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t044",
+        "quote":  "I-I wanted to apologise if I-y\u0027know seemed a tad edgy yesterday at my shower. Y\u0027know it\u0027s just the hormones, y\u0027know.",
+        "speaker":  "phoebe",
+        "season":  4,
+        "episode":  22,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 22 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t045",
+        "quote":  "I really thought you making a good point. I mean y\u0027know, until you got cut off.",
+        "speaker":  "phoebe",
+        "season":  5,
+        "episode":  9,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 5, Folge 9 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t046",
+        "quote":  "How could you pick up a hitchhiker?! He could be a rape-, a rapist or a killer or something!",
+        "speaker":  "phoebe",
+        "season":  6,
+        "episode":  1,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 6, Folge 1 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t047",
+        "quote":  "I\u0027m sorry, but I just wrote the best dance song for your wedding. Check this out.",
+        "speaker":  "phoebe",
+        "season":  7,
+        "episode":  1,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 7, Folge 1 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t048",
+        "quote":  "Isn\u0027t it funny how we kept running into each other? It\u0027s as if someone really wants us to be together.",
+        "speaker":  "phoebe",
+        "season":  8,
+        "episode":  17,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 8, Folge 17 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t049",
+        "quote":  "Sure! Look, ok, bottom line: I love Mike... David! David. I love David. Don\u0027t look at me that way, Roseanne Rosannadanna!",
+        "speaker":  "phoebe",
+        "season":  9,
+        "episode":  23,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 9, Folge 23 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t050",
+        "quote":  "You guys, there are people in there who are not getting any happier!",
+        "speaker":  "phoebe",
+        "season":  10,
+        "episode":  8,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 10, Folge 8 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t051",
+        "quote":  "Y\u0027know, if you want, you can call her machine, and if she has a lot of beeps, that means she probably didn\u0027t get her messages yet.",
+        "speaker":  "phoebe",
+        "season":  1,
+        "episode":  20,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 20 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t052",
+        "quote":  "I like this lily. It\u0027s more open, ya know, and that\u0027s like my mom. She had a more open, giving spirit. Ooh, Foghorn Leghorn, ooh.",
+        "speaker":  "phoebe",
+        "season":  2,
+        "episode":  16,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 16 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t053",
+        "quote":  "God. Do think it really doesn\u0027t hurt? \u0027Cause how can they do that?",
+        "speaker":  "phoebe",
+        "season":  3,
+        "episode":  16,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 3, Folge 16 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t054",
+        "quote":  "I don\u0027t know, it would totally depend on her coloring and... You got the job!!",
+        "speaker":  "phoebe",
+        "season":  4,
+        "episode":  9,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 9 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "phoebe-t055",
+        "quote":  "He said, \"Nice to meet you Glenda.\" Well, obviously I couldn\u0027t give him my real name?",
+        "speaker":  "phoebe",
+        "season":  5,
+        "episode":  13,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 5, Folge 13 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t001",
+        "quote":  "How come you don\u0027t live with Mommy? How come Mommy lives with that other lady? What\u0027s a lesbian?",
+        "speaker":  "joey",
+        "season":  1,
+        "episode":  12,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 12 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t002",
+        "quote":  "Ah, it\u0027s career stuff. I don\u0027t know if you heard but they killed off my character on the show.",
+        "speaker":  "joey",
+        "season":  2,
+        "episode":  19,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 19 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t003",
+        "quote":  "I don\u0027t know, maybe I can\u0027t. I mean, maybe there\u0027s something wrong with me.",
+        "speaker":  "joey",
+        "season":  3,
+        "episode":  18,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 3, Folge 18 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t004",
+        "quote":  "Y\u0027know, I can see why you think that, but ah, actually, you know who I think it is?",
+        "speaker":  "joey",
+        "season":  4,
+        "episode":  14,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 14 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t005",
+        "quote":  "Hey-hey, check it out! Check it out! Ugly Naked Guy has a naked friend!",
+        "speaker":  "joey",
+        "season":  5,
+        "episode":  14,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 5, Folge 14 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t006",
+        "quote":  "Whoa!! Now look, don\u0027t be just blurtin\u0027 stuff out. I want you to really think about your answers. Okay?",
+        "speaker":  "joey",
+        "season":  6,
+        "episode":  3,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 6, Folge 3 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t007",
+        "quote":  "Anyway, I started working on what I\u0027m going to say for the ceremony, do you wanna hear it?",
+        "speaker":  "joey",
+        "season":  7,
+        "episode":  16,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 7, Folge 16 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t008",
+        "quote":  "Correct! Now, would you like to pick a Wicked Wango card or spin the Wheel of Mayhem?",
+        "speaker":  "joey",
+        "season":  8,
+        "episode":  20,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 8, Folge 20 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t009",
+        "quote":  "How are ya? How are ya? Where are your babysitters, huh? Why\u0027s the bedroom door closed?",
+        "speaker":  "joey",
+        "season":  9,
+        "episode":  14,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 9, Folge 14 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t010",
+        "quote":  "Uhm... oh! Okay. You come with me, and you tell them that the house is haunted!",
+        "speaker":  "joey",
+        "season":  10,
+        "episode":  14,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 10, Folge 14 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t011",
+        "quote":  "Since always. It\u0027s like dating language. Y\u0027know, like \u0027It\u0027s not you\u0027 means \u0027It is you\u0027.",
+        "speaker":  "joey",
+        "season":  1,
+        "episode":  3,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 3 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t012",
+        "quote":  "Soooooo... you are now looking at Dr. Drake Ramore, neurosurgeon, recurring in at least four episodes!",
+        "speaker":  "joey",
+        "season":  2,
+        "episode":  10,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 10 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t013",
+        "quote":  "You guys have one of those signs that says \u0027We don\u0027t swim in your toilet, so don\u0027t pee in our pool.\u0027, you know.",
+        "speaker":  "joey",
+        "season":  3,
+        "episode":  3,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 3, Folge 3 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t014",
+        "quote":  "Ugh. Now if a cow should die of natural causes, I can have one of those right?",
+        "speaker":  "joey",
+        "season":  4,
+        "episode":  16,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 16 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t015",
+        "quote":  "I bet that kiss isn\u0027t looking like such a big mistake now, is it?",
+        "speaker":  "joey",
+        "season":  5,
+        "episode":  17,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 5, Folge 17 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t016",
+        "quote":  "That\u0027s an idea! Hey, if I hired an assistant, would-would you take money from her?",
+        "speaker":  "joey",
+        "season":  6,
+        "episode":  15,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 6, Folge 15 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t017",
+        "quote":  "Days Of Our Lives. Anyway, you\u0027re not gonna believe it! My character is coming out of his coma!!",
+        "speaker":  "joey",
+        "season":  7,
+        "episode":  15,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 7, Folge 15 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t018",
+        "quote":  "I thought I did! Oh hey guess what? The premiere is next week and you\u0027re all invited!",
+        "speaker":  "joey",
+        "season":  8,
+        "episode":  22,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 8, Folge 22 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t019",
+        "quote":  "Ow, I\u0027m just going over the script now! You wanna read lines with me?",
+        "speaker":  "joey",
+        "season":  9,
+        "episode":  19,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 9, Folge 19 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t020",
+        "quote":  "You know, on the one hand you\u0027re happy for them, but on the other hand it\u0027s hard to let go.",
+        "speaker":  "joey",
+        "season":  10,
+        "episode":  12,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 10, Folge 12 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t021",
+        "quote":  "There was chocolate on the three. It looked like an eight, alright?",
+        "speaker":  "joey",
+        "season":  1,
+        "episode":  18,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 1, Folge 18 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t022",
+        "quote":  "There\u0027s my scene, there\u0027s my scene. \"Mrs. Wallace, I\u0027m Dr. Drake Ramoray, your sister\u0027s neurosurgeon.",
+        "speaker":  "joey",
+        "season":  2,
+        "episode":  11,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 11 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t023",
+        "quote":  "Oh-oh, hey-hey, Kate! Listen I want you to meet everybody. Everybody, this is Kate.",
+        "speaker":  "joey",
+        "season":  3,
+        "episode":  22,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 3, Folge 22 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t024",
+        "quote":  "Good, and hey! My treat. But that\u0027s only because you\u0027re not eating anything, right?",
+        "speaker":  "joey",
+        "season":  4,
+        "episode":  5,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 5 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t025",
+        "quote":  "Of course it\u0027s true! How else would you explain all the weird stuff that\u0027s been going on?",
+        "speaker":  "joey",
+        "season":  5,
+        "episode":  9,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 5, Folge 9 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t026",
+        "quote":  "That\u0027s great, but isn\u0027t it gonna bother that people still think you\u0027re a porn star?",
+        "speaker":  "joey",
+        "season":  6,
+        "episode":  14,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 6, Folge 14 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t027",
+        "quote":  "Six and a half! You knocked that last one out of my hand! Remember?",
+        "speaker":  "joey",
+        "season":  7,
+        "episode":  3,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 7, Folge 3 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t028",
+        "quote":  "Maybe! Well! Well...so-so uh, what kind of music does Numb Nuts-Oh forget it! I can\u0027t!",
+        "speaker":  "joey",
+        "season":  8,
+        "episode":  10,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 8, Folge 10 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t029",
+        "quote":  "You know what\u0027s crazy? These jars. What is it, like two bites in here?",
+        "speaker":  "joey",
+        "season":  9,
+        "episode":  14,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 9, Folge 14 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t030",
+        "quote":  "I don\u0027t like it when people take food off of my plate, okay?",
+        "speaker":  "joey",
+        "season":  10,
+        "episode":  9,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 10, Folge 9 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t031",
+        "quote":  "Will you grow up? I\u0027m not talking about sexy stuff, but, like, when I\u0027m cooking naked.",
+        "speaker":  "joey",
+        "season":  1,
+        "episode":  20,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 20 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t032",
+        "quote":  "I\u0027m fine with it, I mean, if you\u0027re OK watching a video filled with two nippled people.",
+        "speaker":  "joey",
+        "season":  2,
+        "episode":  4,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 4 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t033",
+        "quote":  "Wow! Look at this! He wrote a check for 50,000 dollars to Hugo Ligrens Ring Design. Oh, sorry, what do you think the good news is?",
+        "speaker":  "joey",
+        "season":  3,
+        "episode":  23,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 3, Folge 23 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t034",
+        "quote":  "You wanna see what I got? Okay? I\u0027ve got a baby Tootsie Roll, a movie stub, keys, a Kleenex, a rock, and an army man. Hey!",
+        "speaker":  "joey",
+        "season":  4,
+        "episode":  3,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 3 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t035",
+        "quote":  "Look-look-look you guys, I need some help! Okay? Someone is going to have to convince my hand twin to cooperate!",
+        "speaker":  "joey",
+        "season":  5,
+        "episode":  24,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 5, Folge 24 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t036",
+        "quote":  "Ah, just one thing umm, is it all right with you if I, if I scream right up until you say action?",
+        "speaker":  "joey",
+        "season":  6,
+        "episode":  4,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 6, Folge 4 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t037",
+        "quote":  "See? That\u0027s a great smile! Easy. Natural. Now, pretend I have a camera. You\u0027re changing it!",
+        "speaker":  "joey",
+        "season":  7,
+        "episode":  5,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 7, Folge 5 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t038",
+        "quote":  "Uhh, I don\u0027t believe in these crazy diets y\u0027know, just everything in moderation.",
+        "speaker":  "joey",
+        "season":  8,
+        "episode":  19,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 8, Folge 19 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t039",
+        "quote":  "I can\u0027t tell you what I\u0027m wishing for! Else...you know...won\u0027t come true!",
+        "speaker":  "joey",
+        "season":  9,
+        "episode":  18,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 9, Folge 18 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t040",
+        "quote":  "Me too. Yeah, this place is great. I\u0027m so happy for you guys. Although, you know, I hope you like fungus.",
+        "speaker":  "joey",
+        "season":  10,
+        "episode":  14,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 10, Folge 14 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t041",
+        "quote":  "Y\u0027know, I\u0027ve done nothing but crappy plays for six years. And I finally get my shot, and I blow it!",
+        "speaker":  "joey",
+        "season":  1,
+        "episode":  6,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 6 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t042",
+        "quote":  "You can come over and watch the Super Bowl. Every year, all right?",
+        "speaker":  "joey",
+        "season":  2,
+        "episode":  3,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 2, Folge 3 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t043",
+        "quote":  "Whoa, jam! I love jam! Hey, how come we never have jam at our place?",
+        "speaker":  "joey",
+        "season":  3,
+        "episode":  3,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 3, Folge 3 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t044",
+        "quote":  "I mean, the giant is like five years younger than me, y\u0027know, you think I\u0027ll ever get there?",
+        "speaker":  "joey",
+        "season":  4,
+        "episode":  24,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 24 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t045",
+        "quote":  "Nooooo!!! Y\u0027know what? Now that I think about it, I constantly find myself without twenties and you always have lots!",
+        "speaker":  "joey",
+        "season":  5,
+        "episode":  5,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 5, Folge 5 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t046",
+        "quote":  "Wow! Well, uh... Hey! I\u0027m really happy for you guys! Congratulations! See you later.",
+        "speaker":  "joey",
+        "season":  6,
+        "episode":  2,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 6, Folge 2 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t047",
+        "quote":  "Because, I know what I like and what I don\u0027t like! It\u0027s not the same thing!",
+        "speaker":  "joey",
+        "season":  7,
+        "episode":  13,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 7, Folge 13 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t048",
+        "quote":  "You got pregnant for funny?! Dina...if he\u0027s funny...laugh! All right, I\u0027ll be back in a little while! You stay here!",
+        "speaker":  "joey",
+        "season":  8,
+        "episode":  10,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 8, Folge 10 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t049",
+        "quote":  "A little. Yeah no, I really am worried, you know, I mean I have to make it convincing that I\u0027m in love with Olivia.",
+        "speaker":  "joey",
+        "season":  9,
+        "episode":  19,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 9, Folge 19 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t050",
+        "quote":  "I know, I know..., but that\u0027s okay. I mean, we can control ourselves, we\u0027re not animals.",
+        "speaker":  "joey",
+        "season":  10,
+        "episode":  1,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 10, Folge 1 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t051",
+        "quote":  "Man, hell of a two weeks, huh? Y\u0027know what, though? I really feel like I learned something.",
+        "speaker":  "joey",
+        "season":  1,
+        "episode":  24,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 24 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t052",
+        "quote":  "Naa, you\u0027re just sayin\u0027 that \u0027cause you\u0027re in love with Yasmine Blepe.",
+        "speaker":  "joey",
+        "season":  2,
+        "episode":  17,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 2, Folge 17 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t053",
+        "quote":  "Question. Was ah, \u0027Egg the Gellers!\u0027 the war cry of your neighbourhood?",
+        "speaker":  "joey",
+        "season":  3,
+        "episode":  7,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 3, Folge 7 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t054",
+        "quote":  "There was a ring, in a box, on my nightstand, after you left, it was gone!",
+        "speaker":  "joey",
+        "season":  4,
+        "episode":  22,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 4, Folge 22 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "joey-t055",
+        "quote":  "This is Vegas man! People will pay to see freaky stuff! Okay, how much would you pay to see this hand twice? Huh?",
+        "speaker":  "joey",
+        "season":  5,
+        "episode":  23,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 5, Folge 23 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t001",
+        "quote":  "Or \u0027You\u0027re such a nice guy\u0027 means \u0027I\u0027m gonna be dating leather-wearing alcoholics and complaining about them to you\u0027.",
+        "speaker":  "chandler",
+        "season":  1,
+        "episode":  3,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 3 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t002",
+        "quote":  "Waitress. Got it. You guys wanna play Doom? Or we could keep doing this. What else?",
+        "speaker":  "chandler",
+        "season":  2,
+        "episode":  8,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 8 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t003",
+        "quote":  "I don\u0027t think this town is big enough for both of us to relax in. Draw!!",
+        "speaker":  "chandler",
+        "season":  3,
+        "episode":  19,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 3, Folge 19 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t004",
+        "quote":  "I hear ya. But! Unfortunately, my company is transferring me overseas!",
+        "speaker":  "chandler",
+        "season":  4,
+        "episode":  15,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 4, Folge 15 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t005",
+        "quote":  "Yes!! I love you! I can\u0027t even remember what we were fighting about!",
+        "speaker":  "chandler",
+        "season":  5,
+        "episode":  24,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 5, Folge 24 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t006",
+        "quote":  "The reason we haven\u0027t told them we\u0027re together is because they hate me, okay? So will you fix this?",
+        "speaker":  "chandler",
+        "season":  6,
+        "episode":  9,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 6, Folge 9 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t007",
+        "quote":  "Ah, uh, I owe you a long overdue apology. I never should have broken up with you because you were overweight.",
+        "speaker":  "chandler",
+        "season":  7,
+        "episode":  6,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 7, Folge 6 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t008",
+        "quote":  "Not to shabby, I got this all off myself...using my wife\u0027s tools. Oh my God!",
+        "speaker":  "chandler",
+        "season":  8,
+        "episode":  14,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 8, Folge 14 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t009",
+        "quote":  "I noticed you were enjoying that Ravioli with a beautiful set of teeth. Did you have braces as a child?",
+        "speaker":  "chandler",
+        "season":  9,
+        "episode":  22,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 9, Folge 22 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t010",
+        "quote":  "Now that I untangled you, how \u0027bout you doing a little something for me?",
+        "speaker":  "chandler",
+        "season":  10,
+        "episode":  1,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 10, Folge 1 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t011",
+        "quote":  "We\u0027ll take a brief time out while Messier stops to look at some women\u0027s shoes.",
+        "speaker":  "chandler",
+        "season":  1,
+        "episode":  4,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 4 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t012",
+        "quote":  "That\u0027s a good plan, Joe. Next time we wanna pick up women, we should just go to the park and make out. Taxi, taxi!",
+        "speaker":  "chandler",
+        "season":  2,
+        "episode":  6,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 6 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t013",
+        "quote":  "Y\u0027know, I would\u0027ve bet good money that he\u0027d be the first one of us to get married.",
+        "speaker":  "chandler",
+        "season":  3,
+        "episode":  18,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 3, Folge 18 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t014",
+        "quote":  "They don\u0027t really talk to us about that kind of stuff. I can get you some free white out though.",
+        "speaker":  "chandler",
+        "season":  4,
+        "episode":  17,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 17 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t015",
+        "quote":  "Made a few calls, pulled some strings, and they agreed to seat us at 11:30 if we both had the chicken and didn\u0027t get desert.",
+        "speaker":  "chandler",
+        "season":  5,
+        "episode":  19,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 5, Folge 19 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t016",
+        "quote":  "I pity the fool who puts on my jewelry, I do, I do. I pity the fool that... Hi!",
+        "speaker":  "chandler",
+        "season":  6,
+        "episode":  20,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 6, Folge 20 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t017",
+        "quote":  "I know, just quick-quick question, quick question. Which one was Deep Impact and which one was Armageddon?",
+        "speaker":  "chandler",
+        "season":  7,
+        "episode":  12,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 7, Folge 12 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t018",
+        "quote":  "The front page? You really do live in your own little world, don\u0027t ya?",
+        "speaker":  "chandler",
+        "season":  8,
+        "episode":  21,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 8, Folge 21 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t019",
+        "quote":  "I don\u0027t know; I\u0027m not used to girls making passes at me!... Wait a minute... am I sexy in Oklahoma?",
+        "speaker":  "chandler",
+        "season":  9,
+        "episode":  10,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 9, Folge 10 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t020",
+        "quote":  "You know, I always feel that way after an interview. I\u0027ll bet it went better than you think.",
+        "speaker":  "chandler",
+        "season":  10,
+        "episode":  14,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 10, Folge 14 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t021",
+        "quote":  "Say your son never feels connected to you, as one. Say all of his relationships are affected by this.",
+        "speaker":  "chandler",
+        "season":  1,
+        "episode":  17,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 17 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t022",
+        "quote":  "Yo, paisan! Can I talk to you for a sec? Your tailor is a very bad man!",
+        "speaker":  "chandler",
+        "season":  2,
+        "episode":  1,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 2, Folge 1 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t023",
+        "quote":  "Y\u0027know, I forgot the combination to this about a year ago? I just carry it around. Do you have any Chap Stick?",
+        "speaker":  "chandler",
+        "season":  3,
+        "episode":  18,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 3, Folge 18 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t024",
+        "quote":  "Forget it! Okay, I\u0027m not giving up my bachelor pad for some basketball seats!",
+        "speaker":  "chandler",
+        "season":  4,
+        "episode":  19,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 19 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t025",
+        "quote":  "I don\u0027t know! He went crazy! Y\u0027know, we were playing that game where you-you ask a question and you answer it really fast.",
+        "speaker":  "chandler",
+        "season":  5,
+        "episode":  22,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 5, Folge 22 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t026",
+        "quote":  "I don\u0027t have anything against the beautiful guest room, especially since everybody we know lives about 30 seconds away!",
+        "speaker":  "chandler",
+        "season":  6,
+        "episode":  3,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 6, Folge 3 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t027",
+        "quote":  "You-you-you didn\u0027t know that. Well, I guess my work here is done!",
+        "speaker":  "chandler",
+        "season":  7,
+        "episode":  6,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 7, Folge 6 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t028",
+        "quote":  "Great, because my shoes are giving me a little problem on the dance floor, can I borrow the boots from your costume?",
+        "speaker":  "chandler",
+        "season":  8,
+        "episode":  1,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 8, Folge 1 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t029",
+        "quote":  "Really...? See... that\u0027s the thing: you gotta keep it smart, people!",
+        "speaker":  "chandler",
+        "season":  9,
+        "episode":  6,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 9, Folge 6 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t030",
+        "quote":  "Sure, then you should get a mini skirt so you can really show it off.",
+        "speaker":  "chandler",
+        "season":  10,
+        "episode":  3,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 10, Folge 3 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t031",
+        "quote":  "I don\u0027t get it, I mean, you just got him. How can he be an adult already?",
+        "speaker":  "chandler",
+        "season":  1,
+        "episode":  21,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 21 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t032",
+        "quote":  "Whoa, whoa, so I\u0027m guessing you didn\u0027t get the part, or... uh, Italy called and said it was hungry.",
+        "speaker":  "chandler",
+        "season":  2,
+        "episode":  10,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 10 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t033",
+        "quote":  "Nooo!! She\u0027s really dull! And she gets this gross mascara goop thing in the corner of her eye!",
+        "speaker":  "chandler",
+        "season":  3,
+        "episode":  20,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 3, Folge 20 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t034",
+        "quote":  "Actually, can I get some hot water with a little lemon? I think I strained my voice screaming in there. Does it have to be so loud?",
+        "speaker":  "chandler",
+        "season":  4,
+        "episode":  9,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 9 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t035",
+        "quote":  "I just came over to drop off...nothing. So that weekend kinda sucked, huh?",
+        "speaker":  "chandler",
+        "season":  5,
+        "episode":  5,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 5, Folge 5 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t036",
+        "quote":  "I can\u0027t believe I let you talk me into buying this stupid gumball machine looking ring!",
+        "speaker":  "chandler",
+        "season":  6,
+        "episode":  23,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 6, Folge 23 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t037",
+        "quote":  "I will give you a hundred dollars to whistle right now. How can you eat the cheesecake without me?!",
+        "speaker":  "chandler",
+        "season":  7,
+        "episode":  11,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 7, Folge 11 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t038",
+        "quote":  "Y\u0027know what would really help me through this tough time is choking something. Can I choke ya?",
+        "speaker":  "chandler",
+        "season":  8,
+        "episode":  11,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 8, Folge 11 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t039",
+        "quote":  "You know, I flew a long way t see my loving wife? Is she here by the way?",
+        "speaker":  "chandler",
+        "season":  9,
+        "episode":  5,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 9, Folge 5 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t040",
+        "quote":  "That fake British woman is a real bitch, but she sure can dance... Hey!",
+        "speaker":  "chandler",
+        "season":  10,
+        "episode":  3,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 10, Folge 3 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t041",
+        "quote":  "Really? So, you\u0027re gonna stick with this \u0027it\u0027s all for her\u0027 thing?",
+        "speaker":  "chandler",
+        "season":  1,
+        "episode":  24,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 1, Folge 24 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t042",
+        "quote":  "For a minute there I thought you were actually tryin\u0027 to smell something.",
+        "speaker":  "chandler",
+        "season":  2,
+        "episode":  11,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 11 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t043",
+        "quote":  "How... exactly are you pursuing that? Y\u0027know other than sending out resumes like what, two years ago?",
+        "speaker":  "chandler",
+        "season":  3,
+        "episode":  10,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 3, Folge 10 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t044",
+        "quote":  "Freedom! I want my freedom! Why won\u0027t you here me?! Sophie, help me! Help me!!",
+        "speaker":  "chandler",
+        "season":  4,
+        "episode":  3,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 3 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t045",
+        "quote":  "Now that\u0027s so funny, because last Christmas I got the gift of space. We should get them together and make a continuum.",
+        "speaker":  "chandler",
+        "season":  5,
+        "episode":  6,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 5, Folge 6 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t046",
+        "quote":  "You know when guys hang out they don\u0027t just drink some beer and hammer up drywall?",
+        "speaker":  "chandler",
+        "season":  6,
+        "episode":  8,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 6, Folge 8 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t047",
+        "quote":  "You can\u0027t wear that! I\u0027m wearing the famous tux! James Bond\u0027s tux!",
+        "speaker":  "chandler",
+        "season":  7,
+        "episode":  20,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 7, Folge 20 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t048",
+        "quote":  "Could be. I mean technically she did strip, we just, we just missed it. Ma\u0027am, are you also a stripper?",
+        "speaker":  "chandler",
+        "season":  8,
+        "episode":  8,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 8, Folge 8 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t049",
+        "quote":  "You wouldn\u0027t know if Jeanette\u0027s planning on keeping her baby, would ya?",
+        "speaker":  "chandler",
+        "season":  9,
+        "episode":  22,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 9, Folge 22 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t050",
+        "quote":  "Aww, we were worried about you! Hm. I guess I better get used to things crapping in my hand, huh?",
+        "speaker":  "chandler",
+        "season":  10,
+        "episode":  18,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 10, Folge 18 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t051",
+        "quote":  "Is this still about her whole \u0027The Flintstones could\u0027ve really happened\u0027 thing?",
+        "speaker":  "chandler",
+        "season":  1,
+        "episode":  18,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 18 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t052",
+        "quote":  "See ya. Goodbuy you fruit drying psychopath. So you want me to help you unpack your stuff?",
+        "speaker":  "chandler",
+        "season":  2,
+        "episode":  19,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 19 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t053",
+        "quote":  "You tell me! Maybe, it\u0027s because I was just fooling with my ex! Oh no-no-no-no, no-no-no-no, that was you!!",
+        "speaker":  "chandler",
+        "season":  3,
+        "episode":  8,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 3, Folge 8 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t054",
+        "quote":  "You\u0027re gonna be carrying their baby and give them a Sony Play Station?",
+        "speaker":  "chandler",
+        "season":  4,
+        "episode":  11,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 4, Folge 11 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "chandler-t055",
+        "quote":  "When you go lunching with hunky moustache men and don\u0027t tell me about it!",
+        "speaker":  "chandler",
+        "season":  5,
+        "episode":  23,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 5, Folge 23 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t001",
+        "quote":  "That\u0027s it. I\u0027m in my apartment, you\u0027re not there, we\u0027re not having this conversation.",
+        "speaker":  "ross",
+        "season":  1,
+        "episode":  15,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 15 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t002",
+        "quote":  "Question. Why do we always have to have parties where you poach things?",
+        "speaker":  "ross",
+        "season":  2,
+        "episode":  22,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 2, Folge 22 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t003",
+        "quote":  "There\u0027s my boy! Here\u0027s my boy! And here\u0027s his Barbi What\u0027s ah, what\u0027s my boy doing with a Barbi?",
+        "speaker":  "ross",
+        "season":  3,
+        "episode":  4,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 3, Folge 4 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t004",
+        "quote":  "Really? No. I mean, nah, I haven\u0027t played in so long, and-and, well it\u0027s-it\u0027s really personal stuff, y\u0027know?",
+        "speaker":  "ross",
+        "season":  4,
+        "episode":  7,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 7 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t005",
+        "quote":  "This is helping your career?! Huh? I thought you wanted to be an actor not the creator of crazy lawsuit game!",
+        "speaker":  "ross",
+        "season":  5,
+        "episode":  10,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 5, Folge 10 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t006",
+        "quote":  "You-you\u0027re gonna get married?! I mean... We\u0027re gonna be brothers-in-law!",
+        "speaker":  "ross",
+        "season":  6,
+        "episode":  23,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 6, Folge 23 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t007",
+        "quote":  "It\u0027s called the Bapstein-King comet, okay? Hey! Hey! Bapstein was a very well respected astronomer!",
+        "speaker":  "ross",
+        "season":  7,
+        "episode":  12,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 7, Folge 12 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t008",
+        "quote":  "N-no! Okay? We\u0027ve been through this! We\u0027re not gonna get married just because she\u0027s pregnant, okay?",
+        "speaker":  "ross",
+        "season":  8,
+        "episode":  23,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 8, Folge 23 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t009",
+        "quote":  "We are four short of a bush-o. God I feel so alive, I love being in the country!",
+        "speaker":  "ross",
+        "season":  9,
+        "episode":  19,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 9, Folge 19 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t010",
+        "quote":  "Weird? What? What\u0027s weird? The only thing weird would be if someone didn\u0027t like Mexican food, because I\u0027m making fajitas!!",
+        "speaker":  "ross",
+        "season":  10,
+        "episode":  2,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 10, Folge 2 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t011",
+        "quote":  "Aw, how can you say that? I cant even get Marcel to stop eating the bath mat. How am I gonna raise a kid?",
+        "speaker":  "ross",
+        "season":  1,
+        "episode":  16,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 16 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t012",
+        "quote":  "I am really not going. I don\u0027t get it. They already live together, why do they need to get married?",
+        "speaker":  "ross",
+        "season":  2,
+        "episode":  11,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 11 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t013",
+        "quote":  "Ahh, sorry, nothing you can do about it. It\u0027s one of my ah, rights as the ex-boyfriend. Oop, oh yeah!",
+        "speaker":  "ross",
+        "season":  3,
+        "episode":  21,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 3, Folge 21 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t014",
+        "quote":  "Like \u0027em, like \u0027em? Or, I\u0027d like to get store credit for that amount like \u0027em?",
+        "speaker":  "ross",
+        "season":  4,
+        "episode":  8,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 4, Folge 8 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t015",
+        "quote":  "Can you please not do that feet first? You know where his injury is! Severed toe, you just said it!",
+        "speaker":  "ross",
+        "season":  5,
+        "episode":  8,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 5, Folge 8 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t016",
+        "quote":  "I know what you mean, I\u0027ve always wondered how different my life would be if-if I\u0027d never gotten divorced.",
+        "speaker":  "ross",
+        "season":  6,
+        "episode":  15,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 6, Folge 15 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t017",
+        "quote":  "I was barefoot. Now tell me, the toilet thing is the only thing you taught him right?",
+        "speaker":  "ross",
+        "season":  7,
+        "episode":  16,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 7, Folge 16 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t018",
+        "quote":  "Y\u0027know we should probably ask the doctor if she even knows how to deliver a baby that\u0027s half human and half pure evil!",
+        "speaker":  "ross",
+        "season":  8,
+        "episode":  22,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 8, Folge 22 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t019",
+        "quote":  "This is unbelievable. I - I have never been so insulted in my life. Now, if you\u0027ll wrap up my free crab cakes, I\u0027ll be on my way.",
+        "speaker":  "ross",
+        "season":  9,
+        "episode":  14,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 9, Folge 14 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t020",
+        "quote":  "You made out with Missy Goldberg. How could you do that, after you promised me?",
+        "speaker":  "ross",
+        "season":  10,
+        "episode":  11,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 10, Folge 11 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t021",
+        "quote":  "I don\u0027t want to be single, okay? I just... I just- I just wanna be married again!",
+        "speaker":  "ross",
+        "season":  1,
+        "episode":  1,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 1 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t022",
+        "quote":  "I uh, I don\u0027t know, I guess I\u0027m just gonna see, see what happens.",
+        "speaker":  "ross",
+        "season":  2,
+        "episode":  4,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 2, Folge 4 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t023",
+        "quote":  "There never was a library. I mean there are libraries, its just that I ah, I never worked at one.",
+        "speaker":  "ross",
+        "season":  3,
+        "episode":  7,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 3, Folge 7 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t024",
+        "quote":  "Don\u0027t be scared, I-I know it sounds crazy and-and people will say it\u0027s too soon, but just-just think, think how great it will be.",
+        "speaker":  "ross",
+        "season":  4,
+        "episode":  19,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 19 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t025",
+        "quote":  "It doesn\u0027t matter! It\u0027s my principles! We\u0027re talking about my principles!",
+        "speaker":  "ross",
+        "season":  5,
+        "episode":  15,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 5, Folge 15 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t026",
+        "quote":  "What\u0027s all this about you guys fighting?! Is this really over a room?! I mean, that is so silly!",
+        "speaker":  "ross",
+        "season":  6,
+        "episode":  3,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 6, Folge 3 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t027",
+        "quote":  "Excuse me. Hi, I\u0027m a professor here. Do you know the Paleontology section, fifth floor, stack 437?",
+        "speaker":  "ross",
+        "season":  7,
+        "episode":  7,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 7, Folge 7 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t028",
+        "quote":  "It\u0027s from France...In Europe...Western Europe. Y\u0027know umm, a few years ago I actually was backpacking across Western Europe.",
+        "speaker":  "ross",
+        "season":  8,
+        "episode":  4,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 8, Folge 4 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t029",
+        "quote":  "I am the guy who\u0027s taking care of our baby while you\u0027re out at bars meeting guys!",
+        "speaker":  "ross",
+        "season":  9,
+        "episode":  13,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 9, Folge 13 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t030",
+        "quote":  "Good, you don\u0027t want to be one of those mothers who pass on their irrational fears on their children, do you?",
+        "speaker":  "ross",
+        "season":  10,
+        "episode":  7,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 10, Folge 7 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t031",
+        "quote":  "No!! Okay?! Why does everyone keep fixating on that? She didn\u0027t know, how should I know?",
+        "speaker":  "ross",
+        "season":  1,
+        "episode":  1,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 1 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t032",
+        "quote":  "You know, you know, actually it\u0027s getting better. It is. It is. Let\u0027s not go. Anyone for Thcrabble?",
+        "speaker":  "ross",
+        "season":  2,
+        "episode":  6,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 6 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t033",
+        "quote":  "Four hundred, huh? Well, that sounds do-able. How much are the boxes?",
+        "speaker":  "ross",
+        "season":  3,
+        "episode":  10,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 3, Folge 10 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t034",
+        "quote":  "That\u0027s okay, I mean it was just two-week thing anyway, I just didn\u0027t want it to end this way, y\u0027know?",
+        "speaker":  "ross",
+        "season":  4,
+        "episode":  16,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 16 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t035",
+        "quote":  "Nothing. Oh, actually, great news! I just got off the phone with Emily and it looks like I\u0027m moving to a new apartment. Woo-hoo!",
+        "speaker":  "ross",
+        "season":  5,
+        "episode":  6,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 5, Folge 6 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t036",
+        "quote":  "No-no, that\u0027s-that\u0027s not my thing! I do not love getting divorced!",
+        "speaker":  "ross",
+        "season":  6,
+        "episode":  1,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 6, Folge 1 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t037",
+        "quote":  "Laugh all you want but uh, she actually left me a message saying she\u0027d like to go out again.",
+        "speaker":  "ross",
+        "season":  7,
+        "episode":  17,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 7, Folge 17 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t038",
+        "quote":  "Do you have a minute? I\u0027d like to talk to you about something I\u0027m, I\u0027m really uncomfortable talking about.",
+        "speaker":  "ross",
+        "season":  8,
+        "episode":  4,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 8, Folge 4 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t039",
+        "quote":  "When I happened to look through the window and I see you kissing a guy you know, for what? A week?",
+        "speaker":  "ross",
+        "season":  9,
+        "episode":  13,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 9, Folge 13 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t040",
+        "quote":  "Really? That would be great. I mean, I have to do something, she kinda teased me about how I dress.",
+        "speaker":  "ross",
+        "season":  10,
+        "episode":  9,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 10, Folge 9 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t041",
+        "quote":  "This was Carol\u0027s favorite beer. She always drank it out of the can, I should have known.",
+        "speaker":  "ross",
+        "season":  1,
+        "episode":  1,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 1, Folge 1 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t042",
+        "quote":  "I know, I know I was, but there was always this little voice inside that kept saying it\u0027s never gonna happen, move on. You know whose voice that was?",
+        "speaker":  "ross",
+        "season":  2,
+        "episode":  1,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 2, Folge 1 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t043",
+        "quote":  "I knew it! I knew it! I always knew she liked him! Y\u0027know, she\u0027d say no, but here we are! Right? We just broke up, first thing she does!",
+        "speaker":  "ross",
+        "season":  3,
+        "episode":  19,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 3, Folge 19 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t044",
+        "quote":  "Wow! I\u0027m honored! And y\u0027know what I\u0027m gonna do as my first act as your best friend?",
+        "speaker":  "ross",
+        "season":  4,
+        "episode":  8,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 8 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t045",
+        "quote":  "Wow! We are pretty good at this! Hey! We totally forgot about lunch!",
+        "speaker":  "ross",
+        "season":  5,
+        "episode":  21,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 5, Folge 21 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t046",
+        "quote":  "Y\u0027know what? He didn\u0027t want to talk to us about being angry, well maybe we don\u0027t talk to him at all!",
+        "speaker":  "ross",
+        "season":  6,
+        "episode":  23,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 6, Folge 23 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t047",
+        "quote":  "Right, they are scary. Ahh, she just ate a treat out of my hand!!!",
+        "speaker":  "ross",
+        "season":  7,
+        "episode":  8,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 7, Folge 8 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t048",
+        "quote":  "I\u0027m telling you, this looks exactly like your wedding! Aren\u0027t these the same flowers?",
+        "speaker":  "ross",
+        "season":  8,
+        "episode":  2,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 8, Folge 2 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t049",
+        "quote":  "I think you made it clear you cannot be trusted with the ball inside the house!",
+        "speaker":  "ross",
+        "season":  9,
+        "episode":  17,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 9, Folge 17 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t050",
+        "quote":  "One Mississipi, two Mississipi, Three Mis... WAIT! WAIT! I\u0027m not-I\u0027ve not finished counting!!",
+        "speaker":  "ross",
+        "season":  10,
+        "episode":  3,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 10, Folge 3 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t051",
+        "quote":  "She\u0027s not here yet. She\u0027s not here. She\u0027s having my baby and she\u0027s not here.",
+        "speaker":  "ross",
+        "season":  1,
+        "episode":  23,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 1, Folge 23 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t052",
+        "quote":  "Whoa, whoa, whoa. What, you don\u0027t, uh, you don\u0027t believe in evolution?",
+        "speaker":  "ross",
+        "season":  2,
+        "episode":  3,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 2, Folge 3 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t053",
+        "quote":  "It\u0027s her first day at this new job. Your not supposed to start with her!",
+        "speaker":  "ross",
+        "season":  3,
+        "episode":  12,
+        "difficulty":  "medium",
+        "context":  "Aus Staffel 3, Folge 12 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t054",
+        "quote":  "Wait-wait, so, you get to be my best man twice and I never get to be yours at all?",
+        "speaker":  "ross",
+        "season":  4,
+        "episode":  22,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 4, Folge 22 (Original-Transkript).",
+        "source":  "transcript"
+    },
+    {
+        "id":  "ross-t055",
+        "quote":  "This couch, is cut in half! I would like to exchange it for one that is not cut in half!",
+        "speaker":  "ross",
+        "season":  5,
+        "episode":  16,
+        "difficulty":  "hard",
+        "context":  "Aus Staffel 5, Folge 16 (Original-Transkript).",
+        "source":  "transcript"
+    }
 ]

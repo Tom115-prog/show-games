@@ -7,6 +7,7 @@ import { stripHtml, normalizeHttps } from './utils.js';
 import { readCacheItem, writeCacheItem, removeCacheItem } from './storage.js';
 
 const CACHE_PREFIX = 'showgames:cache:tvmaze:';
+const CACHE_VERSION = 2;
 const CACHE_TTL_MS = 7 * 24 * 60 * 60 * 1000; // 7 days
 
 const inFlightRequests = new Map();
@@ -29,6 +30,7 @@ function compactShowPayload(raw) {
         rating: ep.rating?.average ?? null,
         summary: stripHtml(ep.summary),
         image: normalizeHttps(ep.image?.medium || ep.image?.original || null),
+        imageOriginal: normalizeHttps(ep.image?.original || ep.image?.medium || null),
       }))
     : [];
 
@@ -74,7 +76,8 @@ function readCachedShow(tvmazeId) {
   if (!raw) return null;
   try {
     const parsed = JSON.parse(raw);
-    if (!parsed || !parsed.data || !Array.isArray(parsed.data.episodes)) return null;
+    if (!parsed || parsed.version !== CACHE_VERSION) return null;
+    if (!parsed.data || !Array.isArray(parsed.data.episodes)) return null;
     return parsed;
   } catch {
     return null;
@@ -83,6 +86,7 @@ function readCachedShow(tvmazeId) {
 
 function saveCachedShow(tvmazeId, data) {
   const payload = {
+    version: CACHE_VERSION,
     cachedAt: Date.now(),
     data,
   };

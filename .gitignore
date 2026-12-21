@@ -1,0 +1,13 @@
+# Secrets & local environment files (never commit API keys!)
+.env
+.env.*
+*.local
+
+# Script caches
+scripts/.cache/
+__pycache__/
+*.py[cod]
+
+# OS artifacts
+.DS_Store
+Thumbs.db

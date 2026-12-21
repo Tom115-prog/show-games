@@ -19,6 +19,7 @@ const DIFFICULTIES = [
   { id: 'all', label: 'Alle' },
   { id: 'casual', label: 'Casual' },
   { id: 'superfan', label: 'Superfan' },
+  { id: 'hardcore', label: 'Hardcore (1,5×)' },
 ];
 
 const MAX_LIVES = 3;
@@ -49,12 +50,31 @@ function filterQuotesByMode(quotes, difficultyMode) {
   if (difficultyMode === 'superfan') {
     return quotes.filter((q) => q.difficulty === 'medium' || q.difficulty === 'hard');
   }
+  if (difficultyMode === 'hardcore') {
+    return quotes.filter((q) => q.difficulty === 'hard');
+  }
   return quotes;
+}
+
+function buildEpisodeTitleMap(episodes = []) {
+  const map = new Map();
+  for (const ep of episodes) {
+    if (ep?.season && ep?.number && ep?.name) {
+      map.set(`${Number(ep.season)}-${Number(ep.number)}`, ep.name);
+    }
+  }
+  return map;
 }
 
 export async function mount(container, { show, game, showData, storage, ui }) {
   const allQuotes = await loadLocalJson(`./data/${show.id}/quotes.json`);
   const portraitMap = buildPortraitMap(showData?.cast || []);
+  const episodeTitleMap = buildEpisodeTitleMap(showData?.episodes || []);
+
+  function getQuoteEpisodeTitle(quote) {
+    if (!quote?.season || !quote?.episode) return '';
+    return episodeTitleMap.get(`${Number(quote.season)}-${Number(quote.episode)}`) || '';
+  }
 
   let difficultyMode = 'all';
   let deck = [];
@@ -113,8 +133,9 @@ export async function mount(container, { show, game, showData, storage, ui }) {
       streak += 1;
       bestStreak = Math.max(bestStreak, streak);
       const combo = Math.min(5, Math.max(1, streak));
+      const modeMultiplier = difficultyMode === 'hardcore' ? 1.5 : 1;
       const basePoints = hintUsed ? 50 : 100;
-      const earnedPoints = basePoints * combo;
+      const earnedPoints = Math.round(basePoints * combo * modeMultiplier);
       score += earnedPoints;
       lastAnswer = { pickedId: characterId, isCorrect: true, earnedPoints, combo };
       if (streak > 0 && streak % 5 === 0) {
@@ -315,8 +336,16 @@ export async function mount(container, { show, game, showData, storage, ui }) {
         `;
       }).join('');
 
+      const epTitle = getQuoteEpisodeTitle(currentQuote);
+      const epRef = currentQuote.episode
+        ? `Staffel ${currentQuote.season}, Folge ${currentQuote.episode}${epTitle ? ` — „${epTitle}“` : ''}`
+        : `Staffel ${currentQuote.season}`;
+      const hintText = currentQuote.source === 'transcript' && epTitle
+        ? `Folge: „${epTitle}“ (Staffel ${currentQuote.season}, Folge ${currentQuote.episode})`
+        : `${epRef}: ${currentQuote.context}`;
+
       const hintAreaHtml = hintUsed
-        ? `<div class="quote-hint-box">💡 <strong>Staffel ${currentQuote.season}:</strong> ${escapeHtml(currentQuote.context)}</div>`
+        ? `<div class="quote-hint-box">💡 ${escapeHtml(hintText)}</div>`
         : phase === 'playing'
           ? `<button type="button" class="btn btn-secondary btn-sm" id="hint-btn">💡 Szene-Tipp (halbe Punkte)</button>`
           : '';
@@ -334,10 +363,12 @@ export async function mount(container, { show, game, showData, storage, ui }) {
                   }
                 </div>
                 <span class="pill ${lastAnswer.isCorrect ? 'pill-green' : 'pill-red'}">
-                  Staffel ${currentQuote.season}
+                  ${escapeHtml(currentQuote.episode ? `S${String(currentQuote.season).padStart(2, '0')} · E${String(currentQuote.episode).padStart(2, '0')}` : `Staffel ${currentQuote.season}`)}
                 </span>
               </div>
-              <p class="feedback-copy">${escapeHtml(currentQuote.context)}</p>
+              <p class="feedback-copy">
+                ${currentQuote.curated ? escapeHtml(currentQuote.context) : escapeHtml(epRef)}
+              </p>
               <div class="feedback-actions">
                 <button type="button" class="btn btn-primary" id="next-quote-btn">
                   <span>${lives > 0 ? 'Nächstes Zitat' : 'Auswertung ansehen'}</span>
@@ -378,7 +409,7 @@ export async function mount(container, { show, game, showData, storage, ui }) {
         <div class="game-topbar">
           <div class="game-title-block">
             <h1>☕ Who Said It?</h1>
-            <p>Wer aus der Clique hat diesen Satz rausgehauen?</p>
+            <p>${allQuotes.length} Zitate · Wer aus der Clique hat diesen Satz rausgehauen?</p>
           </div>
           <div class="mode-pills" role="group" aria-label="Schwierigkeit wählen">
             ${pillsHtml}

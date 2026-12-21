@@ -638,6 +638,519 @@
   margin-top: 0.25rem;
 }
 
+/* ==========================================================================
+   Game #3: Episode-Detektiv (Globle-Style) & Game #4: Friends-GeoGuessr
+   ========================================================================== */
+
+.detective-card,
+.geo-card {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.detective-frame,
+.geo-frame {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  width: 100%;
+  background: var(--bg-muted);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.detective-img,
+.geo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.detective-img {
+  transition: filter 0.45s ease, transform 0.45s ease;
+  will-change: filter, transform;
+}
+
+.detective-source-tag {
+  position: absolute;
+  right: 0.65rem;
+  bottom: 0.65rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius-pill);
+  background: rgba(43, 33, 41, 0.78);
+  color: var(--ink-on-dark);
+  font-size: 0.72rem;
+  font-weight: 700;
+  border: 1px solid rgba(255, 253, 248, 0.35);
+}
+
+.detective-hints {
+  min-height: 28px;
+}
+
+.hint-teaser {
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+  text-align: center;
+  font-weight: 600;
+}
+
+.hint-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.hint-chip {
+  background: var(--accent-blue-soft);
+  border: 1.5px solid var(--accent-blue);
+  color: #1A4E73;
+  border-radius: var(--radius-md);
+  padding: 0.45rem 0.8rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  animation: pop-in 0.22s ease-out;
+}
+
+.hint-chip-wide {
+  flex: 1 1 100%;
+}
+
+/* Season & Episode Picker Card */
+.picker-card,
+.timeline-widget {
+  padding: 1.35rem 1.45rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.picker-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.picker-label-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--ink-secondary);
+}
+
+.picker-label-row strong {
+  color: var(--ink-primary);
+  font-size: 0.96rem;
+}
+
+.season-picker-grid {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: 0.4rem;
+}
+
+.season-chip {
+  min-height: 44px;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--border-color);
+  background: var(--bg-canvas);
+  font-weight: 800;
+  font-size: 0.88rem;
+  color: var(--ink-primary);
+  transition: background-color 0.14s ease, transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.season-chip:hover {
+  background: var(--accent-purple-soft);
+  transform: translateY(-1px);
+}
+
+.season-chip.is-active {
+  background: var(--accent-purple);
+  color: var(--ink-on-dark);
+  box-shadow: 2px 2px 0 var(--ink-primary);
+}
+
+.episode-stepper {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.stepper-btn {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  font-size: 1.25rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.timeline-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  flex: 1;
+  height: 12px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-muted);
+  border: 2px solid var(--border-color);
+  outline: none;
+  cursor: pointer;
+}
+
+.timeline-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--accent-yellow);
+  border: 2.5px solid var(--border-color);
+  box-shadow: 2px 2px 0 var(--ink-primary);
+  cursor: pointer;
+  transition: transform 0.12s ease;
+}
+
+.timeline-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
+
+.timeline-slider::-moz-range-thumb {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--accent-yellow);
+  border: 2.5px solid var(--border-color);
+  box-shadow: 2px 2px 0 var(--ink-primary);
+  cursor: pointer;
+}
+
+.picker-submit {
+  width: 100%;
+}
+
+/* Globle Guess History & Temperature Pills */
+.guess-history {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.guess-row {
+  background: var(--bg-surface);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 0.75rem 1rem;
+  box-shadow: 3px 3px 0 var(--shadow-color);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.55rem 0.9rem;
+  animation: fade-up 0.22s ease-out;
+}
+
+.guess-row-main,
+.guess-row-clues {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.guess-index {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: var(--bg-muted);
+  border: 1.5px solid var(--border-color);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.guess-code {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.05rem;
+}
+
+.guess-distance {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+.temp-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.22rem 0.68rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.78rem;
+  font-weight: 800;
+  border: 1.5px solid var(--border-color);
+}
+
+.temp-hit  { background: var(--accent-green); color: var(--ink-on-dark); }
+.temp-hot  { background: var(--accent-red); color: var(--ink-on-dark); }
+.temp-warm { background: var(--accent-yellow); color: var(--ink-primary); }
+.temp-mild { background: var(--accent-yellow-soft); color: var(--ink-primary); }
+.temp-cool { background: var(--accent-blue-soft); color: #1A4E73; }
+.temp-ice  { background: #DCEAF6; color: #164463; }
+
+/* Mini Radar Strip (Episode-Detektiv) */
+.mini-radar {
+  background: var(--bg-surface);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 0.65rem 0.9rem 0.85rem;
+}
+
+.mini-radar-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.7rem;
+  font-weight: 800;
+  color: var(--ink-secondary);
+  margin-bottom: 0.35rem;
+}
+
+.mini-radar-track {
+  position: relative;
+  height: 10px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(90deg, var(--accent-purple-soft), var(--bg-muted), var(--accent-yellow-soft));
+  border: 1.5px solid var(--border-color);
+}
+
+.radar-dot,
+.radar-target {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid var(--border-color);
+}
+
+.radar-target {
+  width: 16px;
+  height: 16px;
+  background: var(--accent-green);
+  z-index: 3;
+}
+
+/* GeoGuessr 10-Season Proportional Timeline */
+.timeline-seasons {
+  display: flex;
+  width: 100%;
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--bg-canvas);
+}
+
+.timeline-season-block {
+  min-height: 40px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--ink-primary);
+  background: var(--bg-canvas);
+  border-right: 1.5px solid var(--border-color);
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.timeline-season-block:last-child {
+  border-right: none;
+}
+
+.timeline-season-block:hover:not(:disabled) {
+  background: var(--accent-purple-soft);
+}
+
+.timeline-season-block.is-active {
+  background: var(--accent-purple);
+  color: var(--ink-on-dark);
+}
+
+.timeline-result-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.timeline-result-bar {
+  position: relative;
+  height: 18px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-muted);
+  border: 2px solid var(--border-color);
+  margin: 1.25rem 0 0.25rem;
+}
+
+.timeline-gap {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: rgba(242, 193, 78, 0.72);
+  border-left: 1px dashed var(--border-color);
+  border-right: 1px dashed var(--border-color);
+}
+
+.timeline-marker {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2.5px solid var(--border-color);
+  z-index: 2;
+}
+
+.timeline-marker.is-guess {
+  background: var(--accent-red);
+}
+
+.timeline-marker.is-target {
+  background: var(--accent-green);
+  z-index: 3;
+}
+
+.marker-label {
+  position: absolute;
+  bottom: calc(100% + 4px);
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.68rem;
+  font-weight: 800;
+  padding: 0.1rem 0.35rem;
+  border-radius: 5px;
+  background: var(--ink-primary);
+  color: var(--ink-on-dark);
+  white-space: nowrap;
+}
+
+.timeline-marker.is-target .marker-label {
+  background: var(--accent-green);
+}
+
+.timeline-marker.is-guess .marker-label {
+  background: var(--accent-red);
+}
+
+.timeline-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--ink-secondary);
+}
+
+.geo-points-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.score-progress-bar {
+  width: 100%;
+  max-width: 100%;
+  height: 14px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-muted);
+  border: 2px solid var(--border-color);
+  overflow: hidden;
+}
+
+.score-progress-bar > span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent-purple), var(--accent-yellow));
+  transition: width 0.5s ease;
+}
+
+.geo-total-score {
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+}
+
+.geo-total-num {
+  font-family: var(--font-display);
+  font-size: 2.6rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.geo-total-max {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--ink-secondary);
+}
+
+.geo-recap-list {
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  text-align: left;
+}
+
+.geo-recap-row {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.65rem 0.85rem;
+  background: var(--bg-canvas);
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-md);
+}
+
+.geo-recap-title {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.geo-recap-title strong {
+  font-size: 0.92rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.geo-recap-title span {
+  font-size: 0.78rem;
+  color: var(--ink-secondary);
+}
+
+.geo-recap-score {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.2rem;
+  flex-shrink: 0;
+  font-size: 0.85rem;
+}
+
 /* Keyboard Hint */
 .keyboard-hint {
   text-align: center;
@@ -657,6 +1170,10 @@
 
 /* Responsive */
 @media (max-width: 680px) {
+  .season-picker-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
   .game-hud {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
