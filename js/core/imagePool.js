@@ -4,7 +4,7 @@
  */
 
 import { loadLocalJson } from './tvmaze.js';
-import { normalizeHttps } from './utils.js';
+import { normalizeHttps, shuffle } from './utils.js';
 
 export function episodeKey(season, episode) {
   return `${Number(season)}-${Number(episode)}`;
@@ -95,9 +95,19 @@ export async function loadImagePool(showId, showData) {
   const index = buildEpisodeIndex(showData?.episodes || []);
   const pool = [];
   const seenUrls = new Set();
+  const byEpisodeId = new Map();
 
   let tmdbCount = 0;
   let tvmazeCount = 0;
+
+  function addStill(still) {
+    pool.push(still);
+    const epId = still.episode.id;
+    if (!byEpisodeId.has(epId)) {
+      byEpisodeId.set(epId, { episode: still.episode, stills: [] });
+    }
+    byEpisodeId.get(epId).stills.push(still);
+  }
 
   try {
     const stillsJson = await loadLocalJson(`./data/${showId}/stills.json`);
@@ -108,7 +118,7 @@ export async function loadImagePool(showId, showData) {
       const thumbUrl = normalizeHttps(still.thumbUrl || still.fullUrl || null);
       if (!ep || !fullUrl || seenUrls.has(fullUrl)) continue;
       seenUrls.add(fullUrl);
-      pool.push({
+      addStill({
         episode: ep,
         thumbUrl,
         fullUrl,
@@ -125,7 +135,7 @@ export async function loadImagePool(showId, showData) {
     const thumbUrl = normalizeHttps(ep.image || ep.imageOriginal || null);
     if (!fullUrl || seenUrls.has(fullUrl)) continue;
     seenUrls.add(fullUrl);
-    pool.push({
+    addStill({
       episode: ep,
       thumbUrl,
       fullUrl,
@@ -134,15 +144,72 @@ export async function loadImagePool(showId, showData) {
     tvmazeCount += 1;
   }
 
+  const episodesWithImages = Array.from(byEpisodeId.values());
+
   return {
     pool,
+    episodesWithImages,
     index,
     counts: {
       total: pool.length,
+      episodes: episodesWithImages.length,
       tmdb: tmdbCount,
       tvmaze: tvmazeCount,
     },
   };
+}
+
+/**
+ * Picks a random still from an episode, avoiding repeating lastUrl when multiple exist.
+ */
+function pickStillForEpisode(entry, lastUrl = null) {
+  const stills = entry?.stills || [];
+  if (stills.length === 0) return null;
+  if (stills.length === 1) return stills[0];
+  const filtered = lastUrl ? stills.filter((s) => s.fullUrl !== lastUrl) : stills;
+  const source = filtered.length > 0 ? filtered : stills;
+  return source[Math.floor(Math.random() * source.length)];
+}
+
+/**
+ * Fair episode-first deck: every episode has equal probability regardless of how many
+ * TMDB stills it has, and when an episode comes back up a different still is preferred.
+ */
+export function createFairEpisodeDeck(episodesWithImages = []) {
+  let queue = [];
+  const lastStillByEp = new Map();
+
+  function refill() {
+    queue = shuffle(episodesWithImages);
+  }
+
+  return {
+    next() {
+      if (episodesWithImages.length === 0) return null;
+      if (queue.length === 0) refill();
+      const entry = queue.pop();
+      const still = pickStillForEpisode(entry, lastStillByEp.get(entry.episode.id));
+      if (still) {
+        lastStillByEp.set(entry.episode.id, still.fullUrl);
+      }
+      return still;
+    },
+    nextExcluding(excludedEpisodeIds = new Set()) {
+      const candidates = episodesWithImages.filter((e) => !excludedEpisodeIds.has(e.episode.id));
+      const pool = candidates.length > 0 ? candidates : episodesWithImages;
+      if (pool.length === 0) return null;
+      const entry = pool[Math.floor(Math.random() * pool.length)];
+      return pickStillForEpisode(entry, lastStillByEp.get(entry.episode.id));
+    },
+  };
+}
+
+/**
+ * Picks `count` distinct episodes fairly, with one random still per episode.
+ */
+export function pickFairRoundItems(episodesWithImages = [], count = 5) {
+  const chosen = shuffle(episodesWithImages).slice(0, Math.min(count, episodesWithImages.length));
+  return chosen.map((entry) => pickStillForEpisode(entry)).filter(Boolean);
 }
 
 /**

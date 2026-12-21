@@ -117,9 +117,12 @@ for ($season = 1; $season -le 10; $season++) {
         if ($text -notmatch '^[A-Z]') { continue }
         if ($text -notmatch '[\.\!\?]$') { continue }
 
-        # Reject stage directions, brackets, URLs, double-dash interruptions, ellipses spam
+        # Reject stage directions, brackets, URLs, double-dash interruptions, ellipses & garbled repeats
         if ($text -match $ArtifactPattern) { continue }
-        if ($text -match '\.{4,}|--|\.\.\.$') { continue }
+        if ($text -match '\.\.\.|--|\.{4,}') { continue }
+        if ($text -match '(?i)([a-z])\1{2,}') { continue }
+        if ($text -match '[\.\!\?][A-Za-z]') { continue }
+        if ($text -match '(?i)\b(um|uh|ah|er|hmm|ooh|ew|a-ha)\b') { continue }
 
         # Reject quotes containing character names (spoilers!)
         if ($text -match $SpoilerPattern) { continue }

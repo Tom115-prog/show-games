@@ -4,12 +4,11 @@
  * Up to 1,000 points per round (5,000 max), with dual-pin distance reveal.
  */
 
-import { loadImagePool } from '../../core/imagePool.js';
+import { createFairEpisodeDeck, loadImagePool, pickFairRoundItems } from '../../core/imagePool.js';
 import {
   escapeHtml,
   extractYear,
   formatEpisodeCode,
-  shuffle,
   truncateText,
 } from '../../core/utils.js';
 
@@ -29,23 +28,10 @@ function getRankTitle(totalScore) {
   return 'Zeit für Staffel 1 bis 10!';
 }
 
-function pickUniqueRoundItems(pool, count) {
-  const shuffled = shuffle(pool);
-  const picked = [];
-  const usedEpisodeIds = new Set();
-  for (const item of shuffled) {
-    if (usedEpisodeIds.has(item.episode.id)) continue;
-    usedEpisodeIds.add(item.episode.id);
-    picked.push(item);
-    if (picked.length >= count) break;
-  }
-  return picked;
-}
-
 export async function mount(container, { show, game, showData, storage, ui }) {
-  const { pool, index, counts } = await loadImagePool(show.id, showData);
+  const { episodesWithImages, index, counts } = await loadImagePool(show.id, showData);
 
-  if (pool.length === 0 || index.total === 0) {
+  if (episodesWithImages.length === 0 || index.total === 0) {
     container.innerHTML = `
       <div class="summary-card">
         <h2>Keine Episodenbilder verfügbar</h2>
@@ -55,6 +41,8 @@ export async function mount(container, { show, game, showData, storage, ui }) {
     `;
     return { unmount() {} };
   }
+
+  const fallbackDeck = createFairEpisodeDeck(episodesWithImages);
 
   let roundItems = [];
   let roundIndex = 0; // 0..4
@@ -73,7 +61,7 @@ export async function mount(container, { show, game, showData, storage, ui }) {
   }
 
   function startNewGame() {
-    roundItems = pickUniqueRoundItems(pool, Math.min(TOTAL_ROUNDS, pool.length));
+    roundItems = pickFairRoundItems(episodesWithImages, Math.min(TOTAL_ROUNDS, episodesWithImages.length));
     roundIndex = 0;
     pinAbs = Math.max(1, Math.round(index.total / 2));
     totalScore = 0;
@@ -414,6 +402,34 @@ export async function mount(container, { show, game, showData, storage, ui }) {
         </p>
       </div>
     `;
+
+    // Wire image error fallback (try thumbUrl first, then offer replacement episode)
+    const geoImg = container.querySelector('.geo-img');
+    geoImg?.addEventListener('error', () => {
+      const triedThumb = geoImg.dataset.triedThumb === '1';
+      if (!triedThumb && currentItem.thumbUrl && geoImg.src !== currentItem.thumbUrl) {
+        geoImg.dataset.triedThumb = '1';
+        geoImg.src = currentItem.thumbUrl;
+        return;
+      }
+      const frame = container.querySelector('.geo-frame');
+      if (frame) {
+        frame.innerHTML = `
+          <div class="img-error-fallback">
+            <p>Dieses Bild konnte gerade nicht geladen werden.</p>
+            <button type="button" class="btn btn-secondary btn-sm" id="swap-broken-geo-btn">Anderes Bild laden</button>
+          </div>
+        `;
+        frame.querySelector('#swap-broken-geo-btn')?.addEventListener('click', () => {
+          const usedIds = new Set(roundItems.map((it) => it.episode.id));
+          const replacement = fallbackDeck.nextExcluding(usedIds);
+          if (replacement) {
+            roundItems[roundIndex] = replacement;
+            render();
+          }
+        });
+      }
+    });
 
     // Wire season jump blocks
     container.querySelectorAll('.timeline-season-block[data-mid]').forEach((btn) => {

@@ -31,10 +31,15 @@ python scripts/build-friends-quotes.py --target-per-character 55
 ```
 
 ### 2. Optional: Bilder-Datenbank mit TMDB auf 1.000+ Szenenbilder erweitern
-TMDB bietet für nicht-kommerzielle Hobbyprojekte einen **dauerhaft kostenlosen API-Key**. Der Key wird **nur lokal** für den einmaligen Abruf genutzt und niemals ins Repo hochgeladen (nur die öffentlichen Bild-URLs landen in `data/friends/stills.json`):
+TMDB bietet für nicht-kommerzielle Hobbyprojekte einen **dauerhaft kostenlosen Zugang**. Die Zugangsdaten bleiben **nur lokal** in einer `.env`-Datei (steht in `.gitignore`) und landen niemals auf GitHub — nur die öffentlichen Bild-URLs werden in `data/friends/stills.json` gespeichert:
+
+1. `.env.example` kopieren und als `.env` im Projektordner speichern.
+2. **Einen** der beiden Werte eintragen (empfohlen: `TMDB_READ_TOKEN`):
+   - `TMDB_READ_TOKEN=...` (*API-Lesezugriffstoken / v4 auth*)
+   - `TMDB_API_KEY=...` (*API-Schlüssel / v3 auth*)
+3. Skript starten:
 
 ```powershell
-$env:TMDB_API_KEY = "DEIN_KOSTENLOSER_TMDB_KEY"
 powershell -ExecutionPolicy Bypass -File .\scripts\fetch-tmdb-stills.ps1
 # oder mit Python:
 python scripts/fetch-tmdb-stills.py

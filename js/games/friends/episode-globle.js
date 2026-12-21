@@ -6,6 +6,7 @@
  */
 
 import {
+  createFairEpisodeDeck,
   episodeKey,
   loadImagePool,
   maskEpisodeTitle,
@@ -15,7 +16,6 @@ import {
   escapeHtml,
   extractYear,
   formatEpisodeCode,
-  shuffle,
   truncateText,
 } from '../../core/utils.js';
 
@@ -43,9 +43,9 @@ function getCompareBadge(guessVal, targetVal, label) {
 }
 
 export async function mount(container, { show, game, showData, storage, ui }) {
-  const { pool, index, counts } = await loadImagePool(show.id, showData);
+  const { pool, episodesWithImages, index, counts } = await loadImagePool(show.id, showData);
 
-  if (pool.length === 0 || index.total === 0) {
+  if (episodesWithImages.length === 0 || index.total === 0) {
     container.innerHTML = `
       <div class="summary-card">
         <h2>Keine Episodenbilder verfügbar</h2>
@@ -56,7 +56,7 @@ export async function mount(container, { show, game, showData, storage, ui }) {
     return { unmount() {} };
   }
 
-  let deck = [];
+  const fairDeck = createFairEpisodeDeck(episodesWithImages);
   let targetItem = null;
   let guesses = []; // [{ season, number, absIndex, distance, temp, seasonCmp, epCmp }]
   let selectedSeason = 5;
@@ -75,10 +75,6 @@ export async function mount(container, { show, game, showData, storage, ui }) {
     return storage.getGameStats(show.id, game.id);
   }
 
-  function refillDeck() {
-    deck = shuffle(pool);
-  }
-
   function startNextRound({ resetRun = false } = {}) {
     if (resetRun) {
       runScore = 0;
@@ -87,8 +83,7 @@ export async function mount(container, { show, game, showData, storage, ui }) {
       runWins = 0;
       runRounds = 0;
     }
-    if (deck.length === 0) refillDeck();
-    targetItem = deck.pop();
+    targetItem = fairDeck.next();
     guesses = [];
     selectedSeason = Math.min(index.seasonMeta.length, Math.max(1, 5));
     const sMeta = index.getSeasonMeta(selectedSeason);
@@ -469,6 +464,30 @@ export async function mount(container, { show, game, showData, storage, ui }) {
         </p>
       </div>
     `;
+
+    // Wire image error fallback (try thumbUrl first, then offer clean skip without penalty)
+    const detectiveImg = container.querySelector('.detective-img');
+    detectiveImg?.addEventListener('error', () => {
+      const triedThumb = detectiveImg.dataset.triedThumb === '1';
+      if (!triedThumb && targetItem.thumbUrl && detectiveImg.src !== targetItem.thumbUrl) {
+        detectiveImg.dataset.triedThumb = '1';
+        detectiveImg.src = targetItem.thumbUrl;
+        return;
+      }
+      const frame = container.querySelector('.detective-frame');
+      if (frame) {
+        frame.innerHTML = `
+          <div class="img-error-fallback">
+            <p>Dieses Bild konnte gerade nicht geladen werden.</p>
+            <button type="button" class="btn btn-secondary btn-sm" id="skip-broken-img-btn">Anderes Bild laden</button>
+          </div>
+        `;
+        frame.querySelector('#skip-broken-img-btn')?.addEventListener('click', () => {
+          ui.showToast('Neues Bild geladen — dein Streak bleibt erhalten.');
+          startNextRound({ resetRun: false });
+        });
+      }
+    });
 
     // Wire events
     container.querySelectorAll('[data-season]').forEach((btn) => {

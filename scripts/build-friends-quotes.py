@@ -117,7 +117,13 @@ def main() -> None:
                         continue
                     if not text[0].isupper() or text[-1] not in ".!?":
                         continue
-                    if ARTIFACT_RE.search(text) or re.search(r"\.{4,}|--|\.\.\.$", text):
+                    if (
+                        ARTIFACT_RE.search(text)
+                        or re.search(r"\.\.\.|--|\.{4,}", text)
+                        or re.search(r"([a-z])\1{2,}", text, re.IGNORECASE)
+                        or re.search(r"[\.\!\?][A-Za-z]", text)
+                        or re.search(r"\b(um|uh|ah|er|hmm|ooh|ew|a-ha)\b", text, re.IGNORECASE)
+                    ):
                         continue
                     if SPOILER_RE.search(text) or WEAK_OPENER_RE.search(text):
                         continue
