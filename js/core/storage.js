@@ -15,7 +15,7 @@ const GUEST_PLAYER_ID = 'guest';
 
 const PLAYER_COLORS = ['#8B6BB8', '#E34B4B', '#3B9AD9', '#2E8B6E', '#D9822B', '#B85D8B'];
 const LEGACY_MIGRATION_GAMES = {
-  friends: ['who-said-it', 'real-or-fake', 'episode-globle', 'timeline-geoguessr'],
+  friends: ['who-said-it', 'real-or-fake', 'episode-globle', 'timeline-geoguessr', 'higher-or-lower', 'parallel-plot'],
 };
 
 const memoryFallback = new Map();

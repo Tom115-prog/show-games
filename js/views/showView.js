@@ -38,6 +38,12 @@ function formatSessionBadge(gameId, session) {
     const r = (Number(session.roundIndex) || 0) + 1;
     return `Läuft · Runde ${Math.min(r, 5)}/5`;
   }
+  if (gameId === 'higher-or-lower') {
+    return `Runde läuft · ${Number(session.score) || 0} Pkt.`;
+  }
+  if (gameId === 'parallel-plot') {
+    return `Runde läuft · ${Number(session.score) || 0} Pkt.`;
+  }
   return 'Runde läuft';
 }
 
@@ -366,9 +372,9 @@ export function renderShowView(container, { show, showResult, storage, ui, onRef
           ${gamesHtml}
           <article class="card-dashed games-upcoming-card">
             <div>
-              <strong>Weitere Friends-Minispiele folgen bald …</strong>
+              <strong>Demnächst: Serien-Connections (4×4-Puzzle)</strong>
               <p style="font-size: 0.9rem; margin-top: 0.15rem;">
-                Nächste Ideen: Higher or Lower (Episoden-Rating-Duell) &amp; Couch-Chronologie.
+                16 Begriffe, 4 versteckte Kategorien à 4 — ein echtes Denkspiel für Superfans.
               </p>
             </div>
             <span class="pill pill-muted">Nächste Ausbaustufe</span>

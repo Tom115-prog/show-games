@@ -1415,6 +1415,329 @@
   }
 }
 
+/* ==========================================================================
+   Game #5: Higher or Lower (IMDb Duel) & Game #6: Parallel-Plot (A/B Plots)
+   ========================================================================== */
+
+.duel-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: stretch;
+}
+
+.duel-vs-badge {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 6;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--accent-yellow);
+  color: var(--ink-primary);
+  border: 3px solid var(--border-color);
+  box-shadow: 3px 3px 0 var(--ink-primary);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.05rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.duel-card {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.duel-img-wrap {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  background: var(--bg-muted);
+  border-bottom: 2px solid var(--border-color);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.duel-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.duel-ep-badge {
+  position: absolute;
+  top: 0.65rem;
+  left: 0.65rem;
+  padding: 0.22rem 0.65rem;
+  border-radius: var(--radius-pill);
+  background: rgba(43, 33, 41, 0.85);
+  color: var(--ink-on-dark);
+  font-size: 0.76rem;
+  font-weight: 800;
+  border: 1.5px solid rgba(255, 253, 248, 0.4);
+}
+
+.duel-body {
+  flex: 1;
+  padding: 1.15rem 1.25rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.duel-title {
+  font-size: 1.25rem;
+  line-height: 1.25;
+}
+
+.duel-summary {
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+  line-height: 1.48;
+  flex: 1;
+}
+
+.duel-rating-box {
+  margin-top: 0.45rem;
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--border-color);
+  background: var(--accent-yellow-soft);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.duel-rating-box.is-hidden {
+  background: var(--bg-canvas);
+}
+
+.duel-rating-box.is-right {
+  background: var(--accent-green-soft);
+  border-color: var(--accent-green);
+  animation: pop-in 0.25s ease-out;
+}
+
+.duel-rating-box.is-wrong {
+  background: var(--accent-red-soft);
+  border-color: var(--accent-red);
+  animation: card-shake 0.36s ease;
+}
+
+.duel-rating-label {
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-secondary);
+}
+
+.duel-rating-value {
+  font-family: var(--font-display);
+  font-size: 1.95rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  line-height: 1.1;
+}
+
+.duel-rating-value svg {
+  width: 22px;
+  height: 22px;
+}
+
+.duel-rating-votes {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+.duel-actions {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem;
+  margin-top: 0.35rem;
+}
+
+.duel-btn {
+  min-height: 48px;
+  font-size: 0.96rem;
+  padding: 0.55rem 0.75rem;
+}
+
+/* Parallel-Plot */
+.plot-card-main {
+  padding: 1.35rem 1.55rem;
+  background: #FFFBF0;
+}
+
+.plot-main-text {
+  font-family: var(--font-display);
+  font-size: clamp(1.12rem, 2.4vw, 1.4rem);
+  font-weight: 700;
+  line-height: 1.38;
+  color: var(--ink-primary);
+}
+
+.plot-options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.plot-option-btn {
+  padding: 1rem 1.1rem;
+  text-align: left;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  min-height: 92px;
+  cursor: pointer;
+}
+
+.plot-option-btn:hover:not(:disabled) {
+  background: var(--accent-yellow-soft);
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.plot-option-btn.is-correct {
+  background: var(--accent-green-soft);
+  border-color: var(--accent-green);
+  animation: pop-in 0.22s ease-out;
+}
+
+.plot-option-btn.is-wrong {
+  background: var(--accent-red-soft);
+  border-color: var(--accent-red);
+  animation: card-shake 0.35s ease;
+}
+
+.plot-option-btn.is-dimmed {
+  opacity: 0.52;
+}
+
+.plot-opt-key {
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  background: var(--bg-muted);
+  border: 1.5px solid var(--border-color);
+  font-size: 0.76rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+.plot-opt-text {
+  font-size: 0.94rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--ink-primary);
+}
+
+/* Plot-Mix 3x3 Matching Board */
+.plot-mix-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.plot-mix-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.mix-tile {
+  padding: 0.95rem 1.05rem;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.45rem;
+  min-height: 112px;
+  cursor: pointer;
+}
+
+.mix-tile:hover:not(:disabled) {
+  background: var(--accent-yellow-soft);
+  transform: translate(-2px, -2px);
+}
+
+.mix-tile.is-selected {
+  background: var(--accent-purple-soft);
+  border-color: var(--accent-purple-deep);
+  box-shadow: 0 0 0 3px var(--accent-purple), var(--shadow-card);
+}
+
+.mix-tile.is-wrong {
+  background: var(--accent-red-soft);
+  border-color: var(--accent-red);
+  animation: card-shake 0.36s ease;
+}
+
+.mix-tile.is-matched-0 {
+  background: #E4F5EE;
+  border-color: #2E8B6E;
+}
+
+.mix-tile.is-matched-1 {
+  background: #EAE1F7;
+  border-color: #5B3F87;
+}
+
+.mix-tile.is-matched-2 {
+  background: #FDF3D6;
+  border-color: #B48418;
+}
+
+.mix-tile-text {
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.42;
+  color: var(--ink-primary);
+}
+
+.mix-tile-ep {
+  font-family: var(--font-display);
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--ink-secondary);
+}
+
+@media (max-width: 740px) {
+  .duel-grid {
+    grid-template-columns: 1fr;
+    gap: 1.6rem;
+  }
+
+  .duel-vs-badge {
+    width: 44px;
+    height: 44px;
+    font-size: 0.9rem;
+  }
+
+  .plot-options-grid,
+  .plot-mix-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 .keyboard-hint kbd {
   font-family: var(--font-body);
   font-weight: 700;
