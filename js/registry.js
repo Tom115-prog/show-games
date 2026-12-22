@@ -178,6 +178,23 @@ export const SHOWS = [
         },
       },
     ],
+    upcomingGames: [
+      {
+        title: 'Demnächst: Cold Open → Fallakte',
+        desc: 'Ordne legendäre B99-Cold-Opens (z. B. Backstreet Boys „I Want It That Way“, Boyle Bingo oder „Ehefrau oder Hund?“) der passenden Hauptfolge zu.',
+        badge: 'Coming Soon · B99-Exklusiv',
+      },
+      {
+        title: 'Demnächst: Revier-Gags & Insider',
+        desc: 'Die kultigsten Running-Gags des 99. Reviers — von „Titel deines Sex-Tapes!“ bis Holt vs. Wuntch — gebündelt in einem eigenen Spezial-Quiz.',
+        badge: 'Coming Soon · B99-Exklusiv',
+      },
+      {
+        title: 'Demnächst: Serien-Connections (4×4-Puzzle)',
+        desc: '16 Begriffe, 4 versteckte Kategorien à 4 — ein echtes Denkspiel für Superfans.',
+        badge: 'Nächste Ausbaustufe',
+      },
+    ],
   },
   {
     id: 'himym',
@@ -275,6 +292,18 @@ export const SHOWS = [
           ]);
           return createParallelPlotGame(HIMYM_CONFIG);
         },
+      },
+    ],
+    upcomingGames: [
+      {
+        title: 'Demnächst: The Playbook & HIMYM-Theorien',
+        desc: 'Echte Plays & Kult-Theorien (Lorenzo Von Matterhorn, Olive Theory, Dobler-Dahmer …) erkennen, von Fakes unterscheiden und ihrer Regel zuordnen.',
+        badge: 'Coming Soon · HIMYM-Exklusiv',
+      },
+      {
+        title: 'Demnächst: Serien-Connections (4×4-Puzzle)',
+        desc: '16 Begriffe, 4 versteckte Kategorien à 4 — ein echtes Denkspiel für Superfans.',
+        badge: 'Nächste Ausbaustufe',
       },
     ],
   },

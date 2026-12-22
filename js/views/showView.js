@@ -436,7 +436,33 @@ export function renderShowView(container, { show, showResult, storage, ui, onRef
       : show.id === 'himym'
         ? 'MacLaren’s-Spiele'
         : 'Minispiele';
-  const upcomingSingleClass = show.games.length % 2 === 1 ? ' games-upcoming-card-single' : '';
+  const upcomingList =
+    Array.isArray(show.upcomingGames) && show.upcomingGames.length > 0
+      ? show.upcomingGames
+      : [
+          {
+            title: 'Demnächst: Serien-Connections (4×4-Puzzle)',
+            desc: '16 Begriffe, 4 versteckte Kategorien à 4 — ein echtes Denkspiel für Superfans.',
+            badge: 'Nächste Ausbaustufe',
+          },
+        ];
+  const totalCards = show.games.length + upcomingList.length;
+  const upcomingCardsHtml = upcomingList
+    .map((ug, idx) => {
+      const spanTwo = totalCards % 2 === 1 && idx === upcomingList.length - 1;
+      const singleClass = spanTwo ? '' : ' games-upcoming-card-single';
+      return `
+          <article class="card-dashed games-upcoming-card${singleClass}">
+            <div>
+              <strong>${escapeHtml(ug.title)}</strong>
+              <p style="font-size: 0.9rem; margin-top: 0.15rem;">
+                ${escapeHtml(ug.desc)}
+              </p>
+            </div>
+            <span class="pill pill-muted">${escapeHtml(ug.badge)}</span>
+          </article>`;
+    })
+    .join('');
 
   container.innerHTML = `
     <div class="container view-enter">
@@ -453,15 +479,7 @@ export function renderShowView(container, { show, showResult, storage, ui, onRef
         </div>
         <div class="games-grid">
           ${gamesHtml}
-          <article class="card-dashed games-upcoming-card${upcomingSingleClass}">
-            <div>
-              <strong>Demnächst: Serien-Connections (4×4-Puzzle)</strong>
-              <p style="font-size: 0.9rem; margin-top: 0.15rem;">
-                16 Begriffe, 4 versteckte Kategorien à 4 — ein echtes Denkspiel für Superfans.
-              </p>
-            </div>
-            <span class="pill pill-muted">Nächste Ausbaustufe</span>
-          </article>
+          ${upcomingCardsHtml}
         </div>
       </section>
 
