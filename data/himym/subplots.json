@@ -1,0 +1,978 @@
+[
+    {
+        "id":  "sp-1-1",
+        "season":  1,
+        "episode":  1,
+        "title":  "Pilot",
+        "plotA":  "When Ted\u0027s best friend Marshall proposes to his girlfriend, Lily, Ted realizes he\u0027d better get a move on if he hopes to find true love.",
+        "plotB":  "Ted soon meets Robin in a neighborhood bar, immediately becomes smitten and scores a first date."
+    },
+    {
+        "id":  "sp-1-4",
+        "season":  1,
+        "episode":  4,
+        "title":  "Return of the Shirt",
+        "plotA":  "Ted\u0027s outlook on his continuing search for love is altered when he rediscovers a shirt that has not seen daylight in years.",
+        "plotB":  "Barney amuses himself by coaxing Robin into sacrificing her job by saying completely outlandish things on air live for a cash reward."
+    },
+    {
+        "id":  "sp-1-6",
+        "season":  1,
+        "episode":  6,
+        "title":  "Slutty Pumpkin",
+        "plotA":  "Ted makes his yearly pilgrimage to the rooftop Halloween party in search of a girl dressed as a pumpkin who he met years ago.",
+        "plotB":  "Robin struggles her new boyfriend because of her independent ways."
+    },
+    {
+        "id":  "sp-1-7",
+        "season":  1,
+        "episode":  7,
+        "title":  "Matchmaker",
+        "plotA":  "When a matchmaker with a 100% success rate turns Ted away because he is not compatible with any of the available women in her database, he is still determined that he is going to find his match.",
+        "plotB":  "Marshall and Lily are obsessed with ridding their apartment of a critter."
+    },
+    {
+        "id":  "sp-1-8",
+        "season":  1,
+        "episode":  8,
+        "title":  "The Duel",
+        "plotA":  "Lily officially moves into the apartment, Ted feels like he is being edged out of the mix by his engaged roomies.",
+        "plotB":  "Ted and Marshall each want to keep the place, so they settle it like real \"grown-ups\" -- launching into a sword fight."
+    },
+    {
+        "id":  "sp-1-9",
+        "season":  1,
+        "episode":  9,
+        "title":  "Belly Full of Turkey",
+        "plotA":  "Ted and Robin are surprised to run into Barney when they volunteer at a homeless shelter on Thanksgiving.",
+        "plotB":  "Lily is on the brink of freaking out when she goes to Thanksgiving dinner at her future in-laws house."
+    },
+    {
+        "id":  "sp-1-10",
+        "season":  1,
+        "episode":  10,
+        "title":  "The Pineapple Incident",
+        "plotA":  "After being forced into knocking back 5 shots so he will stop thinking, Ted goes on a partying rampage.",
+        "plotB":  "The next morning, he wakes up with a woman -- and a pineapple."
+    },
+    {
+        "id":  "sp-1-16",
+        "season":  1,
+        "episode":  16,
+        "title":  "Cupcake",
+        "plotA":  "Things are going great with Ted and Victoria\u0027s relationship, but when Victoria is offered her dream job, the couple have to make serious relationship decisions.",
+        "plotB":  "Marshall and Lily set out to purchase their wedding outfits and find out that none can afford what they bought."
+    },
+    {
+        "id":  "sp-1-17",
+        "season":  1,
+        "episode":  17,
+        "title":  "Life Among the Gorillas",
+        "plotA":  "Marshall interns at the corporation where Barney works and Lily finds that he is becoming a shallow jerk as he tries to fit in with his crude fratty coworkers.",
+        "plotB":  "Ted feels guilty when he receives several gifts from Victoria while he hasn\u0027t sent her anything."
+    },
+    {
+        "id":  "sp-1-19",
+        "season":  1,
+        "episode":  19,
+        "title":  "Mary the Paralegal",
+        "plotA":  "Robin is nominated to receive an award for a news report and everyone needs a date to take to the show.",
+        "plotB":  "Barney introduces Ted to Mary as a date that Ted can take to the show."
+    },
+    {
+        "id":  "sp-1-20",
+        "season":  1,
+        "episode":  20,
+        "title":  "Best Prom Ever",
+        "plotA":  "In order to get in Lily and Robin pretend to be the dates of two kids who were going alone.",
+        "plotB":  "Ted and Marshall are back at the apartment where they are preparing the invitations to be sent out."
+    },
+    {
+        "id":  "sp-1-22",
+        "season":  1,
+        "episode":  22,
+        "title":  "Come On",
+        "plotA":  "Ted tries to keep Robin from going on a camping trip so that she can spend time with him.",
+        "plotB":  "Barney enlists the help of an old flame to perform a rain dance."
+    },
+    {
+        "id":  "sp-2-2",
+        "season":  2,
+        "episode":  2,
+        "title":  "The Scorpion and the Toad",
+        "plotA":  "Barney works with Marshall on his bachelor skills, which include hitting on women.",
+        "plotB":  "Robin helps her look for a new apartment but gets sick of hearing about San Francisco."
+    },
+    {
+        "id":  "sp-2-3",
+        "season":  2,
+        "episode":  3,
+        "title":  "Brunch",
+        "plotA":  "Ted\u0027s parents visit New York for their anniversary and he learns a family secret.",
+        "plotB":  "Lily and Marshall try to adjust to the new format of their relationship now that they are no longer together."
+    },
+    {
+        "id":  "sp-2-4",
+        "season":  2,
+        "episode":  4,
+        "title":  "Ted Mosby: Architect",
+        "plotA":  "After Ted and Robin\u0027s first big fight, Barney tries to convince Ted that being an architect is an easy in to picking up chicks.",
+        "plotB":  "Lily and Robin start following his trail after discovering that Ted hit it off with a girl named Anna shortly afterward."
+    },
+    {
+        "id":  "sp-2-5",
+        "season":  2,
+        "episode":  5,
+        "title":  "World\u0027s Greatest Couple",
+        "plotA":  "Marshall tries to get used to being single in a world that is very coupled-oriented.",
+        "plotB":  "Barney intended one-night-stand won\u0027t go away."
+    },
+    {
+        "id":  "sp-2-6",
+        "season":  2,
+        "episode":  6,
+        "title":  "Aldrin Justice",
+        "plotA":  "Barney seduces Marshall\u0027s law professor in hopes of getting her to grade more leniently.",
+        "plotB":  "Lily takes a job at Ted\u0027s office, where she promptly steals to teach Ted\u0027s boss a lesson."
+    },
+    {
+        "id":  "sp-2-9",
+        "season":  2,
+        "episode":  9,
+        "title":  "Slap Bet",
+        "plotA":  "Barney thinks that the more you know the more likely you are to find a deal breaker.",
+        "plotB":  "Ted wants to know the deal breakers right away, as Robin refuses to go to the mall to cover her secret."
+    },
+    {
+        "id":  "sp-2-11",
+        "season":  2,
+        "episode":  11,
+        "title":  "How Lily Stole Christmas",
+        "plotA":  "Ted almost ruins Christmas for everyone when, still carrying around anger toward Lily, he calls her a horribly disgusting name.",
+        "plotB":  "Robin tends to Barney while he has a cold."
+    },
+    {
+        "id":  "sp-2-13",
+        "season":  2,
+        "episode":  13,
+        "title":  "Columns",
+        "plotA":  "When Ted is constantly insulted by his former boss, who is now working for him on a project, he is told to fire the man, but he finds that a hard thing to do.",
+        "plotB":  "Barney offers Lily a lot of money to paint a nude portrait of him."
+    },
+    {
+        "id":  "sp-2-14",
+        "season":  2,
+        "episode":  14,
+        "title":  "Monday Night Football",
+        "plotA":  "When a funeral conflicts with the Super Bowl, the gang vows to avoid hearing the score and watch it together on Monday.",
+        "plotB":  "Doing the news puts Robin in danger of finding out who won."
+    },
+    {
+        "id":  "sp-2-15",
+        "season":  2,
+        "episode":  15,
+        "title":  "Lucky Penny",
+        "plotA":  "Ted can\u0027t seem to catch a flight to interview for his dream job and he and Robin contemplate why.",
+        "plotB":  "The story unfolds backwards as they think about it they remember when Robin and Lily went hunting for a wedding dress and when Barney got stuck on the subway."
+    },
+    {
+        "id":  "sp-2-16",
+        "season":  2,
+        "episode":  16,
+        "title":  "Stuff",
+        "plotA":  "Lily gets asked to play in an off-off-off-off-broadway play, and the gang shows up to support her.",
+        "plotB":  "Ted and Robin get hung up on what each kept from their past relationships."
+    },
+    {
+        "id":  "sp-2-17",
+        "season":  2,
+        "episode":  17,
+        "title":  "Arrivederci, Fiero",
+        "plotA":  "Marshall is all set to celebrate his beloved Fiero hitting the 200,000 mile mark but it stops.",
+        "plotB":  "We also get the story of how Ted met Marshall."
+    },
+    {
+        "id":  "sp-2-18",
+        "season":  2,
+        "episode":  18,
+        "title":  "Moving Day",
+        "plotA":  "Barney takes drastic measures to prevent Ted from moving into Robin\u0027s apartment.",
+        "plotB":  "Marshall and Lily are discovering the ups and downs of having the apartment to themselves."
+    },
+    {
+        "id":  "sp-2-19",
+        "season":  2,
+        "episode":  19,
+        "title":  "Bachelor Party",
+        "plotA":  "Robin attends Lily\u0027s bridal shower and finds the gift that she brought is out of place.",
+        "plotB":  "Barney hires a stripper for Marshall\u0027s bachelor party."
+    },
+    {
+        "id":  "sp-2-20",
+        "season":  2,
+        "episode":  20,
+        "title":  "Showdown",
+        "plotA":  "Thinking that Bob Barker may be his father, Barney is overjoyed to be a contestant on The Price is Right.",
+        "plotB":  "Marshall and Lily try sleeping apart prior to the wedding."
+    },
+    {
+        "id":  "sp-2-22",
+        "season":  2,
+        "episode":  22,
+        "title":  "Something Blue",
+        "plotA":  "Robin tries to tell a story but keeps getting interrupted.",
+        "plotB":  "Barney tries his hardest to figure out Ted and Robin\u0027s secret."
+    },
+    {
+        "id":  "sp-3-1",
+        "season":  3,
+        "episode":  1,
+        "title":  "Wait for It",
+        "plotA":  "Robin shows up with a date and this motivates Ted to \u0027get back out there\u0027.",
+        "plotB":  "We also learn something major about \u0027the Mother\u0027."
+    },
+    {
+        "id":  "sp-3-2",
+        "season":  3,
+        "episode":  2,
+        "title":  "We\u0027re Not from Here",
+        "plotA":  "Ted and Barney pretend to be visitors to New York City to pick up women.",
+        "plotB":  "Robin is still dating Gael."
+    },
+    {
+        "id":  "sp-3-4",
+        "season":  3,
+        "episode":  4,
+        "title":  "Little Boys",
+        "plotA":  "Barney and Ted compete for a girl.",
+        "plotB":  "Robin is dating someone new."
+    },
+    {
+        "id":  "sp-3-6",
+        "season":  3,
+        "episode":  6,
+        "title":  "I\u0027m Not That Guy",
+        "plotA":  "Marshall has to contemplate giving up his plan of using his law degree to help the planet when he\u0027s courted by a major firm.",
+        "plotB":  "Ted discovers a porn actor is using his name."
+    },
+    {
+        "id":  "sp-3-8",
+        "season":  3,
+        "episode":  8,
+        "title":  "Spoiler Alert",
+        "plotA":  "Marshall awaits his bar exam results.",
+        "plotB":  "Ted introduces his latest girlfriend to the gang, who all see the flaw that Ted has missed."
+    },
+    {
+        "id":  "sp-3-9",
+        "season":  3,
+        "episode":  9,
+        "title":  "Slapsgiving",
+        "plotA":  "Lily and Marshall have their first Thanksgiving as a married couple.",
+        "plotB":  "Barney is tortured by the slap bet countdown clock, worrying about when the slap will be dished out."
+    },
+    {
+        "id":  "sp-3-16",
+        "season":  3,
+        "episode":  16,
+        "title":  "Sandcastles in the Sand",
+        "plotA":  "Robin\u0027s musical past emerges again as the group learns of someone named Simon from Robin\u0027s past.",
+        "plotB":  "Barney searches for more Robin Sparkles memorabilia."
+    },
+    {
+        "id":  "sp-4-8",
+        "season":  4,
+        "episode":  8,
+        "title":  "Woooo!",
+        "plotA":  "Robin rediscovers the \"Woo Girls,\" a group of single girls who like to go out and party.",
+        "plotB":  "Ted pitches Barney a design for his company\u0027s new headquarters."
+    },
+    {
+        "id":  "sp-4-10",
+        "season":  4,
+        "episode":  10,
+        "title":  "The Fight",
+        "plotA":  "Ted tries to prove he\u0027s not pathetic for getting left at the altar.",
+        "plotB":  "Barney tries to impress Robin, who thinks fighting is sexy, by fighting with patrons who are sitting in their favorite booth."
+    },
+    {
+        "id":  "sp-4-11",
+        "season":  4,
+        "episode":  11,
+        "title":  "Little Minnesota",
+        "plotA":  "Ted turns into an overprotective, older brother by going out of his way to keep his sister out of trouble when she comes to visit him in New York.",
+        "plotB":  "Marshall and Robin bond when he introduces her to a Minnesota themed bar."
+    },
+    {
+        "id":  "sp-4-12",
+        "season":  4,
+        "episode":  12,
+        "title":  "Benefits",
+        "plotA":  "Ted and Robin discover that sex with each other solve their fights as roommates, which makes Barney very jealous and angry.",
+        "plotB":  "Marshall reveals that he\u0027s too embarrassed to use the office bathroom."
+    },
+    {
+        "id":  "sp-4-13",
+        "season":  4,
+        "episode":  13,
+        "title":  "Three Days of Snow",
+        "plotA":  "Lily and Marshall try to continue their airport reunion tradition.",
+        "plotB":  "Barney and Ted offer to keep MacLaren\u0027s open during a blizzard so they can meet up with some college girls."
+    },
+    {
+        "id":  "sp-4-22",
+        "season":  4,
+        "episode":  22,
+        "title":  "Right Place, Right Time",
+        "plotA":  "After Ted runs into an old flame, he talks to his future kids about how being in the right place at the right time can impact a person\u0027s life.",
+        "plotB":  "Barney celebrates his 200th female conquest."
+    },
+    {
+        "id":  "sp-4-23",
+        "season":  4,
+        "episode":  23,
+        "title":  "As Fast as She Can",
+        "plotA":  "Ted is trying to find a new job, and when an old acquaintance tries to help nothing goes as planned.",
+        "plotB":  "Barney tries to smooth talk his way out of a ticket."
+    },
+    {
+        "id":  "sp-5-1",
+        "season":  5,
+        "episode":  1,
+        "title":  "Definitions",
+        "plotA":  "After sharing a kiss at the beginning of the summer, Robin and Barney are unsure how to handle their mutual attraction.",
+        "plotB":  "Ted is anxious about his first days as a professor at Columbia, which is made worse when he shows up at the wrong class and starts his lecture."
+    },
+    {
+        "id":  "sp-5-2",
+        "season":  5,
+        "episode":  2,
+        "title":  "Double Date",
+        "plotA":  "On a blind date, Ted realizes this is actually his second first date with the same girl, and seven years later they still have nothing in common.",
+        "plotB":  "Barney takes Marshall out on the town, much to the dismay of Robin."
+    },
+    {
+        "id":  "sp-5-4",
+        "season":  5,
+        "episode":  4,
+        "title":  "The Sexless Innkeeper",
+        "plotA":  "Marshall and Lily want to hook up with Barney and Robin for double-dating and fun, but their desperate eagerness to please is a huge turn-off.",
+        "plotB":  "When a succession of girls come to his apartment and immediately fall asleep, Ted is bummed to learn he is a \"Sexless Innkeeper\" whose \"dates\" are only interested in a comfy place to crash."
+    },
+    {
+        "id":  "sp-5-5",
+        "season":  5,
+        "episode":  5,
+        "title":  "Duel Citizenship",
+        "plotA":  "Barney tries his best hoping to convince Robin into becoming an American citizen.",
+        "plotB":  "Ted and Marshall\u0027s road trip takes an unexpected turn for the worst when Marshall invites Lily to come along."
+    },
+    {
+        "id":  "sp-5-10",
+        "season":  5,
+        "episode":  10,
+        "title":  "The Window",
+        "plotA":  "The gang tries to help Ted when the perfect girl is finally available.",
+        "plotB":  "Marshall takes action when he finds a letter written by his younger self."
+    },
+    {
+        "id":  "sp-5-11",
+        "season":  5,
+        "episode":  11,
+        "title":  "Last Cigarette Ever",
+        "plotA":  "When Marshall picks up smoking again, it prompts Lily, Ted and Barney, ex-smokers all, to succumb as well.",
+        "plotB":  "Robin gets a new co-anchor at her show..."
+    },
+    {
+        "id":  "sp-5-12",
+        "season":  5,
+        "episode":  12,
+        "title":  "Girls vs. Suits",
+        "plotA":  "When Barney debates giving up wearing suits in order to land a hot bartender, his conflicted feelings lead to an amazingly awesome musical number.",
+        "plotB":  "Ted gets one step closer to meeting the future mother of his kids."
+    },
+    {
+        "id":  "sp-5-13",
+        "season":  5,
+        "episode":  13,
+        "title":  "Jenkins",
+        "plotA":  "When Lily refuses to believe that Jenkins, Marshall\u0027s attractive female colleague, kissed him, Marshall insists Jenkins tell Lily what really happened.",
+        "plotB":  "Robin finds out that a drinking game has been made up about her."
+    },
+    {
+        "id":  "sp-5-15",
+        "season":  5,
+        "episode":  15,
+        "title":  "Rabbit or Duck",
+        "plotA":  "When Lily and Marshall forget to fix up Ted on a blind date for Valentine\u0027s Day, they use one of Barney\u0027s many discarded girls to see if they may become Ted\u0027s future wife.",
+        "plotB":  "Robin\u0027s obnoxious colleague invites her to a party at his apartment."
+    },
+    {
+        "id":  "sp-5-21",
+        "season":  5,
+        "episode":  21,
+        "title":  "Twin Beds",
+        "plotA":  "When Ted and Barney jeopardize Robin\u0027s new relationship by professing their love for her, Robin realizes that she is finally over them.",
+        "plotB":  "After spending a weekend sleeping in twin beds, Marshall and Lily decide to get twin beds at home."
+    },
+    {
+        "id":  "sp-5-24",
+        "season":  5,
+        "episode":  24,
+        "title":  "Doppelgangers",
+        "plotA":  "Marshall and Lily make a secret pact to start trying to have a baby if they ever finally see Barney\u0027s doppelganger.",
+        "plotB":  "Robin finally gets an offer for her dream job."
+    },
+    {
+        "id":  "sp-6-1",
+        "season":  6,
+        "episode":  1,
+        "title":  "Big Days",
+        "plotA":  "When Ted and Barney argue about who has \"dibs\" on a hot girl, Ted realizes that she is there with Cindy, a girl he previously dated who is also the roommate of his future wife.",
+        "plotB":  "Robin is heartbroken over Don, and Marshall can\u0027t keep quiet about his desire to start a family."
+    },
+    {
+        "id":  "sp-6-2",
+        "season":  6,
+        "episode":  2,
+        "title":  "Cleaning House",
+        "plotA":  "When Barney convinces the gang to help his mom move out of her home, they quickly learn that she has been very protective of Barney and lied to him about events throughout his life.",
+        "plotB":  "Ted gets upset when Robin oversells him to a blind date."
+    },
+    {
+        "id":  "sp-6-3",
+        "season":  6,
+        "episode":  3,
+        "title":  "Unfinished",
+        "plotA":  "When Ted declines Barney\u0027s offer to design the new GNB building, Barney ties to woo him by using all of his best womanizing tactics.",
+        "plotB":  "Robin is still not over her relationship with Don and drunk dials him."
+    },
+    {
+        "id":  "sp-6-6",
+        "season":  6,
+        "episode":  6,
+        "title":  "Baby Talk",
+        "plotA":  "Marshall and Lily research how to conceive a baby with the gender of their choice.",
+        "plotB":  "Robin is growing more and more irritated by her perky new co-anchor, Becky."
+    },
+    {
+        "id":  "sp-6-7",
+        "season":  6,
+        "episode":  7,
+        "title":  "Canning Randy",
+        "plotA":  "When Zoey enrolls in Ted\u0027s class, she manipulates his students into taking her side in the fight to save the building being torn down to make room for his project.",
+        "plotB":  "Marshall and Lily spot Robin marching in the Halloween parade of shame."
+    },
+    {
+        "id":  "sp-6-11",
+        "season":  6,
+        "episode":  11,
+        "title":  "The Mermaid Theory",
+        "plotA":  "When Ted\u0027s new friendship with Zoey tests the theory that men and married women can\u0027t be friends, he invites her husband, \"The Captain,\" to hang out with them.",
+        "plotB":  "Marshall and Robin decide to spend alone time together."
+    },
+    {
+        "id":  "sp-6-12",
+        "season":  6,
+        "episode":  12,
+        "title":  "False Positive",
+        "plotA":  "When Marshall and Lily receive shocking news, it has a profound effect on the gang and forces them to reexamine their own lives.",
+        "plotB":  "Robin gets a new job, Barney discovers the joy of giving on Christmas and Ted begins his duties as Best Man for his old friend Punchy\u0027s wedding."
+    },
+    {
+        "id":  "sp-6-14",
+        "season":  6,
+        "episode":  14,
+        "title":  "Last Words",
+        "plotA":  "The gang travels home to Minnesota with Marshall where Ted and Barney will stop at nothing to make Marshall laugh.",
+        "plotB":  "Marshall has an unfortunate meeting with an old high school bully that terrorized him throughout his youth."
+    },
+    {
+        "id":  "sp-6-15",
+        "season":  6,
+        "episode":  15,
+        "title":  "Oh Honey",
+        "plotA":  "Barney gets emotional when he opens up to Honey about his life.",
+        "plotB":  "Ted admits to having feelings for Zoey to the group."
+    },
+    {
+        "id":  "sp-6-16",
+        "season":  6,
+        "episode":  16,
+        "title":  "Desperation Day",
+        "plotA":  "Barney declares February 13th \"Desperation Day,\" a holiday for desperate women.",
+        "plotB":  "Lily surprises Marshall for Valentine\u0027s Day, Ted and Zoey continue to figure out their relationship and Robin bonds with her single girlfriends."
+    },
+    {
+        "id":  "sp-6-17",
+        "season":  6,
+        "episode":  17,
+        "title":  "Garbage Island",
+        "plotA":  "Marshall becomes obsessed with saving the environment after seeing a documentary on garbage.",
+        "plotB":  "Barney admits he has feelings for a woman."
+    },
+    {
+        "id":  "sp-6-18",
+        "season":  6,
+        "episode":  18,
+        "title":  "A Change of Heart",
+        "plotA":  "When Barney starts to have real feelings for Nora, he worries that something is wrong with his heart.",
+        "plotB":  "Robin starts dating a guy who acts a lot like a dog."
+    },
+    {
+        "id":  "sp-6-19",
+        "season":  6,
+        "episode":  19,
+        "title":  "Legendaddy",
+        "plotA":  "When Barney finally meets his father, he\u0027s surprised to learn how his life turned out.",
+        "plotB":  "The gang points out each other\u0027s \"gaps,\" something they should know by adulthood but never learned."
+    },
+    {
+        "id":  "sp-6-20",
+        "season":  6,
+        "episode":  20,
+        "title":  "The Exploding Meatball Sub",
+        "plotA":  "Lily and Barney react badly when Marshall finally quits his job at Goliath National Bank to take a volunteer position at an environmental organization.",
+        "plotB":  "Ted and Zoey\u0027s opposing positions on the future of the Arcadia come between them."
+    },
+    {
+        "id":  "sp-6-21",
+        "season":  6,
+        "episode":  21,
+        "title":  "Hopeless",
+        "plotA":  "When Barney tries to bond with his father, he asks the gang to help make his life seem more exciting by lying about their own lives.",
+        "plotB":  "Robin runs into a guy she has a crush on."
+    },
+    {
+        "id":  "sp-6-22",
+        "season":  6,
+        "episode":  22,
+        "title":  "The Perfect Cocktail",
+        "plotA":  "When Marshall and Barney argue over the destruction of the Arcadian Hotel, Robin and Lily try to mix the right combination of cocktails that will force them to make up.",
+        "plotB":  "Ted plans a romantic weekend away with Zoey."
+    },
+    {
+        "id":  "sp-6-24",
+        "season":  6,
+        "episode":  24,
+        "title":  "Challenge Accepted",
+        "plotA":  "Robin and Barney bond when they intervene in Ted\u0027s relationship.",
+        "plotB":  "Marshall and Lily watch a ticking clock as he fears that he soon will be the victim of food poisoning."
+    },
+    {
+        "id":  "sp-7-1",
+        "season":  7,
+        "episode":  1,
+        "title":  "The Best Man",
+        "plotA":  "Barney prepares for his wedding to a mystery bride, he and Ted reminisce about Punchy\u0027s wedding, including when Marshall and Lily announced they are having a baby.",
+        "plotB":  "Robin considers telling Barney she has feelings for him."
+    },
+    {
+        "id":  "sp-7-2",
+        "season":  7,
+        "episode":  2,
+        "title":  "The Naked Truth",
+        "plotA":  "When Marshall gets the job of his dreams, he worries that, once the company discovers videos he made in the past, they may rescind the offer.",
+        "plotB":  "Ted can\u0027t decide who to bring to the Architects Ball."
+    },
+    {
+        "id":  "sp-7-3",
+        "season":  7,
+        "episode":  3,
+        "title":  "Ducky Tie",
+        "plotA":  "After Ted runs into an old girlfriend, he tries to make amends with her since he cheated during their relationship.",
+        "plotB":  "Marshall and Lily make a bet with Barney that could force him to wear Marshall\u0027s ducky tie."
+    },
+    {
+        "id":  "sp-7-4",
+        "season":  7,
+        "episode":  4,
+        "title":  "The Stinson Missile Crisis",
+        "plotA":  "After Robin assaults a girl who is out to ruin Barney\u0027s relationship, she is forced to begin court-mandated therapy sessions.",
+        "plotB":  "Ted gets too involved in Lily\u0027s pregnancy."
+    },
+    {
+        "id":  "sp-7-5",
+        "season":  7,
+        "episode":  5,
+        "title":  "Field Trip",
+        "plotA":  "When Marshall witnesses his boss\u0027s soft approach in settling with a million dollar company, he takes matters into his own hands.",
+        "plotB":  "Ted takes his architecture class on a field trip and things don\u0027t go as planned."
+    },
+    {
+        "id":  "sp-7-6",
+        "season":  7,
+        "episode":  6,
+        "title":  "Mystery vs. History",
+        "plotA":  "When Ted goes on a date without researching the girl on the Internet, the gang interferes, showing Kevin that they are too into each other\u0027s business.",
+        "plotB":  "Lily and Marshall come to terms with finding out the sex of their baby."
+    },
+    {
+        "id":  "sp-7-7",
+        "season":  7,
+        "episode":  7,
+        "title":  "Noretta",
+        "plotA":  "The gang begins to realize their romantic partner reminds them of one of their parents.",
+        "plotB":  "Barney and Nora\u0027s planned romantic evening is ruined by a string of bad events."
+    },
+    {
+        "id":  "sp-7-8",
+        "season":  7,
+        "episode":  8,
+        "title":  "The Slutty Pumpkin Returns",
+        "plotA":  "Ted finally meets his mystery girl in the Slutty Pumpkin costume.",
+        "plotB":  "Barney learns he is part Canadian, and Lily has pregnancy brain."
+    },
+    {
+        "id":  "sp-7-10",
+        "season":  7,
+        "episode":  10,
+        "title":  "Tick Tick Tick...",
+        "plotA":  "Barney and Robin find themselves in an uncomfortable situation when they hide a secret from their significant others.",
+        "plotB":  "Marshall, Lily and Ted attend a concert."
+    },
+    {
+        "id":  "sp-7-11",
+        "season":  7,
+        "episode":  11,
+        "title":  "The Rebound Girl",
+        "plotA":  "Ted and Barney discuss making a life-changing decision together.",
+        "plotB":  "Robin tries to discourage Marshall and Lily from moving to Long Island."
+    },
+    {
+        "id":  "sp-7-12",
+        "season":  7,
+        "episode":  12,
+        "title":  "Symphony of Illumination",
+        "plotA":  "When Robin receives bad news, she decides to lie about it to the gang.",
+        "plotB":  "Marshall hangs Christmas decorations on the house in the \u0027burbs with help from his neighbor."
+    },
+    {
+        "id":  "sp-7-13",
+        "season":  7,
+        "episode":  13,
+        "title":  "Tailgate",
+        "plotA":  "After celebrating New Year\u0027s Eve, Marshall visits his father\u0027s graveside to carry on their tradition of tailgating.",
+        "plotB":  "Barney and Ted open a bar called \"Puzzles,\" and Robin is forced to fill in for an inebriated news anchor."
+    },
+    {
+        "id":  "sp-7-15",
+        "season":  7,
+        "episode":  15,
+        "title":  "The Burning Beekeeper",
+        "plotA":  "Lily and Marshall throw a housewarming party, where Ted nearly comes to blows with Marshall\u0027s boss.",
+        "plotB":  "Barney hits on a crazy divorcee."
+    },
+    {
+        "id":  "sp-7-16",
+        "season":  7,
+        "episode":  16,
+        "title":  "The Drunk Train",
+        "plotA":  "Lily and Marshall invite Robin and Kevin on a Valentine\u0027s Day trip to Vermont.",
+        "plotB":  "Barney realizes he has finally met his match."
+    },
+    {
+        "id":  "sp-7-17",
+        "season":  7,
+        "episode":  17,
+        "title":  "No Pressure",
+        "plotA":  "When Robin breaks up with Kevin, Ted confesses his feelings to her.",
+        "plotB":  "Barney is on a mission to find something private of Marshall and Lily\u0027s."
+    },
+    {
+        "id":  "sp-7-18",
+        "season":  7,
+        "episode":  18,
+        "title":  "Karma",
+        "plotA":  "Barney tries to pursue Quinn, even after learning she is a stripper.",
+        "plotB":  "Marshall and Lily introduce Robin to life in the suburbs and Ted tries to figure out what to do with Robin\u0027s old room."
+    },
+    {
+        "id":  "sp-7-20",
+        "season":  7,
+        "episode":  20,
+        "title":  "Trilogy Time",
+        "plotA":  "Ted, Marshall and Barney embark on another \"trilogy time,\" where they get together every three years to watch the \"Star Wars\" trilogy and envision what their lives will be like in another three years.",
+        "plotB":  "Barney and Quinn move in together."
+    },
+    {
+        "id":  "sp-7-21",
+        "season":  7,
+        "episode":  21,
+        "title":  "Now We\u0027re Even",
+        "plotA":  "Just as Ted starts to settle into his new apartment alone, Barney tries to entice him into going out every single night.",
+        "plotB":  "Lily has a naughty dream about someone other then Marshall, and Robin finally becomes a famous news anchor."
+    },
+    {
+        "id":  "sp-7-22",
+        "season":  7,
+        "episode":  22,
+        "title":  "Good Crazy",
+        "plotA":  "Ted hallucinates seeing Robin while trying to get over her and decides to patch up their differences.",
+        "plotB":  "Barney tries to talk Quinn out of being a stripper."
+    },
+    {
+        "id":  "sp-7-23",
+        "season":  7,
+        "episode":  23,
+        "title":  "The Magician\u0027s Code (1)",
+        "plotA":  "Marshall is in Atlantic City with Barney, Lily goes into labor, leaving him desperate to make it back to New York before the baby is born.",
+        "plotB":  "Ted and Robin try to distract Lily during her painful contractions."
+    },
+    {
+        "id":  "sp-7-24",
+        "season":  7,
+        "episode":  24,
+        "title":  "The Magician\u0027s Code (2)",
+        "plotA":  "Ted is conflicted when Victoria approaches him on her wedding day and asks him to elope.",
+        "plotB":  "Barney and Quinn are arrested by airport security while on the way to Hawaii when Barney refuses to open a box they are travelling with."
+    },
+    {
+        "id":  "sp-8-3",
+        "season":  8,
+        "episode":  3,
+        "title":  "Nannies",
+        "plotA":  "When Lily and Marshall have trouble finding a nanny, they learn it\u0027s because of an elaborate scheme Barney came up with to meet girls.",
+        "plotB":  "Robin and Ted butt heads over who has a more serious relationship."
+    },
+    {
+        "id":  "sp-8-5",
+        "season":  8,
+        "episode":  5,
+        "title":  "The Autumn of Break-Ups",
+        "plotA":  "The season of break-ups continues, Ted and Victoria must choose the next step in their long and complicated relationship.",
+        "plotB":  "Robin worries about Barney when he chooses a dog to be his wingman."
+    },
+    {
+        "id":  "sp-8-6",
+        "season":  8,
+        "episode":  6,
+        "title":  "Splitsville",
+        "plotA":  "When Robin is hesitant to break up with Nick, Barney takes matters into his own hands.",
+        "plotB":  "Lily and Marshall are desperate for some private time."
+    },
+    {
+        "id":  "sp-8-7",
+        "season":  8,
+        "episode":  7,
+        "title":  "The Stamp Tramp",
+        "plotA":  "Marshall recommends his old law school classmate Brad for a job at his firm, but the interview goes awry, leaving Marshall to do damage control with his boss.",
+        "plotB":  "Robin helps negotiate Barney\u0027s return to the strip club circuit."
+    },
+    {
+        "id":  "sp-8-9",
+        "season":  8,
+        "episode":  9,
+        "title":  "Lobster Crawl",
+        "plotA":  "Robin is determined to get Barney back no matter what it takes.",
+        "plotB":  "Ted fills in as Marvin\u0027s Nanny, leading Marshall and Lily to realize that Ted is using baby Marvin to replace his other baby - the GNB building."
+    },
+    {
+        "id":  "sp-8-10",
+        "season":  8,
+        "episode":  10,
+        "title":  "The Over-Correction",
+        "plotA":  "Robin becomes increasingly suspicious of Barney\u0027s relationship with Patrice.",
+        "plotB":  "Marshall discovers his mother is moving on in her romantic life..."
+    },
+    {
+        "id":  "sp-8-11",
+        "season":  8,
+        "episode":  11,
+        "title":  "The Final Page (1)",
+        "plotA":  "Robin takes steps to have Patrice fired from WWN.",
+        "plotB":  "Ted invites his architecture professor to the dedication of the GNB building, and Marshall and Lily bump into an oddball acquaintance from college."
+    },
+    {
+        "id":  "sp-8-12",
+        "season":  8,
+        "episode":  12,
+        "title":  "The Final Page (2)",
+        "plotA":  "Christmas approaches and Ted wrestles with whether to tell Robin about Barney\u0027s intentions involving Patrice.",
+        "plotB":  "Marshall and Lily get an early Yule gift, a night away from Marvin, but a case of separation anxiety strikes and threatens to ruin the evening."
+    },
+    {
+        "id":  "sp-8-13",
+        "season":  8,
+        "episode":  13,
+        "title":  "Band or DJ?",
+        "plotA":  "When Robin learns that Barney never asked her father\u0027s permission before proposing, she insists that he seek his approval before announcing their engagement.",
+        "plotB":  "Ted keeps his feelings concealed by throwing himself into planning their wedding."
+    },
+    {
+        "id":  "sp-8-14",
+        "season":  8,
+        "episode":  14,
+        "title":  "Ring Up!",
+        "plotA":  "Barney begs Ted to continue seeing his much younger, much wilder girlfriend, even though Ted has nothing in common with her.",
+        "plotB":  "Robin must adjust to the power of the bling."
+    },
+    {
+        "id":  "sp-8-15",
+        "season":  8,
+        "episode":  15,
+        "title":  "P.S. I Love You",
+        "plotA":  "Barney uncovers the lost episode of Robin\u0027s \"Underneath the Tunes\" as Robin Sparkles.",
+        "plotB":  "Marshall and Lily are concerned that Ted\u0027s new girlfriend is a stalker."
+    },
+    {
+        "id":  "sp-8-16",
+        "season":  8,
+        "episode":  16,
+        "title":  "Bad Crazy",
+        "plotA":  "Ted is reluctant to break up with his crazy girlfriend Jeanette.",
+        "plotB":  "Robin becomes attached to Marvin after finally holding him for the first time."
+    },
+    {
+        "id":  "sp-8-18",
+        "season":  8,
+        "episode":  18,
+        "title":  "Weekend at Barney\u0027s",
+        "plotA":  "When Ted and Jeanette break up, Barney tries to help him land a new girl by using the infamous playbook Robin thought he had destroyed.",
+        "plotB":  "At a gallery opening where Lily hopes to make a good impression, Marshall ends up unintentionally getting noticed."
+    },
+    {
+        "id":  "sp-8-19",
+        "season":  8,
+        "episode":  19,
+        "title":  "The Fortress",
+        "plotA":  "Barney reluctantly attempts to sell his apartment by holding an open house, during which Ted and Marshall get mistaken for a couple.",
+        "plotB":  "Tension arises between Lily and Marshall when her new job causes her to spend less time at home."
+    },
+    {
+        "id":  "sp-8-20",
+        "season":  8,
+        "episode":  20,
+        "title":  "The Time Travelers",
+        "plotA":  "Future versions of Ted and Barney try to convince Ted to go see Robots Versus Wrestlers.",
+        "plotB":  "Marshall challenges Robin to a dance-off."
+    },
+    {
+        "id":  "sp-8-21",
+        "season":  8,
+        "episode":  21,
+        "title":  "Romeward Bound",
+        "plotA":  "When The Captain asks Lily to move to Rome for a year to be his art consultant, she fears that Marshall will resent her.",
+        "plotB":  "Ted and Barney become obsessed with a girl who is hiding her amazing body under a puffy coat."
+    },
+    {
+        "id":  "sp-8-23",
+        "season":  8,
+        "episode":  23,
+        "title":  "Something Old",
+        "plotA":  "Robin is desperate to find her \"something old\" she buried in Central Park years earlier for the wedding.",
+        "plotB":  "Marshall and Lily ask for Ted\u0027s help packing for Italy, and Barney bonds with Robin, Sr.."
+    },
+    {
+        "id":  "sp-8-24",
+        "season":  8,
+        "episode":  24,
+        "title":  "Something New",
+        "plotA":  "The gang prepares to head out to Robin and Barney\u0027s wedding, Ted invites Lily to see the house he\u0027s finally finished fixing up.",
+        "plotB":  "Robin and Barney\u0027s night of relaxation is ruined by an obnoxious couple, and Marshall takes the baby on a last-minute trip to Minnesota to see his family."
+    },
+    {
+        "id":  "sp-9-1",
+        "season":  9,
+        "episode":  1,
+        "title":  "The Locket",
+        "plotA":  "On their way to Long Island for their wedding weekend, Robin and Barney come across a startling family discovery.",
+        "plotB":  "Marshall sees something online that changes the course of his journey east."
+    },
+    {
+        "id":  "sp-9-2",
+        "season":  9,
+        "episode":  2,
+        "title":  "Coming Back",
+        "plotA":  "When James reveals that he is getting divorced, Robin worries about how Barney will take the news.",
+        "plotB":  "Marshall races to find a way to get to New York in time for the wedding, and Ted deals with being alone at a romantic hotel."
+    },
+    {
+        "id":  "sp-9-3",
+        "season":  9,
+        "episode":  3,
+        "title":  "Last Time in New York",
+        "plotA":  "When Lily discovers Ted\u0027s list of things he wants to do in New York before he moves for Chicago, she becomes frustrated that she is the only person who knows about his plans.",
+        "plotB":  "Robin and Barney realize they have very little time together before their relatives arrive for their wedding."
+    },
+    {
+        "id":  "sp-9-4",
+        "season":  9,
+        "episode":  4,
+        "title":  "The Broken Code",
+        "plotA":  "Barney works through his anger at Ted after finding out he still has feelings for Robin, Marshall Skypes in to act as a judge and help settle their dispute.",
+        "plotB":  "Lily realizes she is Robin\u0027s only girlfriend."
+    },
+    {
+        "id":  "sp-9-5",
+        "season":  9,
+        "episode":  5,
+        "title":  "The Poker Game",
+        "plotA":  "When Barney is forced to pick sides in a fight between Robin and his mother, Lily coaches him on how not to ruin his relationship.",
+        "plotB":  "Ted and Marshall get into a dispute over wedding gifts and thank-you."
+    },
+    {
+        "id":  "sp-9-6",
+        "season":  9,
+        "episode":  6,
+        "title":  "Knight Vision",
+        "plotA":  "When Ted finds himself with three prospects to be his date for the wedding weekend, he chooses poorly.",
+        "plotB":  "Barney and Robin have a confrontation with their minister, and Marshall learns more about his driving companion, Daphne.."
+    },
+    {
+        "id":  "sp-9-8",
+        "season":  9,
+        "episode":  8,
+        "title":  "The Lighthouse",
+        "plotA":  "When Robin and Loretta\u0027s conflict escalates, Barney is caught in the middle.",
+        "plotB":  "Marshall and Daphne deal with a stowaway on their road trip, and Ted and Cassie try to enjoy a trip to a lighthouse."
+    },
+    {
+        "id":  "sp-9-10",
+        "season":  9,
+        "episode":  10,
+        "title":  "Mom and Dad",
+        "plotA":  "When Barney\u0027s father arrives at the hotel, Barney devises a plan that makes Robin very nervous.",
+        "plotB":  "Ted is convinced someone framed him by messing up a wedding-related."
+    },
+    {
+        "id":  "sp-9-12",
+        "season":  9,
+        "episode":  12,
+        "title":  "The Rehearsal Dinner",
+        "plotA":  "Barney becomes fixated on having his rehearsal dinner at a laser tag arena, much to Robin\u0027s dismay.",
+        "plotB":  "Ted doesn\u0027t come through on a promise, which aggravates Lily."
+    },
+    {
+        "id":  "sp-9-13",
+        "season":  9,
+        "episode":  13,
+        "title":  "Bass Player Wanted",
+        "plotA":  "The gang encounters a guy at the wedding who intentionally stirs up trouble among them.",
+        "plotB":  "Marshall finally arrives at the Farhampton Inn."
+    },
+    {
+        "id":  "sp-9-17",
+        "season":  9,
+        "episode":  17,
+        "title":  "Sunrise",
+        "plotA":  "Robin and Ted reminisce about past relationships as they search for a drunken Barney on the day of the wedding.",
+        "plotB":  "Lily and Marshall come to a resolution."
+    },
+    {
+        "id":  "sp-9-19",
+        "season":  9,
+        "episode":  19,
+        "title":  "Vesuvius",
+        "plotA":  "On the morning of the wedding, Lily and Robin have a fight and Barney freaks out about which suit to wear.",
+        "plotB":  "The gang watches a movie Ted has forbidden them to see."
+    },
+    {
+        "id":  "sp-9-22",
+        "season":  9,
+        "episode":  22,
+        "title":  "The End of the Aisle",
+        "plotA":  "With only a half-hour to go, both Barney and Robin have panic attacks about their upcoming nuptials.",
+        "plotB":  "Marshall and Lily rewrite their old wedding vows."
+    }
+]

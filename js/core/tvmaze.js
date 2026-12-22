@@ -105,7 +105,33 @@ export function clearShowCache(tvmazeId) {
  * Returns { data, source: 'live' | 'cache' | 'fallback', cachedAt }.
  */
 export async function fetchShowData(showMeta, { forceRefresh = false } = {}) {
-  const { id: showId, tvmazeId } = showMeta;
+  const { id: showId, tvmazeId, localEpisodesPath } = showMeta;
+
+  if (localEpisodesPath) {
+    const localKey = `local:${showId}`;
+    if (!forceRefresh && memoryShowData.has(localKey)) {
+      return memoryShowData.get(localKey);
+    }
+    const payload = await loadLocalJson(localEpisodesPath);
+    const result = {
+      data: {
+        show: payload.show || {
+          id: tvmazeId || showId,
+          name: showMeta.title,
+          premiered: '',
+          ended: '',
+          rating: null,
+          image: null,
+        },
+        episodes: Array.isArray(payload.episodes) ? payload.episodes : [],
+        cast: Array.isArray(payload.cast) ? payload.cast : [],
+      },
+      source: 'local',
+      cachedAt: null,
+    };
+    memoryShowData.set(localKey, result);
+    return result;
+  }
 
   if (!forceRefresh && memoryShowData.has(tvmazeId)) {
     return memoryShowData.get(tvmazeId);
@@ -162,15 +188,16 @@ export async function fetchShowData(showMeta, { forceRefresh = false } = {}) {
 
       // Final graceful offline fallback from curated local JSON
       const fallback = await loadLocalJson(`./data/${showId}/fallback-episodes.json`);
+      const fbShow = fallback.show || {};
       const result = {
         data: {
           show: {
-            id: tvmazeId,
-            name: showMeta.title,
-            premiered: '1994-09-22',
-            ended: '2004-05-06',
-            rating: 8.6,
-            image: null,
+            id: fbShow.id || tvmazeId,
+            name: fbShow.name || showMeta.title,
+            premiered: fbShow.premiered || '1994-09-22',
+            ended: fbShow.ended || '2004-05-06',
+            rating: fbShow.rating ?? 8.6,
+            image: fbShow.image || null,
           },
           episodes: Array.isArray(fallback.episodes) ? fallback.episodes : [],
           cast: Array.isArray(fallback.cast) ? fallback.cast : [],

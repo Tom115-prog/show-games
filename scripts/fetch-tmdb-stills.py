@@ -67,6 +67,7 @@ def main() -> None:
     repo_root = Path(__file__).resolve().parent.parent
     parser = argparse.ArgumentParser()
     parser.add_argument("--show-id", type=int, default=1668)
+    parser.add_argument("--seasons", type=int, default=0)
     parser.add_argument("--max-per-episode", type=int, default=8)
     parser.add_argument("--env-file", type=Path, default=repo_root / ".env")
     parser.add_argument("--output", type=Path, default=repo_root / "data" / "friends" / "stills.json")
@@ -89,10 +90,16 @@ def main() -> None:
     auth_label = "TMDB_READ_TOKEN (v4 Bearer)" if use_bearer else "TMDB_API_KEY (v3)"
     print(f"Authentifizierung aktiv: {auth_label}")
 
+    season_count = args.seasons
+    if season_count <= 0:
+        show_info = fetch_json(f"/tv/{args.show_id}", use_bearer, token)
+        season_count = int(show_info.get("number_of_seasons") or 10)
+        print(f"Erkannte Staffeln für TMDB-ID {args.show_id}: {season_count}")
+
     all_stills: list[dict] = []
     seen_paths: set[str] = set()
 
-    for season in range(1, 11):
+    for season in range(1, season_count + 1):
         print(f"Frage Staffel {season:02d} ab ...")
         season_info = fetch_json(f"/tv/{args.show_id}/season/{season}", use_bearer, token)
         for ep in season_info.get("episodes", []):
@@ -131,6 +138,7 @@ def main() -> None:
         "source": "tmdb",
         "stills": all_stills,
     }
+    args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"\nFertig! {len(all_stills)} TMDB-Stills gespeichert in: {args.output}")
 

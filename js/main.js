@@ -128,11 +128,11 @@ async function handleRouteChange() {
     return;
   }
 
-  // Active Show Lobby View (Friends)
+  // Active Show Lobby View
   if (route.view === 'show') {
     setHeaderNav(route, show);
     document.title = `${show.title} · Show Games`;
-    mainEl.innerHTML = ui.loaderHtml(`Hole ${show.title}-Episoden aus dem Central Perk …`);
+    mainEl.innerHTML = ui.loaderHtml(show.loadingLabel || `Lade ${show.title}-Episoden …`);
 
     try {
       const showResult = await fetchShowData(show);
@@ -178,7 +178,7 @@ async function handleRouteChange() {
       mainEl.innerHTML = `
         <div class="container">
           <div class="summary-card">
-            <h2>Ups, der Kaffee ist verschüttet!</h2>
+            <h2>Daten konnten nicht geladen werden</h2>
             <p class="summary-subtitle">Die Daten für ${escapeHtml(show.title)} konnten nicht geladen werden.</p>
             <div class="summary-actions">
               <button class="btn btn-primary" type="button" id="retry-route-btn">Nochmal versuchen</button>

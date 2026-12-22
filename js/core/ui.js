@@ -121,6 +121,49 @@ export function renderCoffeeLives(lives, maxLives = 3) {
   return `<span class="coffee-lives" aria-label="${lives} von ${maxLives} Kaffeetassen übrig">${html}</span>`;
 }
 
+export function b99LifeBadgeSvg(filled = true) {
+  const outer = filled ? '#F4C430' : '#D9DFE6';
+  const inner = filled ? '#1E4E79' : '#B5C0CC';
+  const textFill = filled ? '#FFFDF7' : '#6D7A87';
+  return `
+    <svg class="life-icon ${filled ? '' : 'is-lost'}" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M14 2L24 5.5V14C24 20 19.6 24.3 14 26.5C8.4 24.3 4 20 4 14V5.5L14 2Z" fill="${outer}" stroke="#142638" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M14 5L21 7.6V14C21 18.6 17.8 21.8 14 23.6C10.2 21.8 7 18.6 7 14V7.6L14 5Z" fill="${inner}" stroke="#142638" stroke-width="1.3" stroke-linejoin="round"/>
+      <text x="14" y="17.2" text-anchor="middle" fill="${textFill}" font-family="Oswald, sans-serif" font-size="9.5" font-weight="700">99</text>
+    </svg>
+  `;
+}
+
+export function himymLifeUmbrellaSvg(filled = true) {
+  const canopy = filled ? '#F2C53D' : '#DFD5C3';
+  const handle = filled ? '#2F1D16' : '#9B8C80';
+  return `
+    <svg class="life-icon ${filled ? '' : 'is-lost'}" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M3.5 14C3.5 8.2 8.2 4.5 14 4.5C19.8 4.5 24.5 8.2 24.5 14C22 12.6 19.5 12.6 17.5 14C15.5 12.6 12.5 12.6 10.5 14C8.5 12.6 6 12.6 3.5 14Z" fill="${canopy}" stroke="${handle}" stroke-width="1.9" stroke-linejoin="round"/>
+      <path d="M14 2.5V4.5" stroke="${handle}" stroke-width="2" stroke-linecap="round"/>
+      <path d="M14 13.5V22.5C14 24.2 12.3 25 11 24.2C10.1 23.6 10.1 22.4 10.8 21.8" stroke="${handle}" stroke-width="2.1" stroke-linecap="round"/>
+    </svg>
+  `;
+}
+
+export function renderShowLives(lives, maxLives = 3, theme = 'coffee') {
+  if (theme === 'badge') {
+    let html = '';
+    for (let i = 0; i < maxLives; i += 1) {
+      html += b99LifeBadgeSvg(i < lives);
+    }
+    return `<span class="coffee-lives" aria-label="${lives} von ${maxLives} Dienstmarken übrig">${html}</span>`;
+  }
+  if (theme === 'umbrella') {
+    let html = '';
+    for (let i = 0; i < maxLives; i += 1) {
+      html += himymLifeUmbrellaSvg(i < lives);
+    }
+    return `<span class="coffee-lives" aria-label="${lives} von ${maxLives} gelben Regenschirmen übrig">${html}</span>`;
+  }
+  return renderCoffeeLives(lives, maxLives);
+}
+
 export function arrowLeftSvg() {
   return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>`;
 }

@@ -1,0 +1,538 @@
+[
+    {
+        "id":  "sp-1-3",
+        "season":  1,
+        "episode":  3,
+        "title":  "Ich habe Etknupfeit",
+        "plotA":  "Die anderen Detectives fürchten, seine Pechsträhne könnte auf sie abfärben.",
+        "plotB":  "Amy soll eine Initiative für gefährdete Jugendliche leiten."
+    },
+    {
+        "id":  "sp-2-2",
+        "season":  2,
+        "episode":  2,
+        "title":  "Wenn Sie hier sind, wer bewacht dann die Hölle?",
+        "plotA":  "Holts Erzfeind leitet die Revierinspektion.",
+        "plotB":  "Terry bereitet sich auf seine Sterilisierung vor und Charles braucht eine Begleitung zur Verlobungsparty seiner Ex."
+    },
+    {
+        "id":  "sp-2-4",
+        "season":  2,
+        "episode":  4,
+        "title":  "Er schafft alles und beklaut jeden",
+        "plotA":  "Zu ihrer alljährlichen Halloween-Wette wettet Jake mit Holt, dass er ihm noch vor Mitternacht die Armbanduhr stehlen kann.",
+        "plotB":  "Gina wird aus ihrem Tanzteam geschmissen."
+    },
+    {
+        "id":  "sp-2-5",
+        "season":  2,
+        "episode":  5,
+        "title":  "Auge um Auge, Arsch um Arsch",
+        "plotA":  "Holt und Jake vermuten einen Spion im Revier.",
+        "plotB":  "Terry und Rosa besuchen auf der Suche nach „Giggle Pig“-Dealern indes eine stille Disco."
+    },
+    {
+        "id":  "sp-2-6",
+        "season":  2,
+        "episode":  6,
+        "title":  "Wie Sex mit Jack Gruber",
+        "plotA":  "Jake fühlt sich zur Anwältin eines Tatverdächtigen hingezogen.",
+        "plotB":  "Rosa überzeugt Amy, ihre Kandidatur für Scullys Amt des Gewerkschaftsvertreters einzureichen."
+    },
+    {
+        "id":  "sp-2-8",
+        "season":  2,
+        "episode":  8,
+        "title":  "Wir schützen das, was ihr leckt",
+        "plotA":  "Bei der Jagd auf einen Drogendealer müssen sich Jake und Charles mit einem inkompetenten Postamtermittler zusammentun.",
+        "plotB":  "Amys Team hilft ihr indes bei der Raucherentwöhnung."
+    },
+    {
+        "id":  "sp-2-9",
+        "season":  2,
+        "episode":  9,
+        "title":  "Puppen, Puppen, zu viele Puppen",
+        "plotA":  "Jake und Amy müssen wegen eines Falles eine Nacht im Hotel verbringen.",
+        "plotB":  "Jake lädt Sophia und Amys Freund Teddy ein, doch die Verabredung geht ins Auge."
+    },
+    {
+        "id":  "sp-2-10",
+        "season":  2,
+        "episode":  10,
+        "title":  "Nennen Sie mich „Big Sugar“",
+        "plotA":  "Jake und Rosa fangen den Pontiac-Gangster, der sie zum Boss eines Drogenkartells führen könnte.",
+        "plotB":  "Charles\u0027 und Ginas Eltern kommen sich näher – ganz zum Unmut ihrer Kinder."
+    },
+    {
+        "id":  "sp-2-12",
+        "season":  2,
+        "episode":  12,
+        "title":  "Die 6-Drinks-Amy",
+        "plotA":  "Jake ruiniert den alljährlichen Strandurlaub des Reviers, indem er aufgrund von Schuldgefühlen Captain Holt mitbringt.",
+        "plotB":  "Gina möchte Amy betrunken erleben."
+    },
+    {
+        "id":  "sp-2-13",
+        "season":  2,
+        "episode":  13,
+        "title":  "Es wird Zeit, dass wir abrechnen",
+        "plotA":  "Jake tut sein Bestes, um ein Geheimnis über Terry vor dem Rest des Reviers geheim zu halten.",
+        "plotB":  "Amy und Captain Holt widmen sich gemeinsam einem alten Fall."
+    },
+    {
+        "id":  "sp-2-14",
+        "season":  2,
+        "episode":  14,
+        "title":  "Wohltätigkeitsball der teuflischen Gedärme",
+        "plotA":  "Jake will helfen, als seine Beziehung mit Sophia ihrer Arbeit schadet.",
+        "plotB":  "Wuntch braucht Holts Hilfe und Charles möchte Ginas Segen."
+    },
+    {
+        "id":  "sp-2-16",
+        "season":  2,
+        "episode":  16,
+        "title":  "Das heilige Netzwerk der administrativen Assistenten",
+        "plotA":  "Jake will beweisen, dass er an Holts schlechter Laune keine Schuld trägt.",
+        "plotB":  "Charles schnappt einen berüchtigten Bankräuber, doch niemand glaubt ihm."
+    },
+    {
+        "id":  "sp-2-17",
+        "season":  2,
+        "episode":  17,
+        "title":  "Gut in Emotion",
+        "plotA":  "Für Charles\u0027 und Ginas Eltern läuten die Hochzeitsglocken.",
+        "plotB":  "Alle Teammitglieder haben gewisse Aufgaben, doch Jake und Gina werden abgelenkt und Terry kämpft mit Problemen."
+    },
+    {
+        "id":  "sp-2-18",
+        "season":  2,
+        "episode":  18,
+        "title":  "Hören Sie auf, Insulaner zu essen!",
+        "plotA":  "Jakes größtenteils abwesender Vater kommt zu Besuch, doch Charles vermutet unehrliche Absichten.",
+        "plotB":  "Holt stellt dem Team eine unlösbare Denkaufgabe."
+    },
+    {
+        "id":  "sp-2-19",
+        "season":  2,
+        "episode":  19,
+        "title":  "Sarkasmus, des Feiglings Lüge",
+        "plotA":  "Holt setzt Amy und Rosa auf Jakes Pechsträhne an, beleidigt jedoch außerdem Gina.",
+        "plotB":  "Charles tut sich derweil mit Hitchcock und Scully zusammen."
+    },
+    {
+        "id":  "sp-2-20",
+        "season":  2,
+        "episode":  20,
+        "title":  "Das ist nicht der Zimmerservice, das ist Verrat",
+        "plotA":  "Jake muss sich wegen einer Verletzung, die er sich bei der Täterjagd zugezogen hat, freinehmen.",
+        "plotB":  "Holt und Rosa gehen indes zusammen auf ein Date mit ihren Partnern."
+    },
+    {
+        "id":  "sp-2-21",
+        "season":  2,
+        "episode":  21,
+        "title":  "Er ist polizeiliches Dynamit",
+        "plotA":  "Jake ist eifersüchtig, als ein anderer Kollege an Amy interessiert ist.",
+        "plotB":  "Terry spielt mit dem Gedanken, einen Job in einer privaten Sicherheitsfirma anzunehmen."
+    },
+    {
+        "id":  "sp-2-22",
+        "season":  2,
+        "episode":  22,
+        "title":  "Bingpot",
+        "plotA":  "Holt hält Jakes von Wuntch bewilligten Auftrag seiner Träume für eine Falle.",
+        "plotB":  "Terry organisiert den Ausflug einer Magnetschule."
+    },
+    {
+        "id":  "sp-3-2",
+        "season":  3,
+        "episode":  2,
+        "title":  "Aus dem Buch der vielen Nippel",
+        "plotA":  "Terry hilft Captain Holt bei einer PR-Sache.",
+        "plotB":  "Rosa und Gina wollen Charles dazu bringen, noch einmal über einen Kollegen nachzudenken."
+    },
+    {
+        "id":  "sp-3-10",
+        "season":  3,
+        "episode":  10,
+        "title":  "Yippie Hurra, Schweinebratze",
+        "plotA":  "Jake, Charles und Gina sind an Heiligabend eigentlich außer Dienst, als sie plötzlich in eine \"Stirb langsam\"-Situation geraten.",
+        "plotB":  "Terry muss seine Familienfeier verlassen, um seinem Team beizustehen."
+    },
+    {
+        "id":  "sp-3-14",
+        "season":  3,
+        "episode":  14,
+        "title":  "Er ist böse",
+        "plotA":  "Jake denkt, dass sein Geburtstag ein guter Tag ist, um seiner Mutter Amy vorzustellen.",
+        "plotB":  "Als dann allerdings überraschend sein Vater auftaucht, wird Jake an seinem Jubeltag ein Strich durch die Rechnung gemacht."
+    },
+    {
+        "id":  "sp-3-15",
+        "season":  3,
+        "episode":  15,
+        "title":  "Entweder er ist Dealer oder sein Innenarchitekt heißt Nicolas Cage",
+        "plotA":  "Revier nimmt die Detectives vom Nachbarrevier 98 bei sich auf.",
+        "plotB":  "So ist Jake wieder mit seinem alten Partner vereint."
+    },
+    {
+        "id":  "sp-3-17",
+        "season":  3,
+        "episode":  17,
+        "title":  "Pimentos Momentous",
+        "plotA":  "Nach jahrelanger Undercoverarbeit kehrt ein labiler Detective zurück ins Polizeirevier.",
+        "plotB":  "Jake weiß nicht so genau, was er mit ihm anfangen soll."
+    },
+    {
+        "id":  "sp-3-22",
+        "season":  3,
+        "episode":  22,
+        "title":  "Brechen wir beim FBI ein",
+        "plotA":  "Pimento befindet sich weiterhin in Lebensgefahr.",
+        "plotB":  "Captain Holt bittet daher einen alten Freund beim FBI um Hilfe bei einem scheinbar unmöglichen Raubüberfall."
+    },
+    {
+        "id":  "sp-4-1",
+        "season":  4,
+        "episode":  1,
+        "title":  "Amerikas stinkender Hintern",
+        "plotA":  "Jake und Holt bleiben in Florida zurück, um sich an ihr neues Leben im Zeugenschutzprogramm zu gewöhnen.",
+        "plotB":  "Jimmy \"The Butcher\" Figgis immer noch frei herumläuft."
+    },
+    {
+        "id":  "sp-4-6",
+        "season":  4,
+        "episode":  6,
+        "title":  "Im Universum ist alles im Lot, Baby",
+        "plotA":  "Rosa und Pimento beschließen, da anzuknüpfen, wo sie aufgehört hatten, und wollen heiraten.",
+        "plotB":  "Die ganze Truppe bereitet unter Amys sorgsamer Aufsicht eine perfekte Hochzeit vor."
+    },
+    {
+        "id":  "sp-4-8",
+        "season":  4,
+        "episode":  8,
+        "title":  "Drachen haben Lümmel",
+        "plotA":  "Der berühmte Schriftsteller DC Parlov erhält Morddrohungen.",
+        "plotB":  "Jake und Terry übernehmen den Fall, und Terry freut sich, sein langähriges Idol treffen zu können."
+    },
+    {
+        "id":  "sp-4-15",
+        "season":  4,
+        "episode":  15,
+        "title":  "Danke fürs Heroin, sexy Jesus",
+        "plotA":  "Jake und Charles müssen damit rechnen, dass sie zum letzten Mal gemeinsam ermitteln.",
+        "plotB":  "Die beiden sind einem Fahrraddieb auf der Spur und gehen dabei bis zum Äußersten."
+    },
+    {
+        "id":  "sp-4-18",
+        "season":  4,
+        "episode":  18,
+        "title":  "Amy liebt Prüfungen",
+        "plotA":  "Amy ist plötzlich verschwunden, nur Stunden vor ihrer Prüfung zur Beförderung.",
+        "plotB":  "Jetzt ist es an Jake und Rosa, sie zu finden, bevor es zu spät ist."
+    },
+    {
+        "id":  "sp-5-1",
+        "season":  5,
+        "episode":  1,
+        "title":  "Das große Haus (1)",
+        "plotA":  "Jake steckt hinter Gittern fest und gerät wegen einer köstlichen Schmuggelware in Schwierigkeiten.",
+        "plotB":  "Die Mitgefangene Rosa beschäftigt Holt und Terry mit endlosen Aufgaben."
+    },
+    {
+        "id":  "sp-5-3",
+        "season":  5,
+        "episode":  3,
+        "title":  "Ein paar Treter",
+        "plotA":  "Jake ist nach seinem Gefängnisaufenthalt wieder im Dienst und jagt unter Holts Aufsicht einen Turnschuhdieb.",
+        "plotB":  "In Der Zwischenzeit verdächtig Rosa Pimento der Untreue."
+    },
+    {
+        "id":  "sp-5-5",
+        "season":  5,
+        "episode":  5,
+        "title":  "Schlechte Karten",
+        "plotA":  "Hitchcock und Scully fordern Rosa heraus.",
+        "plotB":  "Charles\u0027 neuer Imbisswagen hat eine unappetitliche Vergangenheit."
+    },
+    {
+        "id":  "sp-5-6",
+        "season":  5,
+        "episode":  6,
+        "title":  "Die Location",
+        "plotA":  "Jake und Amy werden an ihrem großen Tag vom unerbetenen Geier aus der Bahn geworfen.",
+        "plotB":  "Charles das entführte Polizeipferd Sgt. Peanut Butter finden muss."
+    },
+    {
+        "id":  "sp-5-10",
+        "season":  5,
+        "episode":  10,
+        "title":  "Spieleabend",
+        "plotA":  "Rosa teilt dem Team persönliche Neuigkeiten mit und möchte, dass Jake ihr dabei hilft, ihren Eltern davon zu erzählen.",
+        "plotB":  "Cyber-Verbrechen halten das Team mächtig auf Trab."
+    },
+    {
+        "id":  "sp-5-12",
+        "season":  5,
+        "episode":  12,
+        "title":  "Safe House",
+        "plotA":  "Nach einer Drohung von Murphy versteckt Holt seinen Ehemann Kevin gemeinsam mit Jake in einem sicheren Unterschlupf.",
+        "plotB":  "Rosa ermittelt derweil verdeckt in einem Salon."
+    },
+    {
+        "id":  "sp-5-13",
+        "season":  5,
+        "episode":  13,
+        "title":  "Die Verhandlung",
+        "plotA":  "Jake soll bei einer Geiselnahme verhandeln und merkt dabei, dass er den Täter kennt.",
+        "plotB":  "In der Zwischenzeit kommt es zu Spannungen in Charles\u0027 Imbisswagen."
+    },
+    {
+        "id":  "sp-5-17",
+        "season":  5,
+        "episode":  17,
+        "title":  "DFW",
+        "plotA":  "Jakes Versuch, seine Halbschwester kennenzulernen, gerät aus dem Ruder.",
+        "plotB":  "Terry versucht vergebens seine Flexibilität zu beweisen."
+    },
+    {
+        "id":  "sp-5-18",
+        "season":  5,
+        "episode":  18,
+        "title":  "Gray Star Mutual",
+        "plotA":  "Ein alter Bekannter taucht auf, als es Probleme mit Charles\u0027 Imbisswagen gibt.",
+        "plotB":  "Rosa möchte Amy helfen, ein Brautkleid auszuwählen."
+    },
+    {
+        "id":  "sp-5-21",
+        "season":  5,
+        "episode":  21,
+        "title":  "Weißer Wal",
+        "plotA":  "Als Rosa und Amy einen Verbrecher jagen, der ihnen vor Jahren entkam, übernimmt Jake die Hochzeitsvorbereitungen.",
+        "plotB":  "Holt legt sich mit seiner Commissioner-Konkurrentin an."
+    },
+    {
+        "id":  "sp-5-22",
+        "season":  5,
+        "episode":  22,
+        "title":  "Jake und Amy",
+        "plotA":  "Als Jake und Amy eine Hochzeitstagkrise erleiden, versucht das Team, die Trauung zu retten.",
+        "plotB":  "Holt erhält Nachrichten über seine Bewerbung für den Commissioner-Posten."
+    },
+    {
+        "id":  "sp-6-1",
+        "season":  6,
+        "episode":  1,
+        "title":  "Flitterwochen",
+        "plotA":  "Ein fünftes Rad am Wagen setzt der Romantik in Jakes und Amys Flitterwochen ein jähes Ende.",
+        "plotB":  "Terry leidet auf dem Revier unter Selbstzweifeln."
+    },
+    {
+        "id":  "sp-6-2",
+        "season":  6,
+        "episode":  2,
+        "title":  "Hitchcock und Scully",
+        "plotA":  "Jake und Boyle finden heraus, dass Scully und Hitchcock nicht immer ruhige Schreibtischtäter waren.",
+        "plotB":  "Die engen Räumlichkeiten auf dem Revier strapazieren die Gemüter."
+    },
+    {
+        "id":  "sp-6-3",
+        "season":  6,
+        "episode":  3,
+        "title":  "Die Tratschtante",
+        "plotA":  "Bei einem Klassentreffen geht Jake einer alten Anschuldigung nach.",
+        "plotB":  "Boyle hilft Rosa bei einem romantischen Dilemma."
+    },
+    {
+        "id":  "sp-6-6",
+        "season":  6,
+        "episode":  6,
+        "title":  "Der Tatort",
+        "plotA":  "Jake ist von dem Versprechen besessen, das er einer trauernden Mutter gegeben hat.",
+        "plotB":  "Gemeinsam mit Rosa durchkämmt er einen Mordschauplatz nach Hinweisen."
+    },
+    {
+        "id":  "sp-6-7",
+        "season":  6,
+        "episode":  7,
+        "title":  "Die Honigfalle",
+        "plotA":  "Holt und Jake verdächtigen einen neuen Kollegen.",
+        "plotB":  "Amy eifert Marie Kondo nach und stellt die Polizeiwache beim Aufräumen auf den Kopf."
+    },
+    {
+        "id":  "sp-6-8",
+        "season":  6,
+        "episode":  8,
+        "title":  "Ein Wort gegen das andere",
+        "plotA":  "Amy und Jake gehen einer Anschuldigung nach und hören widersprüchliche Geschichten.",
+        "plotB":  "Holt weigert sich zu glauben, dass ein alter Widersacher wirklich tot ist."
+    },
+    {
+        "id":  "sp-6-9",
+        "season":  6,
+        "episode":  9,
+        "title":  "Das Goldkind",
+        "plotA":  "Amys Rivalität mit ihrem frustrierend perfekten Bruder eskaliert bei einem Familienessen.",
+        "plotB":  "Boyle lässt sein Team für einen Undercover-Auftrag vorsprechen."
+    },
+    {
+        "id":  "sp-6-10",
+        "season":  6,
+        "episode":  10,
+        "title":  "Gintars",
+        "plotA":  "Als ein Verwandter von Nikolaj plötzlich auftaucht, bittet Boyle seinen besten Freund Jake um Hilfe.",
+        "plotB":  "Holt und Amy schwärmen für einen Forensiker."
+    },
+    {
+        "id":  "sp-6-11",
+        "season":  6,
+        "episode":  11,
+        "title":  "Der Therapeut",
+        "plotA":  "Ein Vermisstenfall bringt Jake dazu, sich seinen Problemen gegenüber Therapie zu stellen.",
+        "plotB":  "Holt lädt Rosa und ihre Freundin ein und Terry schießt über sein Ziel hinaus."
+    },
+    {
+        "id":  "sp-6-13",
+        "season":  6,
+        "episode":  13,
+        "title":  "Der Bunny-Bunny",
+        "plotA":  "Bei einem Einbruchsfall an Kevins Universität kommt Holts versteckte Unsicherheit zum Vorschein.",
+        "plotB":  "Amy und Terry wollen den Kampfgeist des Teams stärken."
+    },
+    {
+        "id":  "sp-6-15",
+        "season":  6,
+        "episode":  15,
+        "title":  "Rückkehr des Königs",
+        "plotA":  "Gina lädt Jake und Terry in ihr neues Zuhause ein.",
+        "plotB":  "Holt hat plötzlich ein großes Interesse an Nikolajs Schulbildung und Rosa lehnt Amys Hilfsangebot ab."
+    },
+    {
+        "id":  "sp-6-17",
+        "season":  6,
+        "episode":  17,
+        "title":  "Der Irre",
+        "plotA":  "Jake und Boyle machen unter den wachsamen Augen von Commissioner Kelly Jagd auf einen Serienmörder.",
+        "plotB":  "Terry muss feststellen, dass mehr Geld auch mehr Probleme verursacht."
+    },
+    {
+        "id":  "sp-7-1",
+        "season":  7,
+        "episode":  1,
+        "title":  "Die Jagd ist eröffnet",
+        "plotA":  "Nach einem Attentat auf einen Stadtrat leitet Jake die Jagd nach dem Täter.",
+        "plotB":  "Holt passt sich seiner neuen Position als uniformierter Beamter an."
+    },
+    {
+        "id":  "sp-7-2",
+        "season":  7,
+        "episode":  2,
+        "title":  "Captain Kim",
+        "plotA":  "Captain Julie Kim tritt ihren Dienst auf dem 99.",
+        "plotB":  "Revier an – eine Frau, die in allen Dingen perfekt zu sein scheint."
+    },
+    {
+        "id":  "sp-7-3",
+        "season":  7,
+        "episode":  3,
+        "title":  "Pimemento",
+        "plotA":  "Adrian Pimento taucht urplötzlich auf dem 99.",
+        "plotB":  "Jake und Charles nehmen ihn zunächst nicht ernst, aber als er tags darauf mit einer Schusswunde auf der Wache erscheint, sind die Detectives alarmiert."
+    },
+    {
+        "id":  "sp-7-4",
+        "season":  7,
+        "episode":  4,
+        "title":  "Manege frei",
+        "plotA":  "Terry nimmt an einem Seminar teil und überträgt die Leitung des 99.",
+        "plotB":  "Charles darf als Zirkusdirektor Barnum aus „The Greatest Showman“ moderieren und motiviert die schüchterne Debbie dazu, mitzuspielen."
+    },
+    {
+        "id":  "sp-7-7",
+        "season":  7,
+        "episode":  7,
+        "title":  "Ding Dong",
+        "plotA":  "Terry teilt dem Team mit, dass Madeline Wuntch verstorben ist.",
+        "plotB":  "Versuchen Charles und Terry, Jake exklusive Premierenkarten abzuluchsen."
+    },
+    {
+        "id":  "sp-7-9",
+        "season":  7,
+        "episode":  9,
+        "title":  "Glitter-Flitter",
+        "plotA":  "Handelt es sich um einen üblen Streich oder gar um einen gezielten Anschlag?",
+        "plotB":  "Ist jemand aus dem Team dafür verantwortlich?"
+    },
+    {
+        "id":  "sp-7-11",
+        "season":  7,
+        "episode":  11,
+        "title":  "Mitternachts-Juwelen",
+        "plotA":  "Reviers ist voller Vorfreude auf den traditionellen Halloween-Raub.",
+        "plotB":  "Jake träumt davon, der erste dreifache Champion zu werden."
+    },
+    {
+        "id":  "sp-7-12",
+        "season":  7,
+        "episode":  12,
+        "title":  "Fluffy-Boy",
+        "plotA":  "Holt und Kevin sind am Boden zerstört, denn ihr Hund Cheddar wurde offenbar entführt.",
+        "plotB":  "Jake übernimmt die Ermittlungen und geht – als Kevin verkleidet – zur Übergabe."
+    },
+    {
+        "id":  "sp-7-13",
+        "season":  7,
+        "episode":  13,
+        "title":  "Blackout",
+        "plotA":  "Stromausfall in Brooklyn: Während Holt und Terry im Fahrstuhl festsitzen, muss die hochschwangere Amy das Kommando im Revier übernehmen.",
+        "plotB":  "Jake und Charles werden in den Außeneinsatz geschickt und verfolgen die Spur eines betrunkenen Fahrers, der in den Transformator des Umspannwerks gefahren ist."
+    },
+    {
+        "id":  "sp-8-1",
+        "season":  8,
+        "episode":  1,
+        "title":  "Die Guten",
+        "plotA":  "Im Juni 2020, inmitten der Covid-19-Pandemie, gibt Rosa bekannt, dass sie den Bezirk und ihre Karriere nach den Protesten von George Floyd verlässt.",
+        "plotB":  "Jakes Reaktion löst versehentlich eine Kette von Ereignissen in der Gegend aus."
+    },
+    {
+        "id":  "sp-8-3",
+        "season":  8,
+        "episode":  3,
+        "title":  "Die blaue Grippe",
+        "plotA":  "Captain Holt und Amy leiten eine unterbesetzte Polizeiwache.",
+        "plotB":  "Jake und Charles bearbeiten einen Fall."
+    },
+    {
+        "id":  "sp-8-5",
+        "season":  8,
+        "episode":  5,
+        "title":  "PB \u0026 J",
+        "plotA":  "Jake trifft unterwegs einen alten Bekannten und nimmt ihn mit.",
+        "plotB":  "In der Zwischenzeit verhandeln Amy und Rosa nach turbulenten Zeiten im Büro mit der Gewerkschaft der Polizei."
+    },
+    {
+        "id":  "sp-8-6",
+        "season":  8,
+        "episode":  6,
+        "title":  "Benutzt",
+        "plotA":  "Als das FBI die Ermittlungen in einem äußerst hochkarätigen Fall übernimmt, will Jake auf keinen Fall lockerlassen.",
+        "plotB":  "Amy und Rosa befinden sich in der Zwischenzeit mit O\u0027Sullivan und der Polizeigewerkschaft in Verhandlungen."
+    },
+    {
+        "id":  "sp-8-7",
+        "season":  8,
+        "episode":  7,
+        "title":  "Der einzig wahre Boyle",
+        "plotA":  "Terry, Jake und Charles besuchen die Farm der Boyles.",
+        "plotB":  "Amy und Rosa helfen Superintendent Holt."
+    },
+    {
+        "id":  "sp-8-8",
+        "season":  8,
+        "episode":  8,
+        "title":  "Erneuerung",
+        "plotA":  "Jake und Amy untersuchen einen schwierigen Fall, in dem eine Frau einen Mann des sexuellen Missbrauchs beschuldigt.",
+        "plotB":  "Holt erfährt unterdessen, dass sein Erzfeind bei einem Unfall mit einem Gefängnistransport ums Leben gekommen ist."
+    }
+]

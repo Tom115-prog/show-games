@@ -565,6 +565,13 @@
   font-size: 1.1rem;
 }
 
+.games-upcoming-card-single {
+  grid-column: span 1;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
 /* Responsive */
 @media (max-width: 860px) {
   .show-card-featured {
@@ -1513,6 +1520,7 @@
   box-shadow: 4px 4px 0 #B7C6D6;
 }
 
+.hub-card-b99 .hub-pill-live,
 .hub-card-b99 .hub-pill-preview {
   background: #DCEBF7;
   color: #123350;
@@ -1532,6 +1540,7 @@
   box-shadow: 4px 4px 0 #C8DEC9;
 }
 
+.hub-card-himym .hub-pill-live,
 .hub-card-himym .hub-pill-preview {
   background: #DCEEE6;
   color: #133E2E;

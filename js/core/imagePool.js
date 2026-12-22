@@ -226,7 +226,7 @@ export function maskEpisodeTitle(title, revealLevel = 0) {
   const remainder = prefixMatch ? prefixMatch[2] : clean;
 
   const maskedWords = remainder.split(/\s+/).map((word) => {
-    const punctMatch = word.match(/^([^A-Za-z0-9]*)([A-Za-z0-9'’-]+)([^A-Za-z0-9]*)$/);
+    const punctMatch = word.match(/^([^A-Za-zÀ-ÖØ-öø-ÿ0-9ß]*)([A-Za-zÀ-ÖØ-öø-ÿ0-9'’ß-]+)([^A-Za-zÀ-ÖØ-öø-ÿ0-9ß]*)$/);
     if (!punctMatch) return word;
     const [, lead, core, trail] = punctMatch;
     if (core.length <= 2) return `${lead}${core}${trail}`;
@@ -242,18 +242,33 @@ export function maskEpisodeTitle(title, revealLevel = 0) {
 /**
  * Masks occurrences of key episode title words in a short summary hint.
  */
-export function sanitizeSummaryHint(summary, title) {
+export function sanitizeSummaryHint(summary, title, options = {}) {
+  const {
+    fallbackText = 'Eine legendäre Friends-Episode aus dem 90er-Jahre-New-York.',
+    language = 'en',
+  } = options;
   let text = String(summary || '').trim();
-  if (!text) return 'Eine legendäre Friends-Episode aus dem 90er-Jahre-New-York.';
-  const stopWords = new Set(['the', 'one', 'with', 'where', 'after', 'and', 'all', 'for', 'from', 'his', 'her', 'out', 'new', 'who', 'gets', 'two']);
+  if (!text) return fallbackText;
+  const stopWords =
+    language === 'de'
+      ? new Set([
+          'der', 'die', 'das', 'und', 'ein', 'eine', 'einen', 'einem', 'einer',
+          'mit', 'von', 'für', 'auf', 'aus', 'über', 'nach', 'sich', 'wird',
+          'dem', 'den', 'des', 'bei', 'zum', 'zur', 'nicht', 'noch', 'auch',
+        ])
+      : new Set(['the', 'one', 'with', 'where', 'after', 'and', 'all', 'for', 'from', 'his', 'her', 'out', 'new', 'who', 'gets', 'two']);
   const titleWords = String(title || '')
     .toLowerCase()
-    .replace(/[^a-z0-9\s]/g, ' ')
+    .replace(language === 'de' ? /[^a-zäöüß0-9\s]/g : /[^a-z0-9\s]/g, ' ')
     .split(/\s+/)
     .filter((w) => w.length >= 4 && !stopWords.has(w));
 
   for (const w of titleWords) {
-    const re = new RegExp(`\\b${w}\\w*\\b`, 'gi');
+    const escaped = w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const re =
+      language === 'de'
+        ? new RegExp(`(?<![A-Za-zÀ-ÖØ-öø-ÿß])${escaped}[A-Za-zÀ-ÖØ-öø-ÿß]*`, 'gi')
+        : new RegExp(`\\b${escaped}\\w*\\b`, 'gi');
     text = text.replace(re, '_____');
   }
   return text;

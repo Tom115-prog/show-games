@@ -13,6 +13,7 @@ param(
   [string]$ReadToken = $env:TMDB_READ_TOKEN,
   [string]$ApiKey = $env:TMDB_API_KEY,
   [int]$ShowId = 1668,
+  [int]$Seasons = 0,
   [int]$MaxPerEpisode = 8,
   [string]$EnvFile = (Join-Path $PSScriptRoot '..\.env'),
   [string]$OutputPath = (Join-Path $PSScriptRoot '..\data\friends\stills.json')
@@ -99,13 +100,25 @@ function Invoke-TmdbJson([string]$Path) {
 
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 $ResolvedOutput = [System.IO.Path]::GetFullPath($OutputPath)
+$OutputDir = Split-Path -Parent $ResolvedOutput
+if (-not (Test-Path $OutputDir)) {
+  New-Item -ItemType Directory -Path $OutputDir -Force | Out-Null
+}
 $authLabel = if ($UseBearer) { 'TMDB_READ_TOKEN (v4 Bearer)' } else { 'TMDB_API_KEY (v3)' }
 Write-Host "Authentifizierung aktiv: $authLabel" -ForegroundColor Cyan
+
+$SeasonCount = $Seasons
+if ($SeasonCount -le 0) {
+  $showInfo = Invoke-TmdbJson "/tv/$ShowId"
+  $SeasonCount = [int]$showInfo.number_of_seasons
+  if ($SeasonCount -le 0) { $SeasonCount = 10 }
+  Write-Host "Erkannte Staffeln für TMDB-ID ${ShowId}: $SeasonCount" -ForegroundColor Cyan
+}
 
 $allStills = New-Object 'System.Collections.Generic.List[object]'
 $seenPaths = New-Object 'System.Collections.Generic.HashSet[string]'
 
-for ($season = 1; $season -le 10; $season++) {
+for ($season = 1; $season -le $SeasonCount; $season++) {
   Write-Host "Frage Staffel $season ab ..." -ForegroundColor Cyan
   $seasonInfo = Invoke-TmdbJson "/tv/$ShowId/season/$season"
 

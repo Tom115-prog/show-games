@@ -12,16 +12,28 @@ Eine liebevoll gestaltete, statische Minispiel-Website rund um Lieblingsserien �
   4. **Friends-GeoGuessr** – 5 Runden mit HD-Szenenbildern auf dem proportionalen S1–S10-Zeitstrahl.
   5. **Higher or Lower** – Direktes Duell zweier Folgen auf Basis echter **IMDb-Fan-Ratings** (`data/friends/ratings.json`).
   6. **Parallel-Plot** – Zero-Backend A/B-Plot-Spiel mit 150+ Episoden (`data/friends/subplots.json`) in 2 Modi: *Was machten die anderen?* (4er-Auswahl) & *Plot-Mix (3 Paare)*.
-- **Brooklyn Nine-Nine (`#/brooklyn-99`)** – Eigenes 99th-Precinct-Design mit Absperrband & Polizeimarke *(Design-Vorschau, Spiele folgen)*.
-- **How I Met Your Mother (`#/himym`)** – Eigenes MacLaren’s-Pub-Design mit gelbem Regenschirm & blauem Waldhorn *(Design-Vorschau, Spiele folgen)*.
+- **Brooklyn Nine-Nine (`#/brooklyn-99`, DE)** – Eigenes 99th-Precinct-Design mit Absperrband & Polizeimarke und **5 spielbaren Minispielen**:
+  1. **Cold Open: Who Said It?** – 140 deutsche Synchro-Zitate (inkl. **Tyra-Modus**) für Jake, Amy, Capt. Holt, Rosa, Terry, Boyle & Gina.
+  2. **Beweisfoto-Detektiv** – Deutsche TMDB-Fallakten + 486 Stills, Suche nach deutschem & Originaltitel, Wärme, IMDb-Rating & Wortanzahl.
+  3. **Precinct-Zeitstrahl** – 5 Runden mit Einsatzfotos auf dem S1–S8-Zeitstrahl.
+  4. **Higher or Lower** – Echte **IMDb-Fan-Ratings** (`data/brooklyn-99/ratings.json`) im direkten Duell.
+  5. **Parallel-Plot** – 67 deutsche A/B-Plot-Akten (`data/brooklyn-99/subplots.json`) in 2 Modi.
+- **How I Met Your Mother (`#/himym`, EN)** – Eigenes MacLaren’s-Pub-Design mit gelbem Regenschirm & blauem Waldhorn und **5 spielbaren Minispielen**:
+  1. **Bro Code: Who Said It?** – 150 Original-Zitate (inkl. **Tyra-Modus**) für Ted, Marshall, Lily, Robin & Barney.
+  2. **Yellow Umbrella Detektiv** – TVMaze + 458 TMDB-Stills, Wärme, IMDb-Rating & Wortanzahl.
+  3. **MacLaren’s Zeitstrahl** – 5 Runden auf dem S1–S9-Zeitstrahl.
+  4. **Higher or Lower** – Echte **IMDb-Fan-Ratings** (`data/himym/ratings.json`) im direkten Duell.
+  5. **Parallel-Plot** – 122 Episoden mit getrennten A/B-Plots (`data/himym/subplots.json`).
 
 ## Optionale Offline-Skripte (`scripts/`)
 
-Alle Skripte liegen als **PowerShell (`.ps1`)** und **Python (`.py`)** bereit:
+Alle Skripte liegen als **PowerShell (`.ps1`)** und teils als **Python (`.py`)** bereit:
 - `build-friends-quotes` – Transkript-Zitate aus `emorynlp/character-mining`
-- `fetch-tmdb-stills` – TMDB-Episodenbilder via lokaler `.env` (`TMDB_READ_TOKEN` oder `TMDB_API_KEY`)
+- `fetch-tmdb-stills` – TMDB-Episodenbilder via lokaler `.env` (`TMDB_READ_TOKEN` oder `TMDB_API_KEY`, automatische Staffelerkennung)
+- `fetch-tmdb-episodes.ps1` – Lokalisierte Episoden- & Cast-Daten von TMDB (z. B. B99 `de-DE`)
+- `fetch-tvmaze-fallback.ps1` – Offline-Fallback aus TVMaze (`data/<showId>/fallback-episodes.json`)
 - `fetch-imdb-ratings` – Offizielle IMDb-Episoden-Ratings (`datasets.imdbws.com`)
-- `build-friends-subplots` – A/B-Plot-Extraktion aus TVMaze + TMDB
+- `build-friends-subplots` / `build-subplots.ps1` – A/B-Plot-Extraktion aus TVMaze + TMDB
 
 ## Lokal starten & Deployment
 

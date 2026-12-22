@@ -114,13 +114,15 @@
   gap: 0.25rem;
 }
 
-.coffee-cup {
+.coffee-cup,
+.life-icon {
   width: 24px;
   height: 24px;
   transition: transform 0.2s ease, opacity 0.25s ease;
 }
 
-.coffee-cup.is-lost {
+.coffee-cup.is-lost,
+.life-icon.is-lost {
   opacity: 0.22;
   transform: scale(0.86);
 }
@@ -1257,6 +1259,61 @@
   align-content: stretch;
 }
 
+.characters-grid-side.is-count-5 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.characters-grid-side.is-count-7 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.characters-grid-side.is-count-7 .character-btn-compact {
+  min-height: 98px;
+  padding: 0.55rem 0.35rem 0.5rem;
+}
+
+.characters-grid-side.is-count-7 .character-avatar {
+  width: 50px;
+  height: 50px;
+}
+
+.characters-grid-side.is-count-7 .character-name {
+  font-size: 0.82rem;
+}
+
+/* Show-specific torn quote pads */
+.quote-pad-b99 {
+  background-color: #FAF8F0;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 31px,
+    rgba(30, 78, 121, 0.12) 31px,
+    rgba(30, 78, 121, 0.12) 32px
+  );
+}
+
+.quote-pad-b99 .quote-note-tape {
+  background: rgba(244, 196, 48, 0.82);
+  border-color: rgba(20, 38, 56, 0.45);
+}
+
+.quote-pad-himym {
+  background-color: #FFFBF1;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 31px,
+    rgba(30, 92, 69, 0.12) 31px,
+    rgba(30, 92, 69, 0.12) 32px
+  );
+}
+
+.quote-pad-himym .quote-note-tape {
+  background: rgba(43, 108, 176, 0.35);
+  border-color: rgba(47, 29, 22, 0.35);
+}
+
 .character-btn-compact {
   padding: 0.65rem 0.45rem 0.6rem;
   min-height: 102px;
@@ -1404,7 +1461,9 @@
     grid-template-columns: 1fr;
   }
 
-  .characters-grid-side {
+  .characters-grid-side,
+  .characters-grid-side.is-count-5,
+  .characters-grid-side.is-count-7 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }

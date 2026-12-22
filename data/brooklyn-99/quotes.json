@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "jake-01",
+    "quote": "Cool, cool, cool, cool, cool. Kein Zweifel, kein Zweifel, kein Zweifel.",
+    "speaker": "jake",
+    "season": 5,
+    "episode": 14,
+    "difficulty": "easy",
+    "context": "Nervöses Schnellfeuer-Mantra jedes Mal, wenn ein Fall völlig außer Kontrolle gerät.",
+    "curated": true
+  },
+  {
+    "id": "jake-02",
+    "quote": "Titel deines Sex-Tapes!",
+    "speaker": "jake",
+    "season": 1,
+    "episode": 14,
+    "difficulty": "easy",
+    "context": "Der wohl berühmteste Running-Gag des 99. Reviers auf jede zweideutige Aussage.",
+    "curated": true
+  },
+  {
+    "id": "jake-03",
+    "quote": "Noice! Toit! Smoit!",
+    "speaker": "jake",
+    "season": 3,
+    "episode": 11,
+    "difficulty": "easy",
+    "context": "Begeisterungs-Kombo, sobald ein Plan (oder eine Hochzeit) perfekt sitzt.",
+    "curated": true
+  },
+  {
+    "id": "jake-04",
+    "quote": "Halloween Heist ist das Beste am Jahr — ich bin der ultimative Detective/Genius!",
+    "speaker": "jake",
+    "season": 1,
+    "episode": 6,
+    "difficulty": "easy",
+    "context": "Jährlicher Ehrenkampf um die Krone des Reviers.",
+    "curated": true
+  },
+  {
+    "id": "jake-05",
+    "quote": "Das ist mein absoluter Lieblingsfilm! Stirb Langsam hat mein Leben gerettet!",
+    "speaker": "jake",
+    "season": 1,
+    "episode": 10,
+    "difficulty": "easy",
+    "context": "Ewig währende Begeisterung für John McClane und das Nakatomi Plaza.",
+    "curated": true
+  },
+  {
+    "id": "jake-06",
+    "quote": "Sag mir warum! — Aber ich will's nie wieder hören! Nummer fünf hat meinen Bruder umgebracht!",
+    "speaker": "jake",
+    "season": 5,
+    "episode": 17,
+    "difficulty": "easy",
+    "context": "Die legendärste Gegenüberstellung in der TV-Geschichte zu einem Backstreet-Boys-Hit.",
+    "curated": true
+  },
+  {
+    "id": "jake-07",
+    "quote": "Ich schulde meinem Vermieter, meinem Zahnarzt und meinem Bauchgefühl noch ungefähr siebzehntausend Dollar.",
+    "speaker": "jake",
+    "season": 2,
+    "episode": 3,
+    "difficulty": "medium",
+    "context": "Beiläufiges Eingeständnis über katastrophale Finanzen.",
+    "curated": true
+  },
+  {
+    "id": "jake-08",
+    "quote": "Das war der beste Einsatz überhaupt — und ich hab ihn fast im Jogginganzug geklärt.",
+    "speaker": "jake",
+    "season": 1,
+    "episode": 4,
+    "difficulty": "medium",
+    "context": "Typischer Übermut direkt nach einem chaotischen Zugriff.",
+    "curated": true
+  },
+  {
+    "id": "jake-09",
+    "quote": "Okay, ich geb zu: Meine Krawatte war die ganze Zeit eigentlich ein langer Socken.",
+    "speaker": "jake",
+    "season": 1,
+    "episode": 1,
+    "difficulty": "medium",
+    "context": "Lässige Einstellung zur Dienstkleidung gleich zu Beginn der Serie.",
+    "curated": true
+  },
+  {
+    "id": "jake-10",
+    "quote": "Mein Arzt hat gesagt, alle meine Blutwerte sind im roten Bereich — aber ich hab noch nie ein Gemüse probiert und lebe noch!",
+    "speaker": "jake",
+    "season": 2,
+    "episode": 16,
+    "difficulty": "medium",
+    "context": "Absurde Ernährungstheorie rund um Orangensoda und Gummibärchen.",
+    "curated": true
+  },
+  {
+    "id": "jake-11",
+    "quote": "Wir nennen das eine strategische Rückwärts-Ermittlung. Klingt schlauer als 'ich hab die Spur verloren'.",
+    "speaker": "jake",
+    "season": 3,
+    "episode": 6,
+    "difficulty": "medium",
+    "context": "Ausrede mitten im Verhörraum.",
+    "curated": true
+  },
+  {
+    "id": "jake-12",
+    "quote": "Der Pontiac-Bandit ist vielleicht mein Erzfeind, aber ehrlich gesagt singen wir verdammt gut zusammen.",
+    "speaker": "jake",
+    "season": 2,
+    "episode": 10,
+    "difficulty": "medium",
+    "context": "Die absurde Hassliebe zu einem charmanten Autodieb.",
+    "curated": true
+  },
+  {
+    "id": "jake-13",
+    "quote": "Achtung, Spoiler: Ich habe den Verdächtigen nicht nur geschnappt, ich habe auch eine perfekte Schlagzeile erfunden.",
+    "speaker": "jake",
+    "season": 2,
+    "episode": 19,
+    "difficulty": "medium",
+    "context": "Vorliebe für dramatische Kino-Auftritte bei Festnahmen.",
+    "curated": true
+  },
+  {
+    "id": "jake-14",
+    "quote": "Ich hab die ganze Nacht im Beweismittelraum übernachtet, weil das Luftmatratzen-Feeling einfach echt ist.",
+    "speaker": "jake",
+    "season": 1,
+    "episode": 17,
+    "difficulty": "hard",
+    "context": "Typische Mischung aus Ehrgeiz und völlig fehlendem Alltags-Erwachsensein.",
+    "curated": true
+  },
+  {
+    "id": "jake-15",
+    "quote": "Das ist wie ein echter Cop-Film aus den Neunzigern — nur mit schlechterer Kaffeemaschine.",
+    "speaker": "jake",
+    "season": 3,
+    "episode": 14,
+    "difficulty": "hard",
+    "context": "Kommentar bei einer verregneten Observation im Auto.",
+    "curated": true
+  },
+  {
+    "id": "jake-16",
+    "quote": "Sag bloß nicht, ich hätte keinen Plan. Ich habe einen Ordner — okay, einen Bierdeckel mit drei Pfeilen.",
+    "speaker": "jake",
+    "season": 4,
+    "episode": 9,
+    "difficulty": "hard",
+    "context": "Chaos-Taktik kurz vor einer Razzia.",
+    "curated": true
+  },
+  {
+    "id": "jake-17",
+    "quote": "Wenn ich das Zeugnis des Bäckers knacke, kriege ich endlich das goldene Klebchen auf meine Akte.",
+    "speaker": "jake",
+    "season": 2,
+    "episode": 7,
+    "difficulty": "hard",
+    "context": "Verspielter Ehrgeiz beim Aufklären eines kleinen Falls.",
+    "curated": true
+  },
+  {
+    "id": "jake-18",
+    "quote": "Ich habe meinen Wecker sechs Mal überhört, aber meinen Instinkt? Den überhöre ich nie.",
+    "speaker": "jake",
+    "season": 4,
+    "episode": 15,
+    "difficulty": "hard",
+    "context": "Selbstsicherer Spruch nach zu spätem Erscheinen beim Morgenappell.",
+    "curated": true
+  },
+  {
+    "id": "jake-19",
+    "quote": "Manchmal ist erwachsen werden einfach nur lernen, wann man seinen eigenen Spruch runterschlucken muss.",
+    "speaker": "jake",
+    "season": 8,
+    "episode": 9,
+    "difficulty": "hard",
+    "context": "Reifer Moment auf dem Weg zur großen Entscheidung in der letzten Staffel.",
+    "curated": true
+  },
+  {
+    "id": "jake-20",
+    "quote": "Ich schwöre beim ungeschnittenen Director's Cut, ich war's nicht — außer es war lustig, dann war's definitiv ich.",
+    "speaker": "jake",
+    "season": 6,
+    "episode": 11,
+    "difficulty": "hard",
+    "context": "Freche Verteidigung bei einem Streich im Pausenraum.",
+    "curated": true
+  },
+  {
+    "id": "amy-01",
+    "quote": "Oh Mama! Das riecht nach einem frisch laminierten Drei-Farben-Ordner!",
+    "speaker": "amy",
+    "season": 3,
+    "episode": 10,
+    "difficulty": "easy",
+    "context": "Unverkennbare Begeisterung für perfekte Büromaterial-Ordnung.",
+    "curated": true
+  },
+  {
+    "id": "amy-02",
+    "quote": "Ich habe ein Inhaltsverzeichnis für meine Inhaltsverzeichnisse angelegt. Und ja, es ist farbcodiert.",
+    "speaker": "amy",
+    "season": 2,
+    "episode": 11,
+    "difficulty": "easy",
+    "context": "Vollblut-Perfektionistin am Schreibtisch des 99. Reviers.",
+    "curated": true
+  },
+  {
+    "id": "amy-03",
+    "quote": "Ich bin der ultimative Detective/Genius — und ich hab sogar eine Checkliste für diesen Sieg!",
+    "speaker": "amy",
+    "season": 3,
+    "episode": 5,
+    "difficulty": "easy",
+    "context": "Triumph in der legendären dritten Halloween-Wette.",
+    "curated": true
+  },
+  {
+    "id": "amy-04",
+    "quote": "Wie kannst du das einfach ohne Registerkarten abheften?! Das ist ein Verbrechen gegen die Aktenkunde!",
+    "speaker": "amy",
+    "season": 1,
+    "episode": 12,
+    "difficulty": "easy",
+    "context": "Entsetzen angesichts eines unordentlichen Kollegen-Ordners.",
+    "curated": true
+  },
+  {
+    "id": "amy-05",
+    "quote": "Diese Hochzeit wird nicht bloß schön — sie wird nach ISO-Norm durchgetaktet!",
+    "speaker": "amy",
+    "season": 5,
+    "episode": 22,
+    "difficulty": "easy",
+    "context": "Eiserner Planungseifer kurz vor dem großen Tag.",
+    "curated": true
+  },
+  {
+    "id": "amy-06",
+    "quote": "Vier Drinks machen mich ehrlich. Fünf machen mich albern. Sechs? Davon reden wir hier im Revier nicht.",
+    "speaker": "amy",
+    "season": 2,
+    "episode": 12,
+    "difficulty": "easy",
+    "context": "Die berühmte interne Trink-Skala beim Strandausflug.",
+    "curated": true
+  },
+  {
+    "id": "amy-07",
+    "quote": "Ich habe acht Brüder — glaubst du ernsthaft, ich hab Angst vor einem einfachen Büro-Wettbewerb?",
+    "speaker": "amy",
+    "season": 1,
+    "episode": 8,
+    "difficulty": "medium",
+    "context": "Verweis auf die extrem ehrgeizige Familie zu Hause.",
+    "curated": true
+  },
+  {
+    "id": "amy-08",
+    "quote": "Mein neues Parfüm? Es heißt 'Geruch eines frisch geöffneten Büroschranks'.",
+    "speaker": "amy",
+    "season": 4,
+    "episode": 6,
+    "difficulty": "medium",
+    "context": "Selbstironischer Nerd-Witz im Pausenraum.",
+    "curated": true
+  },
+  {
+    "id": "amy-09",
+    "quote": "Bitte hör auf, während der Besprechung auf dem Stuhl zu wippen — meine Nervosität hat bereits Stufe Gelb erreicht.",
+    "speaker": "amy",
+    "season": 2,
+    "episode": 4,
+    "difficulty": "medium",
+    "context": "Leicht panischer Hang zu Regeln und Ordnung.",
+    "curated": true
+  },
+  {
+    "id": "amy-10",
+    "quote": "Ich habe mir gerade die Dienstprüfung als Einschlafhilfe laut vorgelesen. Es war herrlich entspannend.",
+    "speaker": "amy",
+    "season": 5,
+    "episode": 3,
+    "difficulty": "medium",
+    "context": "Vorbereitung auf die Sergeant-Beförderung.",
+    "curated": true
+  },
+  {
+    "id": "amy-11",
+    "quote": "Nur weil du das Wort 'Spontanität' benutzt, heißt das nicht, dass wir keine Tabelle anlegen können.",
+    "speaker": "amy",
+    "season": 3,
+    "episode": 15,
+    "difficulty": "medium",
+    "context": "Kompromissversuch vor einem gemeinsamen Urlaub.",
+    "curated": true
+  },
+  {
+    "id": "amy-12",
+    "quote": "Ich habe das Rauchen aufgegeben, also darf ich jetzt fünfmal am Tag wütend eine Büroklammer verbiegen.",
+    "speaker": "amy",
+    "season": 2,
+    "episode": 8,
+    "difficulty": "medium",
+    "context": "Leicht gereizter Entzug während eines Einsatzes.",
+    "curated": true
+  },
+  {
+    "id": "amy-13",
+    "quote": "Mein Mentor lobt mich selten, aber neulich hat er gesagt 'Akzeptabel'. Ich habe es mir eingerahmt.",
+    "speaker": "amy",
+    "season": 1,
+    "episode": 14,
+    "difficulty": "medium",
+    "context": "Stolz über das kleinste denkbare Kompliment des Captains.",
+    "curated": true
+  },
+  {
+    "id": "amy-14",
+    "quote": "Du denkst, ich kann nicht tanzen? Ich hab drei Jahre lang Synchron-Stepptanz mit meiner Cousine trainiert!",
+    "speaker": "amy",
+    "season": 4,
+    "episode": 12,
+    "difficulty": "hard",
+    "context": "Stolze Verteidigung der legendären Dorky-Tanzbewegungen.",
+    "curated": true
+  },
+  {
+    "id": "amy-15",
+    "quote": "Eine gute Fußnote rettet jeden Bericht. Eine schlechte ruiniert mir den ganzen Dienstag.",
+    "speaker": "amy",
+    "season": 3,
+    "episode": 19,
+    "difficulty": "hard",
+    "context": "Pedantischer Blick auf Polizeiprotokolle.",
+    "curated": true
+  },
+  {
+    "id": "amy-16",
+    "quote": "Falls irgendjemand meinen grünen Textmarker angerührt hat — die Ermittlungen laufen bereits.",
+    "speaker": "amy",
+    "season": 2,
+    "episode": 17,
+    "difficulty": "hard",
+    "context": "Bürokrieg im kleinsten Maßstab.",
+    "curated": true
+  },
+  {
+    "id": "amy-17",
+    "quote": "Kreuzworträtsel sind kein Hobby, sie sind geistiges Krafttraining — besonders sonntags.",
+    "speaker": "amy",
+    "season": 4,
+    "episode": 18,
+    "difficulty": "hard",
+    "context": "Typische Begeisterung für ein sehr ruhiges Wochenende.",
+    "curated": true
+  },
+  {
+    "id": "amy-18",
+    "quote": "Ich schwöre, ich bin ganz ruhig. Mein Puls schlägt nur genau 132 Mal pro Minute vor lauter Vorfreude auf die Statistik.",
+    "speaker": "amy",
+    "season": 6,
+    "episode": 4,
+    "difficulty": "hard",
+    "context": "Übereifer vor einer wichtigen Präsentation im Konferenzraum.",
+    "curated": true
+  },
+  {
+    "id": "amy-19",
+    "quote": "Verwechsel meine Höflichkeit nicht mit Schwäche — ich weiß, wie man einen Gegner in drei Zügen aus der Akte kegelt.",
+    "speaker": "amy",
+    "season": 7,
+    "episode": 11,
+    "difficulty": "hard",
+    "context": "Ehrgeiziger Konter als Sergeant.",
+    "curated": true
+  },
+  {
+    "id": "amy-20",
+    "quote": "Wenn wir diese Schicht reibungslos beenden, gönn ich mir ein extralanges Kapitel über Verwaltungsrecht.",
+    "speaker": "amy",
+    "season": 5,
+    "episode": 8,
+    "difficulty": "hard",
+    "context": "Belohnungsidee, über die alle Kollegen nur den Kopf schütteln.",
+    "curated": true
+  },
+  {
+    "id": "holt-01",
+    "quote": "Genugtuung!",
+    "speaker": "holt",
+    "season": 5,
+    "episode": 8,
+    "difficulty": "easy",
+    "context": "Einsilbiger Triumphschrei nach einem riesigen Ballonbogen-Moment.",
+    "curated": true
+  },
+  {
+    "id": "holt-02",
+    "quote": "Knochen?! Wie kannst du es wagen, ein solches Wort in meinem Büro auszusprechen?!",
+    "speaker": "holt",
+    "season": 4,
+    "episode": 8,
+    "difficulty": "easy",
+    "context": "Legendenhafter Wutausbruch nach einem einzigen unbedachten Rat über das Privatleben.",
+    "curated": true
+  },
+  {
+    "id": "holt-03",
+    "quote": "Heißer Scheiß!",
+    "speaker": "holt",
+    "season": 2,
+    "episode": 17,
+    "difficulty": "easy",
+    "context": "Völlig unerwarteter Gefühlsausbruch aus steinerner Miene.",
+    "curated": true
+  },
+  {
+    "id": "holt-04",
+    "quote": "Jedes Mal, wenn jemand aufsteht und sagt, wer er wirklich ist, wird die Welt ein kleines Stück interessanter.",
+    "speaker": "holt",
+    "season": 5,
+    "episode": 10,
+    "difficulty": "easy",
+    "context": "Einer der bewegendsten Sätze der gesamten Serie nach einem offenen Geständnis.",
+    "curated": true
+  },
+  {
+    "id": "holt-05",
+    "quote": "Ich bin wütend. Das erkennen Sie daran, dass sich mein rechter Mundwinkel um zwei Millimeter gesenkt hat.",
+    "speaker": "holt",
+    "season": 1,
+    "episode": 15,
+    "difficulty": "easy",
+    "context": "Typisch trockene Selbstbeschreibung der eigenen Mimik.",
+    "curated": true
+  },
+  {
+    "id": "holt-06",
+    "quote": "Das ist nicht Cheddar! Das ist nur irgendeine gewöhnliche Töle!",
+    "speaker": "holt",
+    "season": 5,
+    "episode": 4,
+    "difficulty": "easy",
+    "context": "Empörung, als der falsche Corgi präsentiert wird.",
+    "curated": true
+  },
+  {
+    "id": "holt-07",
+    "quote": "Wuntch ist tot! Hiss die Fahnen, gib die Ballons frei — der Teufel ist endlich abgetreten!",
+    "speaker": "holt",
+    "season": 7,
+    "episode": 7,
+    "difficulty": "medium",
+    "context": "Erbitterte Rivalität über den Tod hinaus.",
+    "curated": true
+  },
+  {
+    "id": "holt-08",
+    "quote": "Mein Lieblingsfrühstück ist ein ungesalzener Toast und ein Glas lauwarmes Wasser. Sehr aufregend.",
+    "speaker": "holt",
+    "season": 1,
+    "episode": 11,
+    "difficulty": "medium",
+    "context": "Stoische Begeisterung für kulinarische Askese.",
+    "curated": true
+  },
+  {
+    "id": "holt-09",
+    "quote": "Das ist ein Marschflugkörper voller Sarkasmus — ich habe gerade tatsächlich gelacht.",
+    "speaker": "holt",
+    "season": 2,
+    "episode": 2,
+    "difficulty": "medium",
+    "context": "Völlig ausdruckslose Feststellung von guter Laune.",
+    "curated": true
+  },
+  {
+    "id": "holt-10",
+    "quote": "Ich habe einen Ballonbogen gebaut. Sie ist nicht einfach nur dekoriert — sie ist prächtig.",
+    "speaker": "holt",
+    "season": 4,
+    "episode": 11,
+    "difficulty": "medium",
+    "context": "Unerwartet leidenschaftliche Liebe für eine sehr spezifische Deko.",
+    "curated": true
+  },
+  {
+    "id": "holt-11",
+    "quote": "Scherze sind im Dienst nur dann zulässig, wenn sie grammatikalisch korrekt und faktisch unanfechtbar sind.",
+    "speaker": "holt",
+    "season": 1,
+    "episode": 7,
+    "difficulty": "medium",
+    "context": "Strenge Vorstellung von Humor im Morgenappell.",
+    "curated": true
+  },
+  {
+    "id": "holt-12",
+    "quote": "Das Leben ist ein endloser Strom von Enttäuschungen, gelegentlich unterbrochen von gutem klassischen Fagott-Spiel.",
+    "speaker": "holt",
+    "season": 3,
+    "episode": 12,
+    "difficulty": "medium",
+    "context": "Kulturverliebter Seitenhieb im Büro.",
+    "curated": true
+  },
+  {
+    "id": "holt-13",
+    "quote": "Meine Stimme bleibt ruhig, weil Panik die Effizienz senkt. Und weil ich diese Musik sehr mag.",
+    "speaker": "holt",
+    "season": 2,
+    "episode": 19,
+    "difficulty": "medium",
+    "context": "Trockene Souveränität mitten im Chaos.",
+    "curated": true
+  },
+  {
+    "id": "holt-14",
+    "quote": "Ich lüge nicht gern, aber wenn es um ein verbotenes Straßenrennen im Bezirk geht, mache ich eine streng kontrollierte Ausnahme.",
+    "speaker": "holt",
+    "season": 3,
+    "episode": 21,
+    "difficulty": "hard",
+    "context": "Unerwarteter Pragmatismus in brenzliger Lage.",
+    "curated": true
+  },
+  {
+    "id": "holt-15",
+    "quote": "Ich habe den Begriff 'Krass' dreimal hintereinander gehört. Bitte reichen Sie mir ein Wörterbuch.",
+    "speaker": "holt",
+    "season": 2,
+    "episode": 9,
+    "difficulty": "hard",
+    "context": "Unverständnis gegenüber moderner Umgangssprache.",
+    "curated": true
+  },
+  {
+    "id": "holt-16",
+    "quote": "Mein Mann und ich diskutierten zwei Stunden über die ideale Raumtemperatur. Es war eine leidenschaftliche Debatte.",
+    "speaker": "holt",
+    "season": 4,
+    "episode": 17,
+    "difficulty": "hard",
+    "context": "Liebevoll trockener Einblick ins gemeinsame Eheleben.",
+    "curated": true
+  },
+  {
+    "id": "holt-17",
+    "quote": "Der Unterschied zwischen einer Krawatte und einer Fliege ist schlichtweg eine Frage der Würde.",
+    "speaker": "holt",
+    "season": 1,
+    "episode": 21,
+    "difficulty": "hard",
+    "context": "Unerschütterliche Haltung zur Garderobe.",
+    "curated": true
+  },
+  {
+    "id": "holt-18",
+    "quote": "Ich werde diesen Raum verlassen und mich für exakt vier Minuten über eine schiefe Jalousie ärgern.",
+    "speaker": "holt",
+    "season": 6,
+    "episode": 6,
+    "difficulty": "hard",
+    "context": "Exakt durchgetakteter Ärger.",
+    "curated": true
+  },
+  {
+    "id": "holt-19",
+    "quote": "Wenn du das 'Meisterwerk' nennst, dann habe ich den Humor eines Holzbalkens — und den schätze ich sehr.",
+    "speaker": "holt",
+    "season": 5,
+    "episode": 16,
+    "difficulty": "hard",
+    "context": "Vernichtendes Urteil in eiskalter Höflichkeit.",
+    "curated": true
+  },
+  {
+    "id": "holt-20",
+    "quote": "Es ist ein trauriger Tag für das Recht — aber ein überaus erfreulicher Tag für meine Sammlung alter Stadtpläne.",
+    "speaker": "holt",
+    "season": 7,
+    "episode": 9,
+    "difficulty": "hard",
+    "context": "Sehr spezifische Leidenschaft für historische Kartografie.",
+    "curated": true
+  },
+  {
+    "id": "rosa-01",
+    "quote": "Ich habe Arlo erst seit anderthalb Tagen, aber wenn ihm etwas passiert, bringe ich alle in diesem Raum um und dann mich selbst.",
+    "speaker": "rosa",
+    "season": 3,
+    "episode": 12,
+    "difficulty": "easy",
+    "context": "Legendäre Liebeserklärung an einen winzigen Hundewelpen.",
+    "curated": true
+  },
+  {
+    "id": "rosa-02",
+    "quote": "Niemand weiß, wo ich wohne. Nicht mal mein Paketbote. So soll es bleiben.",
+    "speaker": "rosa",
+    "season": 2,
+    "episode": 13,
+    "difficulty": "easy",
+    "context": "Konsequente Geheimhaltung des gesamten Privatlebens.",
+    "curated": true
+  },
+  {
+    "id": "rosa-03",
+    "quote": "Hör auf zu lächeln. Das macht mich nervös.",
+    "speaker": "rosa",
+    "season": 1,
+    "episode": 9,
+    "difficulty": "easy",
+    "context": "Trockene Warnung an einen viel zu gut gelaunten Kollegen.",
+    "curated": true
+  },
+  {
+    "id": "rosa-04",
+    "quote": "Ich hab immer mindestens drei Messer dabei. Keine Sorge, das größte ist bloß für Äpfel.",
+    "speaker": "rosa",
+    "season": 1,
+    "episode": 13,
+    "difficulty": "easy",
+    "context": "Einschüchternder Alltags-Hinweis im Verhörraum.",
+    "curated": true
+  },
+  {
+    "id": "rosa-05",
+    "quote": "Ich bin ein Mensch wie jeder andere — nur ohne Geduld für Smalltalk und mit besserer Lederjacke.",
+    "speaker": "rosa",
+    "season": 2,
+    "episode": 6,
+    "difficulty": "easy",
+    "context": "Cooler Konter im Pausenraum.",
+    "curated": true
+  },
+  {
+    "id": "rosa-06",
+    "quote": "Was ich in meinem Urlaub mache? Ich repariere mein Motorrad und rede vier Tage mit niemandem. Perfekt.",
+    "speaker": "rosa",
+    "season": 3,
+    "episode": 17,
+    "difficulty": "easy",
+    "context": "Traumvorstellung von Erholung.",
+    "curated": true
+  },
+  {
+    "id": "rosa-07",
+    "quote": "Ich war früher auf einer Ballettschule, und ja, ich kann dir immer noch mit einer Pirouette das Schienbein brechen.",
+    "speaker": "rosa",
+    "season": 2,
+    "episode": 15,
+    "difficulty": "medium",
+    "context": "Überraschendes Geständnis über eine sehr elegante Vergangenheit.",
+    "curated": true
+  },
+  {
+    "id": "rosa-08",
+    "quote": "Meine Nachbarn halten mich für eine freundliche Blumenhändlerin namens Emily Goldfinch. Lasst das bloß so.",
+    "speaker": "rosa",
+    "season": 3,
+    "episode": 9,
+    "difficulty": "medium",
+    "context": "Genialer Doppelleben-Trick zur absoluten Anonymität.",
+    "curated": true
+  },
+  {
+    "id": "rosa-09",
+    "quote": "Das beste Mittel gegen Herzschmerz? Axtwerfen und ein wirklich guter dunkler Humor.",
+    "speaker": "rosa",
+    "season": 4,
+    "episode": 14,
+    "difficulty": "medium",
+    "context": "Praktischer Lebensrat auf eigene Art.",
+    "curated": true
+  },
+  {
+    "id": "rosa-10",
+    "quote": "Wenn du noch einmal 'Gruppenumarmung' sagst, zeige ich dir, wie man sich einen Ellenbogen auskugelt.",
+    "speaker": "rosa",
+    "season": 1,
+    "episode": 19,
+    "difficulty": "medium",
+    "context": "Klare Ablehnung von Team-Building-Kitsch.",
+    "curated": true
+  },
+  {
+    "id": "rosa-11",
+    "quote": "Ich mag Nancy Meyers-Filme. Aber wenn du das je einem Kollegen erzählst, lösche ich deine Existenz.",
+    "speaker": "rosa",
+    "season": 3,
+    "episode": 19,
+    "difficulty": "medium",
+    "context": "Heimliches Faible für überraschend warme Liebeskomödien.",
+    "curated": true
+  },
+  {
+    "id": "rosa-12",
+    "quote": "Mein Vater sagt immer, Gefühle sind wie alte Reifen: man lagert sie im Keller und guckt nie hin.",
+    "speaker": "rosa",
+    "season": 5,
+    "episode": 10,
+    "difficulty": "medium",
+    "context": "Trockener Humor vor einem wichtigen Gespräch mit der Familie.",
+    "curated": true
+  },
+  {
+    "id": "rosa-13",
+    "quote": "Ich habe geweint. Einmal. Im Jahr 2003. Es war schrecklich.",
+    "speaker": "rosa",
+    "season": 2,
+    "episode": 21,
+    "difficulty": "medium",
+    "context": "Kurze Rückschau auf die einzige bekannte Träne.",
+    "curated": true
+  },
+  {
+    "id": "rosa-14",
+    "quote": "Ich trage Schwarz, weil es jede Emotion ausdrückt — von 'geh mir aus dem Weg' bis 'vielleicht ganz nett'.",
+    "speaker": "rosa",
+    "season": 1,
+    "episode": 16,
+    "difficulty": "hard",
+    "context": "Minimalistische Modephilosophie.",
+    "curated": true
+  },
+  {
+    "id": "rosa-15",
+    "quote": "Gib mir die Akte, den Schlüssel zum Van und zwanzig Minuten. Den Rest kläre ich allein.",
+    "speaker": "rosa",
+    "season": 4,
+    "episode": 19,
+    "difficulty": "hard",
+    "context": "Direkte Art bei einer kniffligen Ermittlung.",
+    "curated": true
+  },
+  {
+    "id": "rosa-16",
+    "quote": "Manchmal vermisse ich es gar nicht, immer die Härteste im Raum zu sein — nur wenn die Heizung wieder ausfällt.",
+    "speaker": "rosa",
+    "season": 6,
+    "episode": 9,
+    "difficulty": "hard",
+    "context": "Knappe Bemerkung im eisigen Revierbüro.",
+    "curated": true
+  },
+  {
+    "id": "rosa-17",
+    "quote": "Das Urteil war unfair, also hab ich die Kündigung auf den Tisch gelegt und eine eigene Ermittlungsarbeit begonnen.",
+    "speaker": "rosa",
+    "season": 8,
+    "episode": 1,
+    "difficulty": "hard",
+    "context": "Konsequenter Schritt zu Beginn der finalen Staffel.",
+    "curated": true
+  },
+  {
+    "id": "rosa-18",
+    "quote": "Ein gutes Geheimnis hält länger als die meisten Beziehungen. Und es verlangt nie nach einem gemeinsamen Konto.",
+    "speaker": "rosa",
+    "season": 5,
+    "episode": 11,
+    "difficulty": "hard",
+    "context": "Zynischer Kommentar am Rande einer Feier.",
+    "curated": true
+  },
+  {
+    "id": "rosa-19",
+    "quote": "Ich hab die ganze Zeit zugehört — aber ich hab mir nebenbei auch überlegt, wie ich den Drucker anzünden könnte.",
+    "speaker": "rosa",
+    "season": 2,
+    "episode": 14,
+    "difficulty": "hard",
+    "context": "Ungeduld während eines langen Briefings.",
+    "curated": true
+  },
+  {
+    "id": "rosa-20",
+    "quote": "Echte Freunde fragen nicht nach deinen Narben. Sie bringen dir eine neue Jacke und schweigen mit dir.",
+    "speaker": "rosa",
+    "season": 7,
+    "episode": 6,
+    "difficulty": "hard",
+    "context": "Seltener, warmer Satz hinter kühler Fassade.",
+    "curated": true
+  },
+  {
+    "id": "terry-01",
+    "quote": "Ich liebe Joghurt! Vor allem den vollfetten Mango-Joghurt — der hat Struktur!",
+    "speaker": "terry",
+    "season": 1,
+    "episode": 2,
+    "difficulty": "easy",
+    "context": "Unbändige Leidenschaft für das wichtigste Milchprodukt im Revier-Kühlschrank.",
+    "curated": true
+  },
+  {
+    "id": "terry-02",
+    "quote": "Ich bin viel zu groß für dieses winzige Auto! Meine Knie lenken gerade das Radio!",
+    "speaker": "terry",
+    "season": 2,
+    "episode": 18,
+    "difficulty": "easy",
+    "context": "Klassischer Größen-Kampf im Einsatzfahrzeug.",
+    "curated": true
+  },
+  {
+    "id": "terry-03",
+    "quote": "Ich hab Zwillinge zu Hause — mich schockiert absolut gar nichts mehr!",
+    "speaker": "terry",
+    "season": 1,
+    "episode": 11,
+    "difficulty": "easy",
+    "context": "Stolzer, leicht übermüdeter Familienvater von Cagney und Lacey.",
+    "curated": true
+  },
+  {
+    "id": "terry-04",
+    "quote": "Nicht mal ein winziges Stück Schoko-Nibs? Meine Muskeln brauchen Glücksgefühle!",
+    "speaker": "terry",
+    "season": 3,
+    "episode": 3,
+    "difficulty": "easy",
+    "context": "Erinnerung an die berühmte Sucht nach knusprigen Kakao-Splittern.",
+    "curated": true
+  },
+  {
+    "id": "terry-05",
+    "quote": "Das hier ist ein Revier, kein Zirkus! ... Okay, ich hab doch mal ein Puppenhaus gebaut, na und?!",
+    "speaker": "terry",
+    "season": 1,
+    "episode": 10,
+    "difficulty": "easy",
+    "context": "Berüchtigte Liebe zu liebevollem Basteln für die Töchter.",
+    "curated": true
+  },
+  {
+    "id": "terry-06",
+    "quote": "Ich hasse Heists! Alles, was danach kommt, ist nur Papierkram und ein kaputter Rücken!",
+    "speaker": "terry",
+    "season": 4,
+    "episode": 5,
+    "difficulty": "easy",
+    "context": "Verzweifelter Aufschrei an jedem 31. Oktober.",
+    "curated": true
+  },
+  {
+    "id": "terry-07",
+    "quote": "Weißt du, wie schwer es ist, einen anständigen Hosenträger in dieser Größe zu finden?",
+    "speaker": "terry",
+    "season": 2,
+    "episode": 14,
+    "difficulty": "medium",
+    "context": "Stolz auf das unverwechselbare Kleidungs-Markenzeichen.",
+    "curated": true
+  },
+  {
+    "id": "terry-08",
+    "quote": "Ich bin ein Sergeant, ich bin ein Vater und ich habe eine Schwäche für wirklich gute Fantasy-Romane!",
+    "speaker": "terry",
+    "season": 3,
+    "episode": 16,
+    "difficulty": "medium",
+    "context": "Ehrliche Beichte über das Lieblingsgenre abseits des Reviers.",
+    "curated": true
+  },
+  {
+    "id": "terry-09",
+    "quote": "Wer hat meinen Spezial-Joghurt aus dem obersten Fach gegessen? Das gibt eine Anhörung!",
+    "speaker": "terry",
+    "season": 2,
+    "episode": 21,
+    "difficulty": "medium",
+    "context": "Der schlimmste denkbare Verrat im Pausenraum.",
+    "curated": true
+  },
+  {
+    "id": "terry-10",
+    "quote": "Diese Bande kostet mich jedes Jahr fünf Jahre Lebenserwartung und zwanzig Minuten meiner Beineinheit.",
+    "speaker": "terry",
+    "season": 1,
+    "episode": 20,
+    "difficulty": "medium",
+    "context": "Seufzer des gutmütigen Aufpassers über das chaotische Team.",
+    "curated": true
+  },
+  {
+    "id": "terry-11",
+    "quote": "Damals im Auslandssemester in Japan hatte ich einen anderen Namen, einen dicken Mantel und null Stress.",
+    "speaker": "terry",
+    "season": 2,
+    "episode": 13,
+    "difficulty": "medium",
+    "context": "Rückblick auf die berühmte alte Zeit in Fernost.",
+    "curated": true
+  },
+  {
+    "id": "terry-12",
+    "quote": "Ich male jetzt wieder. Nichts beruhigt meine Bizeps so sehr wie ein Aquarell von einer ruhigen Wiese.",
+    "speaker": "terry",
+    "season": 3,
+    "episode": 8,
+    "difficulty": "medium",
+    "context": "Verstecktes künstlerisches Talent des Muskelpakets.",
+    "curated": true
+  },
+  {
+    "id": "terry-13",
+    "quote": "Mein Herz schlägt für Gerechtigkeit, für meine Mädchen und für eine absolut makellose Brustpresse.",
+    "speaker": "terry",
+    "season": 4,
+    "episode": 11,
+    "difficulty": "medium",
+    "context": "Typische Mischung aus Herzenswärme und Fitness-Stolz.",
+    "curated": true
+  },
+  {
+    "id": "terry-14",
+    "quote": "Eine Vasektomie ist kein Spaziergang — aber die Angst davor ist offiziell schlimmer als ein Schusswechsel.",
+    "speaker": "terry",
+    "season": 2,
+    "episode": 2,
+    "difficulty": "hard",
+    "context": "Nervöse Beichte vor dem gefürchteten Arzttermin.",
+    "curated": true
+  },
+  {
+    "id": "terry-15",
+    "quote": "Wenn ich schon die ganze Woche Akten sortiere, will ich wenigstens an meinen Schultern stolz sein.",
+    "speaker": "terry",
+    "season": 4,
+    "episode": 16,
+    "difficulty": "hard",
+    "context": "Sportliche Motivation am späten Abend.",
+    "curated": true
+  },
+  {
+    "id": "terry-16",
+    "quote": "Manchmal verliert man den Glauben ans System — aber für meine Töchter steh ich trotzdem jeden Morgen gerade auf.",
+    "speaker": "terry",
+    "season": 4,
+    "episode": 16,
+    "difficulty": "hard",
+    "context": "Ernster, prägender Moment über Rassismus im eigenen Viertel.",
+    "curated": true
+  },
+  {
+    "id": "terry-17",
+    "quote": "Nein, ich hab keine Angst vor Clowns. Ich habe bloß gesunden Respekt vor geschminktem Wahnsinn.",
+    "speaker": "terry",
+    "season": 3,
+    "episode": 20,
+    "difficulty": "hard",
+    "context": "Kleine Schwäche hinter gewaltiger Fassade.",
+    "curated": true
+  },
+  {
+    "id": "terry-18",
+    "quote": "Ich schwöre, ich werde nie wieder ein Fahrrad ohne Helm fahren — ich hab Verpflichtungen als Vater!",
+    "speaker": "terry",
+    "season": 5,
+    "episode": 12,
+    "difficulty": "hard",
+    "context": "Typisch verantwortungsbewusster Einwand gegen Leichtsinn.",
+    "curated": true
+  },
+  {
+    "id": "terry-19",
+    "quote": "Dieses Team macht mich wahnsinnig, aber verdammt noch mal: sie sind meine Familie.",
+    "speaker": "terry",
+    "season": 6,
+    "episode": 18,
+    "difficulty": "hard",
+    "context": "Warmherziges Geständnis nach einem anstrengenden Fall.",
+    "curated": true
+  },
+  {
+    "id": "terry-20",
+    "quote": "Wer ein echtes Sandwich schätzt, kauft sein Brot morgens frisch und schneidet die Rinde niemals ab.",
+    "speaker": "terry",
+    "season": 7,
+    "episode": 4,
+    "difficulty": "hard",
+    "context": "Ruhige Ansage im Pausenraum.",
+    "curated": true
+  },
+  {
+    "id": "boyle-01",
+    "quote": "Es heißt Nikolaj! Nein, nicht Nikolaj — Nikolaj!",
+    "speaker": "boyle",
+    "season": 4,
+    "episode": 7,
+    "difficulty": "easy",
+    "context": "Der wohl berühmteste Aussprache-Tick rund um den geliebten Adoptivsohn.",
+    "curated": true
+  },
+  {
+    "id": "boyle-02",
+    "quote": "Ich habe einen wöchentlichen Pizza-E-Mail-Newsletter! Die Kruste wird nach Klang bewertet!",
+    "speaker": "boyle",
+    "season": 1,
+    "episode": 15,
+    "difficulty": "easy",
+    "context": "Unerschütterliche Foodie-Leidenschaft bis ins letzte Detail.",
+    "curated": true
+  },
+  {
+    "id": "boyle-03",
+    "quote": "Wir sind beste Freunde für immer — und ich hab dir vorsichtshalber schon ein Partner-Tattoo ausgesucht!",
+    "speaker": "boyle",
+    "season": 1,
+    "episode": 18,
+    "difficulty": "easy",
+    "context": "Übertriebene, herzensgute Verehrung für den besten Kumpel im Revier.",
+    "curated": true
+  },
+  {
+    "id": "boyle-04",
+    "quote": "Ja! Ich bin ein stolzes Mitglied der großen Familien-Tradition — wir umarmen uns im Beigefarbenen!",
+    "speaker": "boyle",
+    "season": 2,
+    "episode": 14,
+    "difficulty": "easy",
+    "context": "Stolz auf den wohl merkwürdigsten Familienclan von ganz Brooklyn.",
+    "curated": true
+  },
+  {
+    "id": "boyle-05",
+    "quote": "Wenn es um Saucen geht, bin ich bereit, für die Wahrheit zu sterben. Und ein bisschen Knoblauch.",
+    "speaker": "boyle",
+    "season": 2,
+    "episode": 3,
+    "difficulty": "easy",
+    "context": "Leidenschaftliche Ansprache eines passionierten Hobbykochs.",
+    "curated": true
+  },
+  {
+    "id": "boyle-06",
+    "quote": "Ich habe vor Rührung schon wieder eine Träne im linken Auge — das ist ein wunderbarer Tag für die Liebe!",
+    "speaker": "boyle",
+    "season": 3,
+    "episode": 2,
+    "difficulty": "easy",
+    "context": "Hoffnungsloser Romantiker mit viel zu großem Herzen.",
+    "curated": true
+  },
+  {
+    "id": "boyle-07",
+    "quote": "Das Geheimnis einer guten Brühe ist Geduld, Hingabe und eine Prise völlig unangebrachter Leidenschaft.",
+    "speaker": "boyle",
+    "season": 1,
+    "episode": 17,
+    "difficulty": "medium",
+    "context": "Typisch doppeldeutiger Koch-Kommentar ohne jede Absicht.",
+    "curated": true
+  },
+  {
+    "id": "boyle-08",
+    "quote": "Mein Familien-Sauerteig ist 140 Jahre alt — ich habe ihm sogar ein eigenes kleines Kissen gestrickt.",
+    "speaker": "boyle",
+    "season": 4,
+    "episode": 9,
+    "difficulty": "medium",
+    "context": "Vergötterung der berühmten 'Mutterteig'-Kultur.",
+    "curated": true
+  },
+  {
+    "id": "boyle-09",
+    "quote": "Ich habe dir die Haare gewaschen, weil das einfach die intimste Geste ist, die ein wahrer Freund tun kann.",
+    "speaker": "boyle",
+    "season": 2,
+    "episode": 7,
+    "difficulty": "medium",
+    "context": "Unfreiwillig verstörender Liebesbeweis im Namen der Freundschaft.",
+    "curated": true
+  },
+  {
+    "id": "boyle-10",
+    "quote": "Nenn meinen Food-Blog niemals 'nur ein Hobby'! Ich habe siebzehn treue Abonnenten in Queens!",
+    "speaker": "boyle",
+    "season": 3,
+    "episode": 13,
+    "difficulty": "medium",
+    "context": "Stolz auf das kleine kulinarische Imperium.",
+    "curated": true
+  },
+  {
+    "id": "boyle-11",
+    "quote": "Ich sage 'Ich liebe dich' zu jedem meiner Cousins. Sogar zu dem, der uns neulich das Besteck geklaut hat.",
+    "speaker": "boyle",
+    "season": 3,
+    "episode": 7,
+    "difficulty": "medium",
+    "context": "Familienzusammenhalt auf absolut ungesund hohem Niveau.",
+    "curated": true
+  },
+  {
+    "id": "boyle-12",
+    "quote": "Eine Kugel in den Hintern hat mich damals gelehrt: wahre Tapferkeit trägt eine gepolsterte Unterhose.",
+    "speaker": "boyle",
+    "season": 1,
+    "episode": 11,
+    "difficulty": "medium",
+    "context": "Heldentat mit schmerzhaft peinlichem Andenken.",
+    "curated": true
+  },
+  {
+    "id": "boyle-13",
+    "quote": "Ich habe noch nie etwas so Aufregendes gesehen — und ich hab mal eine echte Trüffelauktion in Turin erlebt!",
+    "speaker": "boyle",
+    "season": 4,
+    "episode": 4,
+    "difficulty": "medium",
+    "context": "Unverwechselbare Begeisterung für Feinkost.",
+    "curated": true
+  },
+  {
+    "id": "boyle-14",
+    "quote": "Das Wort 'Mundgefühl' sollte viel öfter in Polizeiberichten vorkommen. Es beschreibt so viel!",
+    "speaker": "boyle",
+    "season": 2,
+    "episode": 15,
+    "difficulty": "hard",
+    "context": "Lieblingsbegriff eines völlig überdrehten Feinschmeckers.",
+    "curated": true
+  },
+  {
+    "id": "boyle-15",
+    "quote": "Meine Lederjacke ist kein Kostüm, sie ist ein Statement: 'Ich bin gefährlich, aber ich kenne gute Käsesorten'.",
+    "speaker": "boyle",
+    "season": 2,
+    "episode": 1,
+    "difficulty": "hard",
+    "context": "Der legendäre Versuch, richtig cool zu wirken.",
+    "curated": true
+  },
+  {
+    "id": "boyle-16",
+    "quote": "Kein anderer Detective kann so gut einen Lammbraten wenden und gleichzeitig ein Geständnis herausholen.",
+    "speaker": "boyle",
+    "season": 5,
+    "episode": 7,
+    "difficulty": "hard",
+    "context": "Kombination aus Polizeiarbeit und Gourmet-Stolz.",
+    "curated": true
+  },
+  {
+    "id": "boyle-17",
+    "quote": "Wenn ich endlich das Familienerbstück öffne, weint wahrscheinlich mein ganzer Zweig vor Stolz.",
+    "speaker": "boyle",
+    "season": 8,
+    "episode": 7,
+    "difficulty": "hard",
+    "context": "Anspielung auf die legendäre Familien-Wettkampf-Folge in Staffel 8.",
+    "curated": true
+  },
+  {
+    "id": "boyle-18",
+    "quote": "Ich schwöre, ich hab den perfekten Rotwein für diesen Einbruch gewählt — er hat eine herrlich erdige Note.",
+    "speaker": "boyle",
+    "season": 3,
+    "episode": 18,
+    "difficulty": "hard",
+    "context": "Absurder Kommentar während eines Einsatzes.",
+    "curated": true
+  },
+  {
+    "id": "boyle-19",
+    "quote": "Die meisten Menschen unterschätzen die Romantik eines gemeinsam geputzten Knoblauchschälers.",
+    "speaker": "boyle",
+    "season": 4,
+    "episode": 10,
+    "difficulty": "hard",
+    "context": "Typische Vorstellung von einer großen Geste.",
+    "curated": true
+  },
+  {
+    "id": "boyle-20",
+    "quote": "Ehrlich gesagt: Es ist egal, ob ich den Titel hole — Hauptsache, meine besten Freunde halten mir den Rücken frei.",
+    "speaker": "boyle",
+    "season": 6,
+    "episode": 16,
+    "difficulty": "hard",
+    "context": "Treue Seele des gesamten 99. Reviers.",
+    "curated": true
+  },
+  {
+    "id": "gina-01",
+    "quote": "Das Einzige, was ich bin, ist eine Ikone. Der Rest von euch ist bloß Statist in meiner Serie.",
+    "speaker": "gina",
+    "season": 1,
+    "episode": 5,
+    "difficulty": "easy",
+    "context": "Grenzenloses Selbstbewusstsein am Empfangstresen.",
+    "curated": true
+  },
+  {
+    "id": "gina-02",
+    "quote": "Du wurdest gerade reingelegt — trink meinen Zement!",
+    "speaker": "gina",
+    "season": 4,
+    "episode": 11,
+    "difficulty": "easy",
+    "context": "Der berüchtigtste Internet-Streich des gesamten Reviers.",
+    "curated": true
+  },
+  {
+    "id": "gina-03",
+    "quote": "Ich schau nicht auf mein Handy — ich halte nur Kontakt mit meinen zwanzigtausend spirituellen Jüngern.",
+    "speaker": "gina",
+    "season": 2,
+    "episode": 8,
+    "difficulty": "easy",
+    "context": "Verteidigung des ununterbrochenen Social-Media-Betriebs im Büro.",
+    "curated": true
+  },
+  {
+    "id": "gina-04",
+    "quote": "Ich bin der menschliche Gegenwert der Hundert-Prozent-Batterie.",
+    "speaker": "gina",
+    "season": 1,
+    "episode": 21,
+    "difficulty": "easy",
+    "context": "Selbstbeschreibung nach einem grandiosen Ratschlag.",
+    "curated": true
+  },
+  {
+    "id": "gina-05",
+    "quote": "Mein Tanzteam ist heilig. Wenn jemand meinen Takt stört, gibt es keine Gnade.",
+    "speaker": "gina",
+    "season": 2,
+    "episode": 4,
+    "difficulty": "easy",
+    "context": "Leidenschaft für die unvergessliche Crew 'Floorgasm'.",
+    "curated": true
+  },
+  {
+    "id": "gina-06",
+    "quote": "Warum sollte ich laufen, wenn mein Schicksal mich sowieso im großen Stil abholt?",
+    "speaker": "gina",
+    "season": 3,
+    "episode": 11,
+    "difficulty": "easy",
+    "context": "Typisch majestätische Faulheit am Schreibtisch.",
+    "curated": true
+  },
+  {
+    "id": "gina-07",
+    "quote": "Ich spreche nur drei Sprachen: Sarkasmus, fließendes Internet und meine eigene Körpersprache.",
+    "speaker": "gina",
+    "season": 1,
+    "episode": 14,
+    "difficulty": "medium",
+    "context": "Spöttische Bemerkung gegenüber einem zu ernsten Detective.",
+    "curated": true
+  },
+  {
+    "id": "gina-08",
+    "quote": "Natürlich hab ich den Heist gewonnen. Ich war bloß zu lässig, um es allen sofort unter die Nase zu reiben.",
+    "speaker": "gina",
+    "season": 4,
+    "episode": 5,
+    "difficulty": "medium",
+    "context": "Triumph bei der legendären vierten Halloween-Wette.",
+    "curated": true
+  },
+  {
+    "id": "gina-09",
+    "quote": "Ich würde euch gern helfen, aber meine Aura steht heute leider auf 'Nicht stören'.",
+    "speaker": "gina",
+    "season": 2,
+    "episode": 16,
+    "difficulty": "medium",
+    "context": "Elegante Arbeitsverweigerung im Revier.",
+    "curated": true
+  },
+  {
+    "id": "gina-10",
+    "quote": "Psychologie? Ich habe drei Stunden lang mein eigenes Verhalten studiert — Ergebnis: absolut makellos.",
+    "speaker": "gina",
+    "season": 2,
+    "episode": 6,
+    "difficulty": "medium",
+    "context": "Selbstbewusster Einwand während eines Studiums.",
+    "curated": true
+  },
+  {
+    "id": "gina-11",
+    "quote": "Wenn ich ein Tier wäre, wär ich ein Wolf. Ein wirklich modischer Wolf mit WLAN.",
+    "speaker": "gina",
+    "season": 3,
+    "episode": 4,
+    "difficulty": "medium",
+    "context": "Bizarre Mischung aus Selbstmythos und Großstadt-Zynismus.",
+    "curated": true
+  },
+  {
+    "id": "gina-12",
+    "quote": "Verlass dich niemals auf einen Mann, der seine E-Mails mit 'Beste Grüße' unterschreibt.",
+    "speaker": "gina",
+    "season": 3,
+    "episode": 15,
+    "difficulty": "medium",
+    "context": "Knackige Lebensweisheit aus dem Empfangsbüro.",
+    "curated": true
+  },
+  {
+    "id": "gina-13",
+    "quote": "Dieser Hoodie ist meine Rüstung. Darunter bin ich noch mächtiger.",
+    "speaker": "gina",
+    "season": 4,
+    "episode": 3,
+    "difficulty": "medium",
+    "context": "Stil-Statement mit eigenwilligem Humor.",
+    "curated": true
+  },
+  {
+    "id": "gina-14",
+    "quote": "Ich hab mal versehentlich einen ganzen Raum zum Schweigen gebracht, nur indem ich eine Augenbraue gehoben hab.",
+    "speaker": "gina",
+    "season": 2,
+    "episode": 19,
+    "difficulty": "hard",
+    "context": "Dramatische Selbstinszenierung vor einer Besprechung.",
+    "curated": true
+  },
+  {
+    "id": "gina-15",
+    "quote": "Wenn mein Leben eine Doku wäre, bräuchte ich einen besseren Soundtrack und viel weniger Papierkram.",
+    "speaker": "gina",
+    "season": 1,
+    "episode": 18,
+    "difficulty": "hard",
+    "context": "Sarkastischer Kommentar zwischen zwei Telefonaten.",
+    "curated": true
+  },
+  {
+    "id": "gina-16",
+    "quote": "Ich habe meinen eigenen Abschied im Revier inszeniert wie ein Pop-Konzert. Tränen waren Pflicht.",
+    "speaker": "gina",
+    "season": 6,
+    "episode": 4,
+    "difficulty": "hard",
+    "context": "Unvergesslicher Abgang aus dem 99. Revier in Staffel 6.",
+    "curated": true
+  },
+  {
+    "id": "gina-17",
+    "quote": "Mein Instinkt für Trends ist besser als dein Instinkt für Verdächtige — und dabei trage ich nicht mal eine Marke.",
+    "speaker": "gina",
+    "season": 5,
+    "episode": 5,
+    "difficulty": "hard",
+    "context": "Stichelei gegen die Uniformierten im Bullpen.",
+    "curated": true
+  },
+  {
+    "id": "gina-18",
+    "quote": "Ehrlich gesagt? Ich mag jeden von euch heimlich ein kleines bisschen. Löscht sofort diese Aufnahme!",
+    "speaker": "gina",
+    "season": 6,
+    "episode": 4,
+    "difficulty": "hard",
+    "context": "Seltener ehrlicher Moment kurz vor dem Abschied.",
+    "curated": true
+  },
+  {
+    "id": "gina-19",
+    "quote": "Ein echter Star bittet nicht um Erlaubnis — ein echter Star schickt einfach eine Sprachnachricht ohne Punkt und Komma.",
+    "speaker": "gina",
+    "season": 4,
+    "episode": 17,
+    "difficulty": "hard",
+    "context": "Moderne Büro-Philosophie mit Augenzwinkern.",
+    "curated": true
+  },
+  {
+    "id": "gina-20",
+    "quote": "Ich habe diesen Kaffee nur getrunken, weil der Becher perfekt zu meiner Laune passte: eiskalt und teuer.",
+    "speaker": "gina",
+    "season": 3,
+    "episode": 20,
+    "difficulty": "hard",
+    "context": "Trockener Spruch am frühen Morgen im Pausenraum.",
+    "curated": true
+  }
+]

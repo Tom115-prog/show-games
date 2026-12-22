@@ -103,6 +103,7 @@ function renderShowCard(show, { storage, ui }) {
 export function renderHubView(container, { storage, ui }) {
   const activeCount = SHOWS.filter((s) => s.status === 'active').length;
   const previewCount = SHOWS.filter((s) => s.status === 'preview').length;
+  const totalGames = SHOWS.reduce((sum, s) => sum + (Array.isArray(s.games) ? s.games.length : 0), 0);
   const cardsHtml = SHOWS.map((show) => renderShowCard(show, { storage, ui })).join('');
 
   container.innerHTML = `
@@ -125,7 +126,11 @@ export function renderHubView(container, { storage, ui }) {
           <div class="marquee-stats">
             <span class="marquee-chip">🎬 <strong>${SHOWS.length}</strong> Serien-Welten</span>
             <span class="marquee-chip">🟢 <strong>${activeCount}</strong> sofort spielbar</span>
-            <span class="marquee-chip">🎨 <strong>${previewCount}</strong> Design-Vorschauen</span>
+            ${
+              previewCount > 0
+                ? `<span class="marquee-chip">🎨 <strong>${previewCount}</strong> Design-Vorschauen</span>`
+                : `<span class="marquee-chip">🎮 <strong>${totalGames}</strong> Minispiele</span>`
+            }
           </div>
         </div>
       </section>

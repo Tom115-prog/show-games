@@ -13,6 +13,9 @@ function getDataSourceMeta(source, episodeCount, stillsCount = 0) {
   if (source === 'live') {
     return { dotClass: '', label: `${episodeCount} Episoden${stillsSuffix} · TVMaze Live` };
   }
+  if (source === 'local') {
+    return { dotClass: '', label: `${episodeCount} Episoden${stillsSuffix} · TMDB (DE)` };
+  }
   if (source === 'cache') {
     return { dotClass: 'is-cache', label: `${episodeCount} Episoden${stillsSuffix} · Im Cache` };
   }
@@ -338,39 +341,119 @@ export function renderShowView(container, { show, showResult, storage, ui, onRef
     `;
   }
 
+  const jokeChips = (show.insideJokes || [])
+    .map((joke) => `<span class="inside-joke-chip">${escapeHtml(joke)}</span>`)
+    .join('');
+
+  const showBannerHtml =
+    show.id === 'brooklyn-99'
+      ? `
+        <section class="show-banner-b99">
+          ${ui.crimeTapeHtml('CRIME SCENE · DO NOT CROSS · 99TH PRECINCT · ', 'crime-tape-banner')}
+          <div class="show-banner-b99-inner">
+            <div class="show-banner-text">
+              <div class="show-banner-meta">
+                <span class="pill pill-yellow">99TH PRECINCT · BROOKLYN NY</span>
+                <span class="data-status-pill">
+                  <span class="data-status-dot ${sourceMeta.dotClass}" aria-hidden="true"></span>
+                  <span id="data-status-text">${escapeHtml(sourceMeta.label)}</span>
+                </span>
+                <span class="b99-stamp">CASE FILE</span>
+              </div>
+              <h1 class="b99-headline">BROOKLYN NINE-NINE</h1>
+              <p class="show-banner-sub">${escapeHtml(show.tagline)}</p>
+              <div class="inside-joke-strip">${jokeChips}</div>
+            </div>
+            <div class="preview-banner-art">
+              <div class="hub-poster-wrap hub-poster-evidence preview-poster">
+                <span class="evidence-tab">EVIDENCE #99</span>
+                <img src="${escapeHtml(show.posterUrl)}" alt="Offizielles Brooklyn Nine-Nine Titelbild" decoding="async">
+              </div>
+              ${ui.b99BadgeSvg('preview-side-emblem')}
+            </div>
+          </div>
+          ${ui.crimeTapeHtml('NINE-NINE! · NOICE · TOIT · COOL COOL COOL · ', 'crime-tape-banner')}
+        </section>
+      `
+      : show.id === 'himym'
+        ? `
+          <section class="show-banner-himym">
+            <div class="himym-sign-top">
+              <span>★</span>
+              <span>MacLaren’s Pub · New York City · Est. 2005</span>
+              <span>★</span>
+            </div>
+            <div class="show-banner-himym-inner">
+              <div class="show-banner-text">
+                <div class="show-banner-meta">
+                  <span class="pill pill-yellow">☂️ Yellow Umbrella Edition</span>
+                  <span class="data-status-pill">
+                    <span class="data-status-dot ${sourceMeta.dotClass}" aria-hidden="true"></span>
+                    <span id="data-status-text">${escapeHtml(sourceMeta.label)}</span>
+                  </span>
+                  <button type="button" class="refresh-icon-btn" id="refresh-tvmaze-btn" title="Episodendaten neu von TVMaze laden">
+                    ${ui.refreshSvg()}
+                    <span>Aktualisieren</span>
+                  </button>
+                </div>
+                <h1 class="himym-headline">How I Met Your Mother</h1>
+                <p class="show-banner-sub">${escapeHtml(show.tagline)}</p>
+                <div class="inside-joke-strip">${jokeChips}</div>
+              </div>
+              <div class="preview-banner-art">
+                <div class="hub-poster-wrap hub-poster-coaster preview-poster">
+                  <img src="${escapeHtml(show.posterUrl)}" alt="Offizielles How I Met Your Mother Titelbild" decoding="async">
+                </div>
+                ${ui.himymUmbrellaSvg('preview-side-emblem')}
+              </div>
+            </div>
+          </section>
+        `
+        : `
+          <section class="show-banner">
+            <div class="show-banner-text">
+              <div class="show-banner-meta">
+                <span class="pill pill-yellow">${escapeHtml(show.years)}</span>
+                <span class="data-status-pill">
+                  <span class="data-status-dot ${sourceMeta.dotClass}" aria-hidden="true"></span>
+                  <span id="data-status-text">${escapeHtml(sourceMeta.label)}</span>
+                </span>
+                <button type="button" class="refresh-icon-btn" id="refresh-tvmaze-btn" title="Episodendaten neu von TVMaze laden">
+                  ${ui.refreshSvg()}
+                  <span>Aktualisieren</span>
+                </button>
+              </div>
+              <h1>${titleMarkup}</h1>
+              <p class="show-banner-sub">${escapeHtml(show.tagline)}</p>
+            </div>
+            ${ui.peepholeFrameSvg('show-banner-emblem')}
+          </section>
+        `;
+
+  const sectionTitle =
+    show.id === 'brooklyn-99'
+      ? 'Fallakten-Spiele'
+      : show.id === 'himym'
+        ? 'MacLaren’s-Spiele'
+        : 'Minispiele';
+  const upcomingSingleClass = show.games.length % 2 === 1 ? ' games-upcoming-card-single' : '';
+
   container.innerHTML = `
     <div class="container view-enter">
       <div class="lobby-back-row">
         <a href="#/" class="btn btn-ghost btn-sm">${ui.arrowLeftSvg()}<span>Zurück zu allen Serien</span></a>
       </div>
 
-      <section class="show-banner">
-        <div class="show-banner-text">
-          <div class="show-banner-meta">
-            <span class="pill pill-yellow">${escapeHtml(show.years)}</span>
-            <span class="data-status-pill">
-              <span class="data-status-dot ${sourceMeta.dotClass}" aria-hidden="true"></span>
-              <span id="data-status-text">${escapeHtml(sourceMeta.label)}</span>
-            </span>
-            <button type="button" class="refresh-icon-btn" id="refresh-tvmaze-btn" title="Episodendaten neu von TVMaze laden">
-              ${ui.refreshSvg()}
-              <span>Aktualisieren</span>
-            </button>
-          </div>
-          <h1>${titleMarkup}</h1>
-          <p class="show-banner-sub">${escapeHtml(show.tagline)}</p>
-        </div>
-        ${ui.peepholeFrameSvg('show-banner-emblem')}
-      </section>
+      ${showBannerHtml}
 
       <section aria-labelledby="games-heading">
         <div class="section-head">
-          <h2 id="games-heading">Minispiele</h2>
+          <h2 id="games-heading">${escapeHtml(sectionTitle)}</h2>
           <span>Wähle eine Runde für zwischendurch</span>
         </div>
         <div class="games-grid">
           ${gamesHtml}
-          <article class="card-dashed games-upcoming-card">
+          <article class="card-dashed games-upcoming-card${upcomingSingleClass}">
             <div>
               <strong>Demnächst: Serien-Connections (4×4-Puzzle)</strong>
               <p style="font-size: 0.9rem; margin-top: 0.15rem;">
@@ -412,7 +495,10 @@ export function renderShowView(container, { show, showResult, storage, ui, onRef
     if (!isMounted || tmdbCount <= 0) return;
     const statusTextEl = container.querySelector('#data-status-text');
     if (statusTextEl) {
-      const updated = getDataSourceMeta(showResult?.source, episodeCount, tvMazeImageCount + tmdbCount);
+      const totalImages = show.localEpisodesPath
+        ? Math.max(tvMazeImageCount, tmdbCount)
+        : tvMazeImageCount + tmdbCount;
+      const updated = getDataSourceMeta(showResult?.source, episodeCount, totalImages);
       statusTextEl.textContent = updated.label;
     }
   });
