@@ -1,7 +1,6 @@
 /**
  * Central Show & Game Registry (Single Source of Truth).
- * Add a new show by registering it here, adding its theme override in css/tokens.css,
- * and creating data/<showId>/ + js/games/<showId>/.
+ * Supports active playable shows ('active') and design-world previews ('preview').
  */
 
 export const SHOWS = [
@@ -10,18 +9,22 @@ export const SHOWS = [
     title: 'Friends',
     tvmazeId: 431,
     years: '1994 – 2004',
+    episodeCount: 236,
+    posterUrl: 'https://static.tvmaze.com/uploads/images/medium_portrait/41/104565.jpg',
     tagline: 'Central Perk, sechs Freunde und 236 legendäre Episoden aus dem 90er-Jahre-New-York.',
     badge: 'Spielbar · 4 Spiele',
+    ctaLabel: 'Ab ins Central Perk',
+    insideJokes: ['Central Perk', 'Apt. 20', 'Pivot!', 'Smelly Cat', 'How you doin’?'],
     status: 'active',
     games: [
       {
         id: 'who-said-it',
         title: 'Who Said It?',
         subtitle: 'Ordne ikonische & knifflige Original-Zitate Rachel, Monica, Phoebe, Joey, Chandler oder Ross zu.',
-        badge: 'Zitate · Taira-Modus',
+        badge: 'Zitate · Tyra-Modus',
         icon: '☕',
         stripe: 'purple',
-        detail: '~400 Zitate · inkl. Taira-Modus',
+        detail: '~400 Zitate · inkl. Tyra-Modus',
         loadModule: () => import('./games/friends/who-said-it.js'),
       },
       {
@@ -31,13 +34,13 @@ export const SHOWS = [
         badge: 'TV-Guide · Polaroids',
         icon: '📺',
         stripe: 'yellow',
-        detail: 'Endless & 10er-Runde · Live-Episoden',
+        detail: '234 echte vs. 234 Fake-Titel',
         loadModule: () => import('./games/friends/real-or-fake.js'),
       },
       {
         id: 'episode-globle',
         title: 'Episode-Detektiv',
-        subtitle: 'Globle-Stil: 1 verschwommenes Bild, 6 Versuche, Höher/Niedriger-Tipps & immer schärferes Bild.',
+        subtitle: 'Suche die richtige Folge anhand eines unscharfen Bildes — mit Wärme-Tipps, Rating & Folgen-Metadaten.',
         badge: 'Suche · 6 Versuche',
         icon: '🔍',
         stripe: 'purple',
@@ -57,25 +60,84 @@ export const SHOWS = [
     ],
   },
   {
-    id: 'the-office',
-    title: 'The Office',
-    years: '2005 – 2013',
-    tagline: 'Papierkram, Dundies und trockener Humor aus Scranton — bald als nächstes Serien-Deck.',
-    status: 'coming-soon',
+    id: 'brooklyn-99',
+    title: 'Brooklyn Nine-Nine',
+    tvmazeId: 49,
+    years: '2013 – 2021',
+    episodeCount: 153,
+    posterUrl: 'https://static.tvmaze.com/uploads/images/medium_portrait/402/1007484.jpg',
+    tagline: 'Das 99. Revier in Brooklyn: Fallakten, Absperrband, Halloween Heists und das trockenste Lächeln von Captain Holt.',
+    badge: 'Design-Vorschau',
+    ctaLabel: 'Ins 99. Revier',
+    insideJokes: ['Nine-Nine!', 'Cool, cool, cool', 'Halloween Heist', 'Cheddar', 'Noice & Toit', 'Terry Loves Yogurt'],
+    status: 'preview',
+    games: [],
+    previewGames: [
+      {
+        code: 'CASE #01',
+        title: 'Cold Open: Who Said It?',
+        desc: 'Zitate-Verhör mit Jake, Amy, Holt, Rosa, Terry, Boyle & Gina — frisch aus den Akten des 99. Reviers.',
+        icon: '🗂️',
+      },
+      {
+        code: 'CASE #02',
+        title: 'Akte Echt oder Fake?',
+        desc: 'Stammt dieser Falltitel wirklich aus Brooklyn Nine-Nine oder war es ein Streich von Jake Peralta?',
+        icon: '🚨',
+      },
+      {
+        code: 'CASE #03',
+        title: 'Beweisfoto-Detektiv',
+        desc: 'Vom verpixelten Tatort-Schnappschuss zur klaren Akte in 6 Ermittlungs-Versuchen.',
+        icon: '🔍',
+      },
+      {
+        code: 'CASE #04',
+        title: 'Precinct-Zeitstrahl',
+        desc: 'Ordne Einsatzfotos präzise zwischen Staffel 1 und dem großen Finale in Staffel 8 ein.',
+        icon: '📍',
+      },
+    ],
   },
   {
     id: 'himym',
     title: 'How I Met Your Mother',
+    tvmazeId: 171,
     years: '2005 – 2014',
-    tagline: 'Legendäre Geschichten aus dem MacLaren’s Pub — irgendwann nach dem nächsten Kaffee.',
-    status: 'coming-soon',
-  },
-  {
-    id: 'more',
-    title: 'Weitere Serien',
-    years: 'Wunschliste offen',
-    tagline: 'Die Struktur ist multi-show-fähig gebaut. Weitere Minispiele & vielleicht Multiplayer folgen später.',
-    status: 'coming-soon',
+    episodeCount: 208,
+    posterUrl: 'https://static.tvmaze.com/uploads/images/medium_portrait/0/2451.jpg',
+    tagline: 'Die rote Stamm-Booth im MacLaren’s Pub, ein gelber Regenschirm, ein blaues Waldhorn und legendäre Abende in Manhattan.',
+    badge: 'Design-Vorschau',
+    ctaLabel: 'Ab ins MacLaren’s',
+    insideJokes: ['Legen—wait for it—dary!', 'MacLaren’s Booth', 'Yellow Umbrella', 'Blue French Horn', 'Slap Bet', 'Suit Up!'],
+    status: 'preview',
+    games: [],
+    previewGames: [
+      {
+        code: 'RULE #01',
+        title: 'Bro Code: Who Said It?',
+        desc: 'Wer hat’s am Tresen gesagt — Ted, Marshall, Lily, Robin oder Barney Stinson?',
+        icon: '🍺',
+      },
+      {
+        code: 'RULE #02',
+        title: 'Slap Bet: Echt oder Fake?',
+        desc: 'Echte Episode aus dem MacLaren’s-Archiv oder frisch aus dem Playbook erfunden?',
+        icon: '☂️',
+      },
+      {
+        code: 'RULE #03',
+        title: 'Yellow Umbrella Detektiv',
+        desc: 'Ein Bild, sechs Versuche — finde die richtige Nacht zwischen 2005 und 2014.',
+        icon: '🎺',
+      },
+      {
+        code: 'RULE #04',
+        title: 'MacLaren’s Zeitstrahl',
+        desc: 'Pinn die Szene direkt auf die richtige Folge von Staffel 1 bis 9.',
+        icon: '📍',
+      },
+    ],
   },
 ];
 

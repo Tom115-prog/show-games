@@ -1,42 +1,46 @@
 /* ==========================================================================
-   Design Tokens — Warm 90s NYC (Central Perk × Monica's Apartment)
+   Design Tokens — Multi-World Themes (NO generic dark mode!)
+   - Hollywood Cinema Hub (default Start Page)
+   - Friends (Central Perk × Monica's Apartment)
+   - Brooklyn Nine-Nine (99th Precinct × Crime-Scene Tape)
+   - How I Met Your Mother (MacLaren's Pub × Yellow Umbrella & Blue Horn)
    ========================================================================== */
 
 :root {
-  /* Surfaces */
-  --bg-canvas: #FAF4EA;
-  --bg-surface: #FFFDF8;
-  --bg-muted: #EFE5D5;
-  --bg-paper-line: #E5D8C5;
+  /* Default / Hollywood Champagne Base */
+  --bg-canvas: #FBF5E8;
+  --bg-surface: #FFFDF7;
+  --bg-muted: #F2E7D2;
+  --bg-paper-line: #E5D7BC;
 
   /* Ink */
-  --ink-primary: #2B2129;
-  --ink-secondary: #6B5B63;
-  --ink-on-accent: #2B2129;
+  --ink-primary: #241C20;
+  --ink-secondary: #68585E;
+  --ink-on-accent: #241C20;
   --ink-on-dark: #FFFDF8;
 
-  /* Signature Palette */
+  /* Shared Semantic Palette */
   --accent-purple: #8B6BB8;
   --accent-purple-soft: #EAE1F7;
   --accent-purple-deep: #5B3F87;
 
-  --accent-yellow: #F2C14E;
-  --accent-yellow-hover: #E8B135;
-  --accent-yellow-soft: #FDF3D6;
+  --accent-yellow: #E8B53E;
+  --accent-yellow-hover: #DAA428;
+  --accent-yellow-soft: #FDF2D0;
 
-  --accent-red: #E34B4B;
+  --accent-red: #C93838;
   --accent-red-soft: #FDEAEA;
 
-  --accent-blue: #3B9AD9;
-  --accent-blue-soft: #E8F4FC;
+  --accent-blue: #2F7FB8;
+  --accent-blue-soft: #E6F2FB;
 
-  --accent-green: #2E8B6E;
-  --accent-green-soft: #E4F5EE;
+  --accent-green: #277E62;
+  --accent-green-soft: #E2F4ED;
 
   /* Tactile Borders & Shadows */
-  --border-color: #2B2129;
+  --border-color: #241C20;
   --border-soft: #D7C6B0;
-  --shadow-color: #DFCBB0;
+  --shadow-color: #E2D1B3;
   --shadow-card: 4px 4px 0 var(--shadow-color);
   --shadow-card-hover: 6px 6px 0 var(--shadow-color);
   --shadow-ink: 3px 3px 0 var(--ink-primary);
@@ -44,6 +48,7 @@
 
   /* Typography */
   --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-condensed: 'Oswald', 'Arial Narrow', sans-serif;
   --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-hand: 'Caveat', 'Segoe Print', cursive;
 
@@ -55,25 +60,96 @@
   --radius-xl: 28px;
   --radius-pill: 999px;
 
-  /* Spacing & Layout */
-  --container-max: 1060px;
-  --space-1: 0.25rem;
-  --space-2: 0.5rem;
-  --space-3: 0.75rem;
-  --space-4: 1rem;
-  --space-5: 1.5rem;
-  --space-6: 2rem;
-  --space-7: 3rem;
+  /* Layout */
+  --container-max: 1120px;
 
-  /* Active Show Theme (defaults) */
-  --show-accent: var(--accent-purple);
-  --show-accent-soft: var(--accent-purple-soft);
-  --show-accent-deep: var(--accent-purple-deep);
+  /* Active World Theme Defaults (Hollywood) */
+  --show-accent: #C93838;
+  --show-accent-soft: #FDEAEA;
+  --show-accent-deep: #962222;
 }
 
-/* Per-Show Theme Hooks — extend cleanly for future shows */
+/* 1. Start Page / Hollywood Film World */
+[data-show="hollywood"] {
+  --bg-canvas: #FBF5E8;
+  --bg-surface: #FFFDF7;
+  --bg-muted: #F2E7D2;
+  --bg-paper-line: #E3D2B2;
+  --ink-primary: #241C20;
+  --ink-secondary: #68585E;
+  --border-color: #241C20;
+  --shadow-color: #DFCBA8;
+  --show-accent: #C93838;
+  --show-accent-soft: #FDEAEA;
+  --show-accent-deep: #962222;
+  --accent-yellow: #E8B53E;
+  --accent-yellow-hover: #DAA428;
+}
+
+/* 2. Friends World — Central Perk × Monica's Apartment */
 [data-show="friends"] {
+  --bg-canvas: #FAF4EA;
+  --bg-surface: #FFFDF8;
+  --bg-muted: #EFE5D5;
+  --bg-paper-line: #E5D8C5;
+  --ink-primary: #2B2129;
+  --ink-secondary: #6B5B63;
+  --border-color: #2B2129;
+  --shadow-color: #DFCBB0;
   --show-accent: #8B6BB8;
   --show-accent-soft: #EAE1F7;
   --show-accent-deep: #5B3F87;
+  --accent-yellow: #F2C14E;
+  --accent-yellow-hover: #E8B135;
+  --accent-red: #E34B4B;
+  --accent-blue: #3B9AD9;
+  --accent-green: #2E8B6E;
+}
+
+/* 3. Brooklyn Nine-Nine World — 99th Precinct × Case File × Crime-Scene Tape */
+[data-show="brooklyn-99"] {
+  --bg-canvas: #F1EEE2;
+  --bg-surface: #FFFDF7;
+  --bg-muted: #E1E7EE;
+  --bg-paper-line: #DCD6C4;
+  --ink-primary: #142638;
+  --ink-secondary: #485E73;
+  --border-color: #142638;
+  --border-soft: #BCC7D3;
+  --shadow-color: #B7C6D6;
+  --show-accent: #1E4E79;
+  --show-accent-soft: #DCEBF7;
+  --show-accent-deep: #123350;
+  --accent-yellow: #F4C430;
+  --accent-yellow-hover: #E0B01B;
+  --accent-yellow-soft: #FDF3C9;
+  --accent-purple: #1E4E79;
+  --accent-purple-soft: #DCEBF7;
+  --accent-purple-deep: #123350;
+  --accent-red: #C83E3B;
+}
+
+/* 4. How I Met Your Mother World — MacLaren's Pub × Yellow Umbrella × Blue Horn */
+[data-show="himym"] {
+  --bg-canvas: #F7F0DF;
+  --bg-surface: #FFFBF1;
+  --bg-muted: #EDE0C7;
+  --bg-paper-line: #DFCEAF;
+  --ink-primary: #2F1D16;
+  --ink-secondary: #6E5245;
+  --border-color: #2F1D16;
+  --border-soft: #D6BFA0;
+  --shadow-color: #D7BD9C;
+  --show-accent: #1E5C45;
+  --show-accent-soft: #DCEEE6;
+  --show-accent-deep: #133E2E;
+  --accent-yellow: #F2C53D;
+  --accent-yellow-hover: #E1B329;
+  --accent-yellow-soft: #FDF2C8;
+  --accent-blue: #2B6CB0;
+  --accent-blue-soft: #E1EFFB;
+  --accent-red: #A63434;
+  --accent-purple: #1E5C45;
+  --accent-purple-soft: #DCEEE6;
+  --accent-purple-deep: #133E2E;
 }

@@ -44,6 +44,57 @@ export function peepholeFrameSvg(className = 'peephole-emblem') {
   `;
 }
 
+export function clapperboardSvg(className = 'hollywood-emblem') {
+  return `
+    <svg class="${className}" viewBox="0 0 120 110" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect x="10" y="36" width="100" height="66" rx="10" fill="#241C20" stroke="#241C20" stroke-width="4"/>
+      <path d="M12 36L20 12L106 4L110 26L12 36Z" fill="#E8B53E" stroke="#241C20" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M32 11L26 35M56 9L50 32M80 6L74 30M100 4L95 27" stroke="#241C20" stroke-width="6" stroke-linecap="round"/>
+      <rect x="18" y="45" width="84" height="48" rx="6" fill="#FFFDF7"/>
+      <polygon points="60 51 64 62 76 63 67 71 70 83 60 76 50 83 53 71 44 63 56 62" fill="#E8B53E" stroke="#241C20" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="28" cy="54" r="3" fill="#C93838"/>
+      <circle cx="92" cy="54" r="3" fill="#C93838"/>
+    </svg>
+  `;
+}
+
+export function b99BadgeSvg(className = 'b99-emblem') {
+  return `
+    <svg class="${className}" viewBox="0 0 120 140" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M60 8L104 22V66C104 98 84 120 60 132C36 120 16 98 16 66V22L60 8Z" fill="#F4C430" stroke="#142638" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M60 19L94 30V65C94 91 78 109 60 119C42 109 26 91 26 65V30L60 19Z" fill="#1E4E79" stroke="#142638" stroke-width="3.5" stroke-linejoin="round"/>
+      <text x="60" y="38" text-anchor="middle" fill="#F4C430" font-family="Oswald, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">NYPD</text>
+      <text x="60" y="82" text-anchor="middle" fill="#FFFDF7" font-family="Oswald, sans-serif" font-size="44" font-weight="700">99</text>
+      <polygon points="60 91 63 98 70.5 98.5 64.7 103.3 66.5 110.5 60 106.5 53.5 110.5 55.3 103.3 49.5 98.5 57 98" fill="#F4C430"/>
+    </svg>
+  `;
+}
+
+export function crimeTapeHtml(text = 'CRIME SCENE · DO NOT CROSS · NINE-NINE! · ', extraClass = '') {
+  return `
+    <div class="crime-tape ${extraClass}" aria-hidden="true">
+      <span>${escapeHtml(text.repeat(5))}</span>
+    </div>
+  `;
+}
+
+export function himymUmbrellaSvg(className = 'himym-emblem') {
+  return `
+    <svg class="${className}" viewBox="0 0 132 132" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <!-- Yellow Umbrella -->
+      <path d="M18 62C18 35 39 18 66 18C93 18 114 35 114 62C102 55 90 55 82 62C74 55 58 55 50 62C42 55 30 55 18 62Z" fill="#F2C53D" stroke="#2F1D16" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M66 18C56 30 50 45 50 62M66 18C76 30 82 45 82 62" stroke="#2F1D16" stroke-width="3"/>
+      <path d="M66 10V18" stroke="#2F1D16" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M66 60V104C66 112 58 116 52 112C48 109 48 104 51 101" stroke="#2F1D16" stroke-width="5" stroke-linecap="round"/>
+      <!-- Mini Blue French Horn badge -->
+      <circle cx="96" cy="96" r="24" fill="#2B6CB0" stroke="#2F1D16" stroke-width="4"/>
+      <circle cx="94" cy="98" r="10" fill="none" stroke="#FFFBF1" stroke-width="3.5"/>
+      <circle cx="94" cy="98" r="4.5" fill="none" stroke="#FFFBF1" stroke-width="2.5"/>
+      <path d="M101 90L110 81M105 80L112 87" stroke="#FFFBF1" stroke-width="3.5" stroke-linecap="round"/>
+    </svg>
+  `;
+}
+
 export function coffeeCupSvg(filled = true) {
   const cupColor = filled ? '#FFFDF8' : '#EFE5D5';
   const liquidColor = filled ? '#6B4226' : '#D2C2B0';

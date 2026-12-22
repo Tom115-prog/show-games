@@ -25,6 +25,32 @@ body {
   min-height: 100vh;
 }
 
+/* World-Specific Subtle Textures */
+[data-show="hollywood"] body {
+  background-image:
+    radial-gradient(rgba(232, 181, 62, 0.22) 1.4px, transparent 1.4px),
+    radial-gradient(rgba(201, 56, 56, 0.08) 1.2px, transparent 1.2px);
+  background-size: 32px 32px;
+  background-position: 0 0, 16px 16px;
+}
+
+[data-show="brooklyn-99"] body {
+  background-image:
+    linear-gradient(to right, rgba(20, 38, 56, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 38, 56, 0.06) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+[data-show="himym"] body {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(30, 92, 69, 0.04) 0px,
+    rgba(30, 92, 69, 0.04) 2px,
+    transparent 2px,
+    transparent 18px
+  );
+}
+
 img {
   max-width: 100%;
   display: block;

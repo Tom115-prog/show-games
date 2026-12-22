@@ -58,6 +58,9 @@ function openSwitcher() {
     onSelect: () => {
       handleRouteChange();
     },
+    onDataChange: () => {
+      handleRouteChange();
+    },
   });
 }
 
@@ -65,7 +68,7 @@ function setHeaderNav(route, show) {
   if (!headerNavEl) return;
   const playerBtn = renderPlayerSwitcherHtml();
   if (route.view === 'hub') {
-    headerNavEl.innerHTML = `${playerBtn}<span class="pill pill-purple hide-mobile">MVP · Friends</span>`;
+    headerNavEl.innerHTML = `${playerBtn}<span class="pill pill-yellow hide-mobile">🎬 3 Serien-Welten</span>`;
   } else if (route.view === 'show' && show) {
     headerNavEl.innerHTML = `
       ${playerBtn}
@@ -82,11 +85,7 @@ function setHeaderNav(route, show) {
 }
 
 function setShowTheme(showId) {
-  if (showId) {
-    document.documentElement.dataset.show = showId;
-  } else {
-    delete document.documentElement.dataset.show;
-  }
+  document.documentElement.dataset.show = showId || 'hollywood';
 }
 
 async function handleRouteChange() {
@@ -95,9 +94,9 @@ async function handleRouteChange() {
 
   const route = parseHashRoute();
 
-  // Hub View
+  // Hub View (Hollywood Cinema theme)
   if (route.view === 'hub') {
-    setShowTheme(null);
+    setShowTheme('hollywood');
     setHeaderNav(route, null);
     document.title = 'Show Games — Minispiele rund um Lieblingsserien';
     activeCleanup = renderHubView(mainEl, { storage, ui });
@@ -106,14 +105,30 @@ async function handleRouteChange() {
   }
 
   const show = getShowById(route.showId);
-  if (!show || show.status !== 'active') {
+  if (!show || (show.status !== 'active' && show.status !== 'preview')) {
     navigateTo('#/');
     return;
   }
 
   setShowTheme(show.id);
 
-  // Show Lobby View
+  // Preview Show Lobby (Brooklyn Nine-Nine / HIMYM design worlds — no games built yet)
+  if (route.view === 'show' && show.status === 'preview') {
+    setHeaderNav(route, show);
+    document.title = `${show.title} · Show Games`;
+    activeCleanup = renderShowView(mainEl, {
+      show,
+      showResult: null,
+      storage,
+      ui,
+      onRefresh: null,
+      onSwitchPlayer: openSwitcher,
+    });
+    window.scrollTo({ top: 0, behavior: 'auto' });
+    return;
+  }
+
+  // Active Show Lobby View (Friends)
   if (route.view === 'show') {
     setHeaderNav(route, show);
     document.title = `${show.title} · Show Games`;
@@ -177,7 +192,11 @@ async function handleRouteChange() {
     return;
   }
 
-  // Active Minigame View
+  // Active Minigame View (only for active shows)
+  if (show.status !== 'active') {
+    navigateTo(`#/${show.id}`);
+    return;
+  }
   const game = getGameById(show, route.gameId);
   if (!game) {
     navigateTo(`#/${show.id}`);

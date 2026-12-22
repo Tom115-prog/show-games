@@ -1,6 +1,6 @@
 /**
  * Namespaced localStorage wrapper for:
- * - Multi-player local profiles (e.g., Tom, Taira, …)
+ * - Multi-player local profiles (e.g., Tom, Tyra, …)
  * - Per-player stats & live highscores
  * - Leaderboards (per game & overall show)
  * - Resumable active game sessions
@@ -61,11 +61,30 @@ function readPlayersStore() {
   try {
     const parsed = JSON.parse(raw);
     const players = Array.isArray(parsed?.players) ? parsed.players.filter((p) => p?.id && p?.name) : [];
+
+    // One-time friendly migration: rename legacy "Taira" / "Tyr" profile to "Tyra"
+    let migrated = false;
+    const hasTyra = players.some((p) => p.name.trim().toLowerCase() === 'tyra');
+    if (!hasTyra) {
+      for (const p of players) {
+        const low = p.name.trim().toLowerCase();
+        if (low === 'taira' || low === 'tyr') {
+          p.name = 'Tyra';
+          migrated = true;
+          break;
+        }
+      }
+    }
+
     const activeExists = players.some((p) => p.id === parsed?.activePlayerId);
-    return {
+    const store = {
       activePlayerId: activeExists ? parsed.activePlayerId : players[0]?.id || null,
       players,
     };
+    if (migrated) {
+      writePlayersStore(store);
+    }
+    return store;
   } catch {
     return { activePlayerId: null, players: [] };
   }
@@ -206,6 +225,79 @@ export function createPlayer(rawName) {
   }
 
   return player;
+}
+
+export function renamePlayer(playerId, rawName) {
+  const name = String(rawName || '').trim().replace(/\s+/g, ' ').slice(0, 24);
+  if (!name) return { ok: false, error: 'Bitte gib einen Namen ein.' };
+
+  const store = readPlayersStore();
+  const target = store.players.find((p) => p.id === playerId);
+  if (!target) return { ok: false, error: 'Spieler nicht gefunden.' };
+
+  const conflict = store.players.find(
+    (p) => p.id !== playerId && p.name.toLowerCase() === name.toLowerCase()
+  );
+  if (conflict) return { ok: false, error: 'Diesen Namen gibt es schon.' };
+
+  target.name = name;
+  writePlayersStore(store);
+  return { ok: true, player: target };
+}
+
+function listAllStorageKeys() {
+  const keys = new Set();
+  for (const k of memoryFallback.keys()) keys.add(k);
+  try {
+    for (let i = 0; i < window.localStorage.length; i += 1) {
+      const k = window.localStorage.key(i);
+      if (k) keys.add(k);
+    }
+  } catch {
+    // ignore storage access errors
+  }
+  return Array.from(keys);
+}
+
+/**
+ * Resets all stats & active sessions for a single player (optionally scoped to one show).
+ * Keeps the player profile intact.
+ */
+export function resetPlayerStats(playerId, showId = null) {
+  if (!playerId) return;
+  const statsPrefix = showId ? `${STATS_PREFIX}${playerId}:${showId}:` : `${STATS_PREFIX}${playerId}:`;
+  const sessionPrefix = showId ? `${SESSION_PREFIX}${playerId}:${showId}:` : `${SESSION_PREFIX}${playerId}:`;
+
+  for (const key of listAllStorageKeys()) {
+    if (key.startsWith(statsPrefix) || key.startsWith(sessionPrefix)) {
+      removeRaw(key);
+    }
+  }
+
+  // Also clear legacy anonymous stats when resetting if only 1 player exists
+  if (readPlayersStore().players.length <= 1) {
+    const legacyPrefix = showId ? `${LEGACY_STATS_PREFIX}${showId}:` : LEGACY_STATS_PREFIX;
+    for (const key of listAllStorageKeys()) {
+      if (key.startsWith(legacyPrefix)) {
+        removeRaw(key);
+      }
+    }
+  }
+}
+
+/**
+ * Resets all stats & active sessions across every player while keeping profiles intact.
+ */
+export function resetAllStats() {
+  for (const key of listAllStorageKeys()) {
+    if (
+      key.startsWith(STATS_PREFIX) ||
+      key.startsWith(SESSION_PREFIX) ||
+      key.startsWith(LEGACY_STATS_PREFIX)
+    ) {
+      removeRaw(key);
+    }
+  }
 }
 
 /* ==========================================================================

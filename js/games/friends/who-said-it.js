@@ -4,7 +4,7 @@
  * - Side-by-side layout on laptop/desktop (quote left, 6 Friends right — no scrolling!)
  * - Torn-paper Central Perk pad card
  * - Flat scoring (+100 pts, +50 with hint — no combo multiplier points)
- * - "Taira-Modus" (hard quotes), HUD label "Leben"
+ * - "Tyra-Modus" (hard quotes), HUD label "Leben"
  * - Auto-saved resumable sessions + live Highscore sync
  */
 
@@ -24,7 +24,7 @@ const DIFFICULTIES = [
   { id: 'all', label: 'Alle' },
   { id: 'casual', label: 'Casual' },
   { id: 'superfan', label: 'Superfan' },
-  { id: 'taira', label: 'Taira-Modus' },
+  { id: 'tyra', label: 'Tyra-Modus' },
 ];
 
 const MAX_LIVES = 3;
@@ -32,7 +32,7 @@ const MAX_LIVES = 3;
 function getDifficultyLabel(diff) {
   if (diff === 'easy') return { text: 'Klassiker', cls: 'pill-green' };
   if (diff === 'medium') return { text: 'Fan-Favorit', cls: 'pill-blue' };
-  return { text: 'Taira-Level', cls: 'pill-purple' };
+  return { text: 'Tyra-Level', cls: 'pill-purple' };
 }
 
 function buildPortraitMap(cast = []) {
@@ -55,7 +55,7 @@ function filterQuotesByMode(quotes, difficultyMode) {
   if (difficultyMode === 'superfan') {
     return quotes.filter((q) => q.difficulty === 'medium' || q.difficulty === 'hard');
   }
-  if (difficultyMode === 'taira') {
+  if (difficultyMode === 'tyra') {
     return quotes.filter((q) => q.difficulty === 'hard');
   }
   return quotes;
@@ -148,7 +148,7 @@ export async function mount(container, { show, game, showData, storage, ui }) {
   }
 
   function startNewRun(newDifficulty = difficultyMode) {
-    difficultyMode = newDifficulty === 'hardcore' ? 'taira' : newDifficulty;
+    difficultyMode = (newDifficulty === 'hardcore' || newDifficulty === 'taira') ? 'tyra' : newDifficulty;
     score = 0;
     lives = MAX_LIVES;
     streak = 0;
@@ -170,7 +170,7 @@ export async function mount(container, { show, game, showData, storage, ui }) {
     const restoredQuote = quotesById.get(saved.currentQuoteId);
     if (!restoredQuote) return false;
 
-    difficultyMode = saved.difficultyMode === 'hardcore' ? 'taira' : saved.difficultyMode || 'all';
+    difficultyMode = (saved.difficultyMode === 'hardcore' || saved.difficultyMode === 'taira') ? 'tyra' : saved.difficultyMode || 'all';
     score = Number(saved.score) || 0;
     lives = Math.max(0, Math.min(MAX_LIVES, Number(saved.lives) ?? MAX_LIVES));
     streak = Number(saved.streak) || 0;
