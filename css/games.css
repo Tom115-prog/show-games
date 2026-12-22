@@ -1456,7 +1456,8 @@
 
 .duel-img-wrap {
   position: relative;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
+  max-height: 210px;
   background: var(--bg-muted);
   border-bottom: 2px solid var(--border-color);
   overflow: hidden;
@@ -1500,8 +1501,24 @@
 .duel-summary {
   font-size: 0.88rem;
   color: var(--ink-secondary);
-  line-height: 1.48;
+  line-height: 1.52;
   flex: 1;
+}
+
+.duel-summary-toggle {
+  display: inline;
+  margin-left: 0.35rem;
+  color: var(--show-accent-deep);
+  font-weight: 800;
+  font-size: 0.84rem;
+  text-decoration: underline;
+  text-decoration-color: var(--accent-yellow);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 2px;
+}
+
+.duel-summary-toggle:hover {
+  color: var(--ink-primary);
 }
 
 .duel-rating-box {

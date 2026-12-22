@@ -41,9 +41,14 @@ export async function mount(container, { show, game, showData, storage, ui }) {
       const rating = imdbEntry?.rating ?? (ep.rating != null ? Number(ep.rating) : null);
       const votes = imdbEntry?.votes ?? 0;
       if (rating == null || Number.isNaN(Number(rating))) return null;
+      const enrichedEp = {
+        ...ep,
+        imdbRating: Number(rating),
+        imdbVotes: Number(votes),
+      };
       return {
-        episode: { ...ep, imdbRating: Number(rating), imdbVotes: Number(votes) },
-        stills: entry.stills,
+        episode: enrichedEp,
+        stills: entry.stills.map((still) => ({ ...still, episode: enrichedEp })),
       };
     })
     .filter(Boolean);
@@ -82,6 +87,7 @@ export async function mount(container, { show, game, showData, storage, ui }) {
   let phase = 'playing'; // 'playing' | 'revealed' | 'gameover'
   let lastAnswer = null; // { choice: 'higher'|'lower', isCorrect, isTie }
   let savedResult = null;
+  let expandedSummaries = { left: false, right: false };
   let destroyed = false;
 
   function maxLivesForMode(m = mode) {
@@ -154,6 +160,12 @@ export async function mount(container, { show, game, showData, storage, ui }) {
     });
   }
 
+  function getNumericRating(cardOrEp) {
+    const ep = cardOrEp?.episode || cardOrEp;
+    const val = Number(ep?.imdbRating);
+    return Number.isFinite(val) ? val : null;
+  }
+
   function startNewRun(newMode = mode) {
     mode = newMode === 'classic' ? 'classic' : 'relaxed';
     score = 0;
@@ -166,6 +178,7 @@ export async function mount(container, { show, game, showData, storage, ui }) {
     savedResult = null;
     phase = 'playing';
     lastAnswer = null;
+    expandedSummaries = { left: false, right: false };
 
     const firstStill = fairDeck.next();
     leftCard = toCard(firstStill);
@@ -182,7 +195,14 @@ export async function mount(container, { show, game, showData, storage, ui }) {
     if (!saved?.leftRef || !saved?.rightRef) return false;
     const leftEntry = ratedByKey.get(`${saved.leftRef.season}-${saved.leftRef.number}`);
     const rightEntry = ratedByKey.get(`${saved.rightRef.season}-${saved.rightRef.number}`);
-    if (!leftEntry || !rightEntry) return false;
+    if (!leftEntry || !rightEntry) {
+      storage.clearGameSession(show.id, game.id);
+      return false;
+    }
+    if (getNumericRating(leftEntry) == null || getNumericRating(rightEntry) == null) {
+      storage.clearGameSession(show.id, game.id);
+      return false;
+    }
 
     mode = saved.mode === 'classic' ? 'classic' : 'relaxed';
     score = Number(saved.score) || 0;
@@ -204,14 +224,19 @@ export async function mount(container, { show, game, showData, storage, ui }) {
     };
     phase = saved.phase === 'revealed' ? 'revealed' : 'playing';
     lastAnswer = saved.lastAnswer || null;
+    expandedSummaries = { left: false, right: false };
     return true;
   }
 
   function handleGuess(choice, triggerEl) {
     if (phase !== 'playing' || !leftCard || !rightCard) return;
 
-    const lRating = leftCard.episode.imdbRating;
-    const rRating = rightCard.episode.imdbRating;
+    const lRating = getNumericRating(leftCard);
+    const rRating = getNumericRating(rightCard);
+    if (lRating == null || rRating == null) {
+      startNewRun();
+      return;
+    }
     const isTie = Math.abs(lRating - rRating) < 0.05;
     const isCorrect =
       isTie || (choice === 'higher' ? rRating > lRating : rRating < lRating);
@@ -259,6 +284,7 @@ export async function mount(container, { show, game, showData, storage, ui }) {
     rightCard = pickChallenger(leftCard.episode);
     phase = 'playing';
     lastAnswer = null;
+    expandedSummaries = { left: false, right: false };
     persistSession();
     render();
   }
@@ -295,15 +321,18 @@ export async function mount(container, { show, game, showData, storage, ui }) {
     const code = formatEpisodeCode(ep.season, ep.number);
     const year = extractYear(ep.airdate);
     const votesText = formatVotes(ep.imdbVotes);
-    const summaryText = ep.summary
-      ? truncateText(ep.summary, 135)
-      : 'Eine beliebte Friends-Folge.';
+    const numericRating = getNumericRating(ep);
+    const rawSummary = String(ep.summary || '').trim() || 'Eine beliebte Friends-Folge.';
+    const needsToggle = rawSummary.length > 190;
+    const isExpanded = Boolean(expandedSummaries[side]);
+    const displaySummary =
+      needsToggle && !isExpanded ? truncateText(rawSummary, 190) : rawSummary;
 
     const ratingHtml = revealRating
       ? `
         <div class="duel-rating-box ${side === 'right' && lastAnswer ? (lastAnswer.isCorrect ? 'is-right' : 'is-wrong') : ''}">
           <span class="duel-rating-label">${ratingSource}-Rating</span>
-          <div class="duel-rating-value">${ui.starSvg()} ${ep.imdbRating.toFixed(1)}</div>
+          <div class="duel-rating-value">${ui.starSvg()} ${numericRating != null ? numericRating.toFixed(1) : 'k. A.'}</div>
           ${votesText ? `<span class="duel-rating-votes">${escapeHtml(votesText)}</span>` : ''}
         </div>
       `
@@ -333,7 +362,14 @@ export async function mount(container, { show, game, showData, storage, ui }) {
         </div>
         <div class="duel-body">
           <h2 class="duel-title">„${escapeHtml(ep.name)}“</h2>
-          <p class="duel-summary">${escapeHtml(summaryText)}</p>
+          <p class="duel-summary">
+            ${escapeHtml(displaySummary)}
+            ${
+              needsToggle
+                ? `<button type="button" class="duel-summary-toggle" data-toggle-summary="${side}">${isExpanded ? 'Weniger anzeigen' : 'Mehr lesen'}</button>`
+                : ''
+            }
+          </p>
           ${ratingHtml}
         </div>
       </article>
@@ -470,7 +506,7 @@ export async function mount(container, { show, game, showData, storage, ui }) {
             <div class="mode-pills" role="group" aria-label="Modus wählen">
               ${pillsHtml}
             </div>
-            ${answeredCount > 0 && phase !== 'gameover' ? '<button type="button" class="btn btn-secondary btn-sm" id="restart-run-btn">Neu starten</button>' : ''}
+            ${phase !== 'gameover' ? '<button type="button" class="btn btn-secondary btn-sm" id="restart-run-btn">Neu starten</button>' : ''}
           </div>
         </div>
         ${hudHtml}
@@ -491,6 +527,16 @@ export async function mount(container, { show, game, showData, storage, ui }) {
         fallback.className = 'polaroid-fallback';
         fallback.textContent = `📺 ${img.getAttribute('data-code') || 'Friends'}`;
         img.replaceWith(fallback);
+      });
+    });
+
+    container.querySelectorAll('[data-toggle-summary]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const side = btn.getAttribute('data-toggle-summary');
+        if (side === 'left' || side === 'right') {
+          expandedSummaries[side] = !expandedSummaries[side];
+          render();
+        }
       });
     });
 
