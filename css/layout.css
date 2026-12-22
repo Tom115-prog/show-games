@@ -636,4 +636,305 @@
   .game-card {
     padding: 1.35rem;
   }
+
+  .hide-mobile {
+    display: none;
+  }
+}
+
+/* ==========================================================================
+   Player Switcher Pill, Modal, Resume Pills & Leaderboard
+   ========================================================================== */
+
+.player-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 38px;
+  padding: 0.25rem 0.8rem 0.25rem 0.35rem;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--border-color);
+  background: var(--bg-surface);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  box-shadow: 2px 2px 0 var(--shadow-color);
+  transition: background-color 0.14s ease, transform 0.14s ease;
+}
+
+.player-pill.is-empty {
+  padding-left: 0.75rem;
+  background: var(--accent-yellow-soft);
+}
+
+.player-pill:hover {
+  background: var(--accent-yellow-soft);
+  transform: translateY(-1px);
+}
+
+.player-avatar-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border-color);
+  color: var(--ink-on-dark);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.player-avatar-sm {
+  width: 24px;
+  height: 24px;
+  font-size: 0.75rem;
+}
+
+/* Modal */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 900;
+  background: rgba(43, 33, 41, 0.45);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  animation: fade-up 0.18s ease-out;
+}
+
+.player-modal {
+  width: 100%;
+  max-width: 460px;
+  padding: 1.65rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  box-shadow: 6px 6px 0 var(--ink-primary);
+}
+
+.player-modal-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.modal-close-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border-color);
+  background: var(--bg-canvas);
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.modal-close-btn:hover {
+  background: var(--bg-muted);
+}
+
+.player-modal-desc {
+  color: var(--ink-secondary);
+  font-size: 0.92rem;
+}
+
+.player-section-label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-secondary);
+  margin-bottom: 0.45rem;
+}
+
+.player-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.player-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.85rem 0.35rem 0.35rem;
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--border-color);
+  background: var(--bg-canvas);
+  font-weight: 700;
+  font-size: 0.92rem;
+  transition: transform 0.12s ease, background-color 0.14s ease, box-shadow 0.12s ease;
+}
+
+.player-chip:hover {
+  background: var(--accent-yellow-soft);
+  transform: translateY(-1px);
+}
+
+.player-chip.is-active {
+  background: var(--accent-purple-soft);
+  box-shadow: 2px 2px 0 var(--ink-primary);
+}
+
+.player-chip-check {
+  color: var(--accent-green);
+  font-weight: 900;
+}
+
+.player-add-row {
+  display: flex;
+  gap: 0.55rem;
+}
+
+.player-name-input {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0.5rem 0.9rem;
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--border-color);
+  background: var(--bg-canvas);
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.player-name-input:focus {
+  outline: none;
+  border-color: var(--accent-purple-deep);
+  background: var(--bg-surface);
+  box-shadow: 0 0 0 3px var(--accent-purple-soft);
+}
+
+/* Resume & Top Player Badges on Lobby Cards */
+.resume-pill {
+  font-size: 0.72rem;
+  padding: 0.18rem 0.6rem;
+}
+
+.top-player-tag {
+  font-size: 0.82rem;
+  color: var(--ink-secondary);
+  background: var(--accent-yellow-soft);
+  border: 1.5px solid #D9B75A;
+  border-radius: var(--radius-sm);
+  padding: 0.32rem 0.65rem;
+}
+
+.top-player-tag strong {
+  color: var(--ink-primary);
+}
+
+/* Leaderboard Panel */
+.leaderboard-card {
+  margin-top: 2rem;
+  padding: 1.5rem 1.65rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.leaderboard-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+}
+
+.leaderboard-head h2 {
+  font-size: 1.45rem;
+}
+
+.leaderboard-sub {
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+  margin-top: 0.2rem;
+}
+
+.leaderboard-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  padding: 0.3rem;
+  background: var(--bg-muted);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-pill);
+  width: fit-content;
+  max-width: 100%;
+}
+
+.leaderboard-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.leaderboard-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 0.9rem;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border-soft);
+  background: var(--bg-canvas);
+}
+
+.leaderboard-row.is-active-player {
+  border: 2px solid var(--accent-purple);
+  background: var(--accent-purple-soft);
+}
+
+.leaderboard-rank {
+  min-width: 28px;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.05rem;
+  text-align: center;
+}
+
+.leaderboard-player {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.leaderboard-metrics {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 1.25;
+  flex-shrink: 0;
+}
+
+.leaderboard-score {
+  font-size: 0.95rem;
+}
+
+.leaderboard-streak {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+.leaderboard-empty {
+  padding: 1.25rem;
+  text-align: center;
+  color: var(--ink-secondary);
+  font-size: 0.92rem;
+  font-weight: 600;
+  background: var(--bg-canvas);
+  border: 1.5px dashed #C7B49E;
+  border-radius: var(--radius-md);
 }

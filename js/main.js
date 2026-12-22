@@ -7,6 +7,7 @@ import { getShowById, getGameById } from './registry.js';
 import { fetchShowData } from './core/tvmaze.js';
 import * as storage from './core/storage.js';
 import * as ui from './core/ui.js';
+import { openPlayerModal } from './core/playerModal.js';
 import { renderHubView } from './views/hubView.js';
 import { renderShowView } from './views/showView.js';
 import { escapeHtml } from './core/utils.js';
@@ -16,6 +17,7 @@ const headerNavEl = document.getElementById('header-nav');
 
 let activeCleanup = null;
 let routeToken = 0;
+let autoPromptShown = false;
 
 function cleanupActiveView() {
   if (typeof activeCleanup === 'function') {
@@ -28,23 +30,55 @@ function cleanupActiveView() {
   }
 }
 
+function renderPlayerSwitcherHtml() {
+  const player = storage.getActivePlayer();
+  if (player) {
+    const initial = escapeHtml(player.name.charAt(0).toUpperCase());
+    return `
+      <button type="button" class="player-pill" id="header-player-btn" title="Spieler wechseln">
+        <span class="player-avatar-dot player-avatar-sm" style="background: ${escapeHtml(player.color)};">${initial}</span>
+        <span>${escapeHtml(player.name)}</span>
+        <span aria-hidden="true" style="font-size: 0.72rem; opacity: 0.7;">▾</span>
+      </button>
+    `;
+  }
+  return `
+    <button type="button" class="player-pill is-empty" id="header-player-btn" title="Spieler wählen oder anlegen">
+      <span aria-hidden="true">👤</span>
+      <span>Spieler wählen</span>
+    </button>
+  `;
+}
+
+function openSwitcher() {
+  openPlayerModal({
+    storage,
+    ui,
+    allowDismiss: true,
+    onSelect: () => {
+      handleRouteChange();
+    },
+  });
+}
+
 function setHeaderNav(route, show) {
   if (!headerNavEl) return;
+  const playerBtn = renderPlayerSwitcherHtml();
   if (route.view === 'hub') {
-    headerNavEl.innerHTML = `<span class="pill pill-purple">MVP · Friends</span>`;
-    return;
-  }
-  if (route.view === 'show' && show) {
+    headerNavEl.innerHTML = `${playerBtn}<span class="pill pill-purple hide-mobile">MVP · Friends</span>`;
+  } else if (route.view === 'show' && show) {
     headerNavEl.innerHTML = `
+      ${playerBtn}
       <a href="#/" class="nav-crumb">${ui.arrowLeftSvg()}<span>Alle Serien</span></a>
     `;
-    return;
-  }
-  if (route.view === 'game' && show) {
+  } else if (route.view === 'game' && show) {
     headerNavEl.innerHTML = `
+      ${playerBtn}
       <a href="#/${encodeURIComponent(show.id)}" class="nav-crumb">${ui.arrowLeftSvg()}<span>${escapeHtml(show.title)}</span></a>
     `;
   }
+
+  headerNavEl.querySelector('#header-player-btn')?.addEventListener('click', openSwitcher);
 }
 
 function setShowTheme(showId) {
@@ -100,6 +134,7 @@ async function handleRouteChange() {
           storage,
           ui,
           onRefresh: handleRefresh,
+          onSwitchPlayer: openSwitcher,
         });
         if (refreshed.source === 'live') {
           ui.showToast(`Frische Daten geladen (${refreshed.data.episodes.length} Episoden)!`, 'success');
@@ -114,8 +149,14 @@ async function handleRouteChange() {
         storage,
         ui,
         onRefresh: handleRefresh,
+        onSwitchPlayer: openSwitcher,
       });
       window.scrollTo({ top: 0, behavior: 'auto' });
+
+      if (!storage.getActivePlayer() && !autoPromptShown) {
+        autoPromptShown = true;
+        openSwitcher();
+      }
     } catch (error) {
       if (token !== routeToken) return;
       console.error('Failed to render show view:', error);
@@ -180,6 +221,11 @@ async function handleRouteChange() {
       }
     };
     window.scrollTo({ top: 0, behavior: 'auto' });
+
+    if (!storage.getActivePlayer() && !autoPromptShown) {
+      autoPromptShown = true;
+      openSwitcher();
+    }
   } catch (error) {
     if (token !== routeToken) return;
     console.error(`Failed to load game ${game.id}:`, error);

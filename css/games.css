@@ -1173,6 +1173,248 @@
   color: var(--ink-secondary);
 }
 
+/* ==========================================================================
+   Upgrades: Who Said It Side-by-Side + Torn Notepad + Episode Search Box
+   ========================================================================== */
+
+.game-stage-wide {
+  max-width: 1020px;
+}
+
+.game-hud-compact .hud-box {
+  padding: 0.5rem 0.75rem;
+}
+
+.game-hud-compact .hud-value {
+  font-size: 1.22rem;
+}
+
+.who-play-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 1.1rem;
+  align-items: stretch;
+}
+
+/* Torn-paper Central Perk Order Pad */
+.quote-note-torn {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.5rem 1.65rem 1.9rem;
+  border-bottom: none;
+  border-radius: var(--radius-lg) var(--radius-lg) 4px var(--radius-lg);
+  background-color: #FFFBF0;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 31px,
+    rgba(139, 107, 184, 0.14) 31px,
+    rgba(139, 107, 184, 0.14) 32px
+  );
+  background-position: 0 42px;
+  box-shadow: 0 6px 0 var(--shadow-color), 4px 4px 0 var(--shadow-color);
+  clip-path: polygon(
+    0 0, 100% 0, 100% calc(100% - 11px),
+    96% 100%, 92% calc(100% - 10px), 87% 100%, 82% calc(100% - 9px),
+    77% 100%, 72% calc(100% - 11px), 66% 100%, 60% calc(100% - 8px),
+    54% 100%, 49% calc(100% - 11px), 43% 100%, 38% calc(100% - 9px),
+    32% 100%, 26% calc(100% - 11px), 21% 100%, 15% calc(100% - 9px),
+    9% 100%, 4% calc(100% - 10px), 0 calc(100% - 4px)
+  );
+}
+
+.quote-pad-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding-bottom: 0.65rem;
+  margin-bottom: 0.85rem;
+  border-bottom: 2px dashed rgba(43, 33, 41, 0.28);
+}
+
+.quote-pad-brand {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-primary);
+}
+
+.quote-text-compact {
+  font-size: clamp(1.18rem, 2.35vw, 1.55rem);
+  line-height: 1.38;
+  margin: auto 0;
+  padding: 0.4rem 0;
+}
+
+.characters-grid-side {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.65rem;
+  align-content: stretch;
+}
+
+.character-btn-compact {
+  padding: 0.65rem 0.45rem 0.6rem;
+  min-height: 102px;
+  gap: 0.38rem;
+  border-radius: var(--radius-md);
+}
+
+.character-btn-compact .character-avatar {
+  width: 56px;
+  height: 56px;
+}
+
+.character-btn-compact .character-name {
+  font-size: 0.9rem;
+}
+
+.character-btn-compact .character-key {
+  width: 19px;
+  height: 19px;
+  font-size: 0.66rem;
+  top: 0.35rem;
+  left: 0.4rem;
+}
+
+/* Episode-Detektiv Autocomplete Search */
+.search-box-wrap {
+  position: relative;
+}
+
+.search-input {
+  width: 100%;
+  min-height: 50px;
+  padding: 0.7rem 1.05rem;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--border-color);
+  background: var(--bg-canvas);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+  box-shadow: inset 0 2px 0 rgba(43, 33, 41, 0.05);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--accent-purple-deep);
+  background: var(--bg-surface);
+  box-shadow: 0 0 0 3px var(--accent-purple-soft);
+}
+
+.search-dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  z-index: 30;
+  max-height: 290px;
+  overflow-y: auto;
+  background: var(--bg-surface);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-md);
+  box-shadow: 5px 5px 0 var(--shadow-color);
+  padding: 0.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.search-dropdown[hidden] {
+  display: none;
+}
+
+.search-option {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.55rem 0.65rem;
+  border-radius: var(--radius-sm);
+  text-align: left;
+  transition: background-color 0.1s ease;
+}
+
+.search-option:hover:not(:disabled),
+.search-option.is-active:not(:disabled) {
+  background: var(--accent-yellow-soft);
+}
+
+.search-option.is-used {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.search-option-title {
+  flex: 1;
+  min-width: 0;
+  font-weight: 700;
+  font-size: 0.9rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.search-option-meta {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  flex-shrink: 0;
+}
+
+.search-empty {
+  padding: 0.85rem;
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+  text-align: center;
+}
+
+.selected-ep-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.5rem 0.75rem;
+  background: var(--accent-purple-soft);
+  border: 1.5px solid var(--accent-purple-deep);
+  border-radius: var(--radius-md);
+  margin-top: 0.25rem;
+}
+
+.selected-ep-bar strong {
+  flex: 1;
+  min-width: 0;
+  font-size: 0.92rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.guess-ep-name {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+@media (max-width: 860px) {
+  .who-play-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .characters-grid-side {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .characters-grid-side {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .keyboard-hint kbd {
   font-family: var(--font-body);
   font-weight: 700;

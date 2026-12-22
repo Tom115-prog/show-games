@@ -1,6 +1,11 @@
 /**
- * Game #2: "Who Said It?" — Central Perk Quote Rush
- * Uses curated data/friends/quotes.json + TVMaze cast portraits.
+ * Game #1: "Who Said It?" — Central Perk Order-Pad Quote Quiz
+ * Upgrades:
+ * - Side-by-side layout on laptop/desktop (quote left, 6 Friends right — no scrolling!)
+ * - Torn-paper Central Perk pad card
+ * - Flat scoring (+100 pts, +50 with hint — no combo multiplier points)
+ * - "Taira-Modus" (hard quotes), HUD label "Leben"
+ * - Auto-saved resumable sessions + live Highscore sync
  */
 
 import { loadLocalJson } from '../../core/tvmaze.js';
@@ -19,7 +24,7 @@ const DIFFICULTIES = [
   { id: 'all', label: 'Alle' },
   { id: 'casual', label: 'Casual' },
   { id: 'superfan', label: 'Superfan' },
-  { id: 'hardcore', label: 'Hardcore (1,5×)' },
+  { id: 'taira', label: 'Taira-Modus' },
 ];
 
 const MAX_LIVES = 3;
@@ -27,7 +32,7 @@ const MAX_LIVES = 3;
 function getDifficultyLabel(diff) {
   if (diff === 'easy') return { text: 'Klassiker', cls: 'pill-green' };
   if (diff === 'medium') return { text: 'Fan-Favorit', cls: 'pill-blue' };
-  return { text: 'Superfan', cls: 'pill-purple' };
+  return { text: 'Taira-Level', cls: 'pill-purple' };
 }
 
 function buildPortraitMap(cast = []) {
@@ -50,7 +55,7 @@ function filterQuotesByMode(quotes, difficultyMode) {
   if (difficultyMode === 'superfan') {
     return quotes.filter((q) => q.difficulty === 'medium' || q.difficulty === 'hard');
   }
-  if (difficultyMode === 'hardcore') {
+  if (difficultyMode === 'taira') {
     return quotes.filter((q) => q.difficulty === 'hard');
   }
   return quotes;
@@ -68,6 +73,7 @@ function buildEpisodeTitleMap(episodes = []) {
 
 export async function mount(container, { show, game, showData, storage, ui }) {
   const allQuotes = await loadLocalJson(`./data/${show.id}/quotes.json`);
+  const quotesById = new Map(allQuotes.map((q) => [q.id, q]));
   const portraitMap = buildPortraitMap(showData?.cast || []);
   const episodeTitleMap = buildEpisodeTitleMap(showData?.episodes || []);
 
@@ -78,6 +84,7 @@ export async function mount(container, { show, game, showData, storage, ui }) {
 
   let difficultyMode = 'all';
   let deck = [];
+  let usedQuoteIds = [];
   let currentQuote = null;
   let score = 0;
   let lives = MAX_LIVES;
@@ -95,31 +102,88 @@ export async function mount(container, { show, game, showData, storage, ui }) {
     return storage.getGameStats(show.id, game.id);
   }
 
+  function persistSession() {
+    if (phase === 'gameover' || !currentQuote) {
+      storage.clearGameSession(show.id, game.id);
+      return;
+    }
+    storage.saveGameSession(show.id, game.id, {
+      difficultyMode,
+      score,
+      lives,
+      streak,
+      bestStreak,
+      correctCount,
+      answeredCount,
+      currentQuoteId: currentQuote.id,
+      usedQuoteIds: usedQuoteIds.slice(-400),
+      hintUsed,
+      phase,
+      lastAnswer,
+    });
+  }
+
   function refillDeck() {
     const pool = filterQuotesByMode(allQuotes, difficultyMode);
-    deck = shuffle(pool);
+    const usedSet = new Set(usedQuoteIds);
+    const remaining = pool.filter((q) => !usedSet.has(q.id));
+    if (remaining.length > 0) {
+      deck = shuffle(remaining);
+    } else {
+      usedQuoteIds = [];
+      deck = shuffle(pool);
+    }
   }
 
   function drawNextQuote() {
     if (deck.length === 0) refillDeck();
     currentQuote = deck.pop() || null;
+    if (currentQuote && !usedQuoteIds.includes(currentQuote.id)) {
+      usedQuoteIds.push(currentQuote.id);
+    }
     hintUsed = false;
     phase = 'playing';
     lastAnswer = null;
+    persistSession();
   }
 
   function startNewRun(newDifficulty = difficultyMode) {
-    difficultyMode = newDifficulty;
+    difficultyMode = newDifficulty === 'hardcore' ? 'taira' : newDifficulty;
     score = 0;
     lives = MAX_LIVES;
     streak = 0;
     bestStreak = 0;
     correctCount = 0;
     answeredCount = 0;
+    usedQuoteIds = [];
+    deck = [];
     savedResult = null;
+    storage.clearGameSession(show.id, game.id);
     refillDeck();
     drawNextQuote();
     render();
+  }
+
+  function tryRestoreSession() {
+    const saved = storage.loadGameSession(show.id, game.id);
+    if (!saved || !saved.currentQuoteId) return false;
+    const restoredQuote = quotesById.get(saved.currentQuoteId);
+    if (!restoredQuote) return false;
+
+    difficultyMode = saved.difficultyMode === 'hardcore' ? 'taira' : saved.difficultyMode || 'all';
+    score = Number(saved.score) || 0;
+    lives = Math.max(0, Math.min(MAX_LIVES, Number(saved.lives) ?? MAX_LIVES));
+    streak = Number(saved.streak) || 0;
+    bestStreak = Number(saved.bestStreak) || 0;
+    correctCount = Number(saved.correctCount) || 0;
+    answeredCount = Number(saved.answeredCount) || 0;
+    usedQuoteIds = Array.isArray(saved.usedQuoteIds) ? saved.usedQuoteIds : [restoredQuote.id];
+    currentQuote = restoredQuote;
+    hintUsed = Boolean(saved.hintUsed);
+    phase = saved.phase === 'answered' ? 'answered' : 'playing';
+    lastAnswer = saved.lastAnswer || null;
+    refillDeck();
+    return true;
   }
 
   function handleGuess(characterId, triggerEl) {
@@ -132,23 +196,22 @@ export async function mount(container, { show, game, showData, storage, ui }) {
       correctCount += 1;
       streak += 1;
       bestStreak = Math.max(bestStreak, streak);
-      const combo = Math.min(5, Math.max(1, streak));
-      const modeMultiplier = difficultyMode === 'hardcore' ? 1.5 : 1;
-      const basePoints = hintUsed ? 50 : 100;
-      const earnedPoints = Math.round(basePoints * combo * modeMultiplier);
+      const earnedPoints = hintUsed ? 50 : 100;
       score += earnedPoints;
-      lastAnswer = { pickedId: characterId, isCorrect: true, earnedPoints, combo };
+      lastAnswer = { pickedId: characterId, isCorrect: true, earnedPoints };
+      storage.syncLiveHighScore(show.id, game.id, { score, bestStreak });
       if (streak > 0 && streak % 5 === 0) {
         ui.triggerMiniConfetti(triggerEl);
-        ui.showToast(`☕ ${streak}er-Streak! Combo x${combo}!`, 'success');
+        ui.showToast(`☕ ${streak}er-Streak! Stark!`, 'success');
       }
     } else {
       streak = 0;
       lives = Math.max(0, lives - 1);
-      lastAnswer = { pickedId: characterId, isCorrect: false, earnedPoints: 0, combo: 1 };
+      lastAnswer = { pickedId: characterId, isCorrect: false, earnedPoints: 0 };
     }
 
     phase = 'answered';
+    persistSession();
     render();
   }
 
@@ -156,6 +219,7 @@ export async function mount(container, { show, game, showData, storage, ui }) {
     if (phase !== 'answered') return;
     if (lives <= 0) {
       phase = 'gameover';
+      storage.clearGameSession(show.id, game.id);
       savedResult = storage.recordGameResult(show.id, game.id, {
         score,
         bestStreak,
@@ -175,6 +239,7 @@ export async function mount(container, { show, game, showData, storage, ui }) {
   function handleKeyDown(event) {
     if (destroyed) return;
     if (event.metaKey || event.ctrlKey || event.altKey) return;
+    if (event.target && (event.target.tagName === 'INPUT' || event.target.tagName === 'TEXTAREA')) return;
 
     if (phase === 'playing') {
       const idx = Number(event.key) - 1;
@@ -188,6 +253,7 @@ export async function mount(container, { show, game, showData, storage, ui }) {
       if (event.key.toLowerCase() === 'h' && !hintUsed) {
         event.preventDefault();
         hintUsed = true;
+        persistSession();
         render();
       }
       return;
@@ -264,7 +330,6 @@ export async function mount(container, { show, game, showData, storage, ui }) {
   function render() {
     if (destroyed) return;
     const stats = getStats();
-    const combo = Math.min(5, Math.max(1, streak));
     const displayHigh = Math.max(stats.highScore, score);
     const diffBadge = currentQuote ? getDifficultyLabel(currentQuote.difficulty) : null;
     const speakerMeta = currentQuote
@@ -283,9 +348,9 @@ export async function mount(container, { show, game, showData, storage, ui }) {
     ).join('');
 
     const hudHtml = `
-      <div class="game-hud" aria-label="Spielstatus">
+      <div class="game-hud game-hud-compact" aria-label="Spielstatus">
         <div class="hud-box">
-          <span class="hud-label">Kaffee-Leben</span>
+          <span class="hud-label">Leben</span>
           <div class="hud-value">${ui.renderCoffeeLives(lives, MAX_LIVES)}</div>
         </div>
         <div class="hud-box">
@@ -294,10 +359,7 @@ export async function mount(container, { show, game, showData, storage, ui }) {
         </div>
         <div class="hud-box">
           <span class="hud-label">Streak</span>
-          <div class="hud-value">
-            <span>${streak}</span>
-            ${streak >= 2 ? `<span class="combo-badge">x${combo}</span>` : ''}
-          </div>
+          <div class="hud-value">${streak}</div>
         </div>
         <div class="hud-box">
           <span class="hud-label">Highscore</span>
@@ -311,7 +373,7 @@ export async function mount(container, { show, game, showData, storage, ui }) {
       bodyHtml = renderSummary();
     } else if (currentQuote) {
       const charactersHtml = CHARACTERS.map((char, index) => {
-        const classes = ['character-btn'];
+        const classes = ['character-btn', 'character-btn-compact'];
         if (phase === 'answered' && lastAnswer) {
           if (char.id === currentQuote.speaker) {
             classes.push('is-correct');
@@ -340,14 +402,15 @@ export async function mount(container, { show, game, showData, storage, ui }) {
       const epRef = currentQuote.episode
         ? `Staffel ${currentQuote.season}, Folge ${currentQuote.episode}${epTitle ? ` — „${epTitle}“` : ''}`
         : `Staffel ${currentQuote.season}`;
-      const hintText = currentQuote.source === 'transcript' && epTitle
-        ? `Folge: „${epTitle}“ (Staffel ${currentQuote.season}, Folge ${currentQuote.episode})`
-        : `${epRef}: ${currentQuote.context}`;
+      const hintText =
+        currentQuote.source === 'transcript' && epTitle
+          ? `Folge: „${epTitle}“ (Staffel ${currentQuote.season}, Folge ${currentQuote.episode})`
+          : `${epRef}: ${currentQuote.context}`;
 
       const hintAreaHtml = hintUsed
         ? `<div class="quote-hint-box">💡 ${escapeHtml(hintText)}</div>`
         : phase === 'playing'
-          ? `<button type="button" class="btn btn-secondary btn-sm" id="hint-btn">💡 Szene-Tipp (halbe Punkte)</button>`
+          ? `<button type="button" class="btn btn-secondary btn-sm" id="hint-btn">💡 Tipp (50 Pkt.)</button>`
           : '';
 
       const feedbackHtml =
@@ -380,39 +443,44 @@ export async function mount(container, { show, game, showData, storage, ui }) {
           : '';
 
       bodyHtml = `
-        <section class="quote-note-card">
-          <div class="quote-note-tape" aria-hidden="true"></div>
-          <div class="quote-note-meta">
-            <span class="pill pill-yellow">Central Perk Notizzettel</span>
-            <span class="pill ${diffBadge.cls}">${escapeHtml(diffBadge.text)}</span>
-          </div>
-          <blockquote class="quote-text">“${escapeHtml(currentQuote.quote)}”</blockquote>
-          <div class="quote-hint-area">
-            ${hintAreaHtml}
-          </div>
-        </section>
+        <div class="who-play-grid">
+          <section class="quote-note-card quote-note-torn">
+            <div class="quote-note-tape" aria-hidden="true"></div>
+            <div class="quote-pad-header">
+              <span class="quote-pad-brand">Central Perk</span>
+              <span class="pill ${diffBadge.cls}" style="font-size: 0.72rem; padding: 0.16rem 0.55rem;">${escapeHtml(diffBadge.text)}</span>
+            </div>
+            <blockquote class="quote-text quote-text-compact">“${escapeHtml(currentQuote.quote)}”</blockquote>
+            <div class="quote-hint-area">
+              ${hintAreaHtml}
+            </div>
+          </section>
 
-        <section class="characters-grid" aria-label="Charakter wählen">
-          ${charactersHtml}
-        </section>
+          <section class="characters-grid characters-grid-side" aria-label="Charakter wählen">
+            ${charactersHtml}
+          </section>
+        </div>
 
         ${feedbackHtml}
 
         <p class="keyboard-hint">
-          Tipp: <kbd>1</kbd>–<kbd>6</kbd> wählt direkt den Charakter · <kbd>H</kbd> für Tipp · <kbd>Enter</kbd> für weiter
+          Tipp: <kbd>1</kbd>–<kbd>6</kbd> Charakter · <kbd>H</kbd> Tipp · <kbd>Enter</kbd> weiter
         </p>
       `;
     }
 
     container.innerHTML = `
-      <div class="game-stage">
+      <div class="game-stage game-stage-wide">
         <div class="game-topbar">
           <div class="game-title-block">
             <h1>☕ Who Said It?</h1>
             <p>${allQuotes.length} Zitate · Wer aus der Clique hat diesen Satz rausgehauen?</p>
           </div>
-          <div class="mode-pills" role="group" aria-label="Schwierigkeit wählen">
-            ${pillsHtml}
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem;">
+            <div class="mode-pills" role="group" aria-label="Schwierigkeit wählen">
+              ${pillsHtml}
+            </div>
+            ${answeredCount > 0 && phase !== 'gameover' ? '<button type="button" class="btn btn-secondary btn-sm" id="restart-run-btn" title="Neue Runde starten">Neu starten</button>' : ''}
           </div>
         </div>
         ${hudHtml}
@@ -420,7 +488,7 @@ export async function mount(container, { show, game, showData, storage, ui }) {
       </div>
     `;
 
-    // Wire image error fallbacks cleanly (no inline onerror handlers)
+    // Wire image error fallbacks cleanly
     container.querySelectorAll('img[data-fallback-initial]').forEach((img) => {
       img.addEventListener(
         'error',
@@ -438,7 +506,6 @@ export async function mount(container, { show, game, showData, storage, ui }) {
       );
     });
 
-    // Difficulty buttons
     container.querySelectorAll('[data-diff]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const nextDiff = btn.getAttribute('data-diff');
@@ -448,26 +515,30 @@ export async function mount(container, { show, game, showData, storage, ui }) {
       });
     });
 
-    // Character guess buttons
     container.querySelectorAll('[data-char-id]').forEach((btn) => {
       btn.addEventListener('click', () => {
         handleGuess(btn.getAttribute('data-char-id'), btn);
       });
     });
 
-    // Hint button
     container.querySelector('#hint-btn')?.addEventListener('click', () => {
       hintUsed = true;
+      persistSession();
       render();
     });
 
-    // Next / Play again
+    container.querySelector('#restart-run-btn')?.addEventListener('click', () => startNewRun());
     container.querySelector('#next-quote-btn')?.addEventListener('click', handleNext);
     container.querySelector('#play-again-btn')?.addEventListener('click', () => startNewRun());
   }
 
   window.addEventListener('keydown', handleKeyDown);
-  startNewRun('all');
+  if (tryRestoreSession()) {
+    render();
+    ui.showToast('Laufende Runde fortgesetzt! ☕');
+  } else {
+    startNewRun('all');
+  }
 
   return {
     unmount() {

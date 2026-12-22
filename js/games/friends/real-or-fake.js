@@ -1,6 +1,10 @@
 /**
- * Game #5: "Echt oder erfunden? – The One Where…"
- * Pits real TVMaze episodes against curated 90s-authentic fake episode titles.
+ * Game #2: "Echt oder erfunden? – The One Where…"
+ * Upgrades:
+ * - 234 real "The One…" episodes vs. 234 verified 90s-authentic fake titles (1:1 balance!)
+ * - Clean flat scoring (+100 pts per right answer, no combo/streak bonus points)
+ * - HUD label "Leben"
+ * - Auto-saved resumable sessions + live Highscore sync
  */
 
 import { loadLocalJson } from '../../core/tvmaze.js';
@@ -24,21 +28,23 @@ const SPRINT_ROUNDS = 10;
 export async function mount(container, { show, game, showData, storage, ui }) {
   const rawFakes = await loadLocalJson(`./data/${show.id}/fake-titles.json`);
 
-  // Keep real episodes starting with "The One" so "The Pilot" doesn't give itself away
   const allRealEpisodes = (showData?.episodes || []).filter(
     (ep) => ep?.name && /^the one\b/i.test(ep.name.trim())
   );
   const realNormalizedSet = new Set(allRealEpisodes.map((ep) => normalizeTitle(ep.name)));
+  const realById = new Map(allRealEpisodes.map((ep) => [ep.id, ep]));
 
-  // Guarantee zero accidental collisions between fake titles and live TVMaze episodes
   const allFakeTitles = (Array.isArray(rawFakes) ? rawFakes : []).filter(
     (item) => item?.title && !realNormalizedSet.has(normalizeTitle(item.title))
   );
+  const fakeById = new Map(allFakeTitles.map((f) => [f.id, f]));
 
   let mode = 'endless'; // 'endless' | 'sprint'
   let realDeck = [];
   let fakeDeck = [];
-  let currentCard = null; // { isReal, title, episode?, gag? }
+  let usedRealIds = [];
+  let usedFakeIds = [];
+  let currentCard = null; // { isReal, id, title, episode?, gag? }
   let consecutiveSameType = 0;
   let lastType = null;
 
@@ -57,12 +63,49 @@ export async function mount(container, { show, game, showData, storage, ui }) {
     return storage.getGameStats(show.id, game.id);
   }
 
+  function persistSession() {
+    if (phase === 'gameover' || !currentCard) {
+      storage.clearGameSession(show.id, game.id);
+      return;
+    }
+    storage.saveGameSession(show.id, game.id, {
+      mode,
+      score,
+      lives,
+      streak,
+      bestStreak,
+      correctCount,
+      answeredCount,
+      currentCardRef: { isReal: currentCard.isReal, id: currentCard.id },
+      usedRealIds: usedRealIds.slice(-300),
+      usedFakeIds: usedFakeIds.slice(-300),
+      consecutiveSameType,
+      lastType,
+      phase,
+      lastAnswer,
+    });
+  }
+
   function refillRealDeck() {
-    realDeck = shuffle(allRealEpisodes);
+    const usedSet = new Set(usedRealIds);
+    const remaining = allRealEpisodes.filter((ep) => !usedSet.has(ep.id));
+    if (remaining.length > 0) {
+      realDeck = shuffle(remaining);
+    } else {
+      usedRealIds = [];
+      realDeck = shuffle(allRealEpisodes);
+    }
   }
 
   function refillFakeDeck() {
-    fakeDeck = shuffle(allFakeTitles);
+    const usedSet = new Set(usedFakeIds);
+    const remaining = allFakeTitles.filter((f) => !usedSet.has(f.id));
+    if (remaining.length > 0) {
+      fakeDeck = shuffle(remaining);
+    } else {
+      usedFakeIds = [];
+      fakeDeck = shuffle(allFakeTitles);
+    }
   }
 
   function pickNextType() {
@@ -87,16 +130,20 @@ export async function mount(container, { show, game, showData, storage, ui }) {
     if (isReal) {
       if (realDeck.length === 0) refillRealDeck();
       const episode = realDeck.pop();
+      if (!usedRealIds.includes(episode.id)) usedRealIds.push(episode.id);
       currentCard = {
         isReal: true,
+        id: episode.id,
         title: episode.name,
         episode,
       };
     } else {
       if (fakeDeck.length === 0) refillFakeDeck();
       const fake = fakeDeck.pop();
+      if (!usedFakeIds.includes(fake.id)) usedFakeIds.push(fake.id);
       currentCard = {
         isReal: false,
+        id: fake.id,
         title: fake.title,
         gag: fake.gag,
       };
@@ -104,6 +151,7 @@ export async function mount(container, { show, game, showData, storage, ui }) {
 
     phase = 'playing';
     lastAnswer = null;
+    persistSession();
   }
 
   function startNewRun(newMode = mode) {
@@ -116,15 +164,54 @@ export async function mount(container, { show, game, showData, storage, ui }) {
     answeredCount = 0;
     consecutiveSameType = 0;
     lastType = null;
+    usedRealIds = [];
+    usedFakeIds = [];
+    realDeck = [];
+    fakeDeck = [];
     savedResult = null;
+    storage.clearGameSession(show.id, game.id);
     refillRealDeck();
     refillFakeDeck();
     drawNextCard();
     render();
   }
 
+  function tryRestoreSession() {
+    const saved = storage.loadGameSession(show.id, game.id);
+    const ref = saved?.currentCardRef;
+    if (!saved || !ref) return false;
+
+    if (ref.isReal) {
+      const ep = realById.get(ref.id);
+      if (!ep) return false;
+      currentCard = { isReal: true, id: ep.id, title: ep.name, episode: ep };
+    } else {
+      const fake = fakeById.get(ref.id);
+      if (!fake) return false;
+      currentCard = { isReal: false, id: fake.id, title: fake.title, gag: fake.gag };
+    }
+
+    mode = saved.mode === 'sprint' ? 'sprint' : 'endless';
+    score = Number(saved.score) || 0;
+    lives = Math.max(0, Math.min(MAX_LIVES, Number(saved.lives) ?? MAX_LIVES));
+    streak = Number(saved.streak) || 0;
+    bestStreak = Number(saved.bestStreak) || 0;
+    correctCount = Number(saved.correctCount) || 0;
+    answeredCount = Number(saved.answeredCount) || 0;
+    usedRealIds = Array.isArray(saved.usedRealIds) ? saved.usedRealIds : [];
+    usedFakeIds = Array.isArray(saved.usedFakeIds) ? saved.usedFakeIds : [];
+    consecutiveSameType = Number(saved.consecutiveSameType) || 1;
+    lastType = typeof saved.lastType === 'boolean' ? saved.lastType : ref.isReal;
+    phase = saved.phase === 'answered' ? 'answered' : 'playing';
+    lastAnswer = saved.lastAnswer || null;
+    refillRealDeck();
+    refillFakeDeck();
+    return true;
+  }
+
   function finishRun() {
     phase = 'gameover';
+    storage.clearGameSession(show.id, game.id);
     savedResult = storage.recordGameResult(show.id, game.id, {
       score,
       bestStreak,
@@ -147,10 +234,10 @@ export async function mount(container, { show, game, showData, storage, ui }) {
       correctCount += 1;
       streak += 1;
       bestStreak = Math.max(bestStreak, streak);
-      const streakBonus = streak >= 3 ? Math.min(100, (streak - 2) * 25) : 0;
-      const earnedPoints = 100 + streakBonus;
+      const earnedPoints = 100;
       score += earnedPoints;
-      lastAnswer = { pickedReal, isCorrect: true, earnedPoints, streakBonus };
+      lastAnswer = { pickedReal, isCorrect: true, earnedPoints };
+      storage.syncLiveHighScore(show.id, game.id, { score, bestStreak });
       if (streak > 0 && streak % 5 === 0) {
         ui.triggerMiniConfetti(triggerEl);
         ui.showToast(`🔥 ${streak}er-Streak! Weiter so!`, 'success');
@@ -160,10 +247,11 @@ export async function mount(container, { show, game, showData, storage, ui }) {
       if (mode === 'endless') {
         lives = Math.max(0, lives - 1);
       }
-      lastAnswer = { pickedReal, isCorrect: false, earnedPoints: 0, streakBonus: 0 };
+      lastAnswer = { pickedReal, isCorrect: false, earnedPoints: 0 };
     }
 
     phase = 'answered';
+    persistSession();
     render();
   }
 
@@ -184,6 +272,7 @@ export async function mount(container, { show, game, showData, storage, ui }) {
   function handleKeyDown(event) {
     if (destroyed) return;
     if (event.metaKey || event.ctrlKey || event.altKey) return;
+    if (event.target && (event.target.tagName === 'INPUT' || event.target.tagName === 'TEXTAREA')) return;
 
     const key = event.key.toLowerCase();
     if (phase === 'playing') {
@@ -315,7 +404,7 @@ export async function mount(container, { show, game, showData, storage, ui }) {
     const hudHtml = `
       <div class="game-hud" aria-label="Spielstatus">
         <div class="hud-box">
-          <span class="hud-label">${mode === 'sprint' ? 'Runde' : 'Kaffee-Leben'}</span>
+          <span class="hud-label">${mode === 'sprint' ? 'Runde' : 'Leben'}</span>
           <div class="hud-value">${roundDisplay}</div>
         </div>
         <div class="hud-box">
@@ -359,11 +448,7 @@ export async function mount(container, { show, game, showData, storage, ui }) {
             <section class="feedback-card ${lastAnswer.isCorrect ? 'is-correct' : 'is-wrong'}" aria-live="polite">
               <div class="feedback-head">
                 <div class="feedback-verdict">
-                  ${
-                    lastAnswer.isCorrect
-                      ? `Richtig! +${lastAnswer.earnedPoints} Punkte${lastAnswer.streakBonus ? ` (inkl. +${lastAnswer.streakBonus} Streak-Bonus)` : ''}`
-                      : 'Daneben!'
-                  }
+                  ${lastAnswer.isCorrect ? `Richtig! +${lastAnswer.earnedPoints} Punkte` : 'Daneben!'}
                 </div>
                 <span class="pill ${currentCard.isReal ? 'pill-green' : 'pill-red'}">
                   ${currentCard.isReal ? 'War echt' : 'War erfunden'}
@@ -423,10 +508,13 @@ export async function mount(container, { show, game, showData, storage, ui }) {
         <div class="game-topbar">
           <div class="game-title-block">
             <h1>📺 Echt oder erfunden?</h1>
-            <p>Alle ${allRealEpisodes.length} „The One…“-Episoden gegen fiese 90s-Fakes.</p>
+            <p>${allRealEpisodes.length} echte „The One…“-Folgen gegen ${allFakeTitles.length} 90s-Fakes.</p>
           </div>
-          <div class="mode-pills" role="group" aria-label="Spielmodus wählen">
-            ${modePillsHtml}
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem;">
+            <div class="mode-pills" role="group" aria-label="Spielmodus wählen">
+              ${modePillsHtml}
+            </div>
+            ${answeredCount > 0 && phase !== 'gameover' ? '<button type="button" class="btn btn-secondary btn-sm" id="restart-run-btn" title="Neue Runde starten">Neu starten</button>' : ''}
           </div>
         </div>
         ${hudHtml}
@@ -434,7 +522,6 @@ export async function mount(container, { show, game, showData, storage, ui }) {
       </div>
     `;
 
-    // Safe Polaroid image error fallback
     container.querySelectorAll('img[data-fallback-code]').forEach((img) => {
       img.addEventListener(
         'error',
@@ -464,12 +551,18 @@ export async function mount(container, { show, game, showData, storage, ui }) {
     container.querySelector('#btn-pick-fake')?.addEventListener('click', (e) => {
       handleGuess(false, e.currentTarget);
     });
+    container.querySelector('#restart-run-btn')?.addEventListener('click', () => startNewRun());
     container.querySelector('#next-episode-btn')?.addEventListener('click', handleNext);
     container.querySelector('#play-again-btn')?.addEventListener('click', () => startNewRun());
   }
 
   window.addEventListener('keydown', handleKeyDown);
-  startNewRun('endless');
+  if (tryRestoreSession()) {
+    render();
+    ui.showToast('Laufende Runde fortgesetzt! 📺');
+  } else {
+    startNewRun('endless');
+  }
 
   return {
     unmount() {

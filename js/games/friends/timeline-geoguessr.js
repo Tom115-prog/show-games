@@ -1,7 +1,9 @@
 /**
  * Game #4: "Friends-GeoGuessr" (5-Round Timeline Pin)
- * Crisp episode still per round -> place 1 pin on the 10-season / 236-episode timeline.
- * Up to 1,000 points per round (5,000 max), with dual-pin distance reveal.
+ * Upgrades:
+ * - Auto-saved resumable sessions per player
+ * - Live Highscore sync during active runs
+ * - "Neue Runde" restart button
  */
 
 import { createFairEpisodeDeck, loadImagePool, pickFairRoundItems } from '../../core/imagePool.js';
@@ -60,6 +62,37 @@ export async function mount(container, { show, game, showData, storage, ui }) {
     return storage.getGameStats(show.id, game.id);
   }
 
+  function persistSession() {
+    if (phase === 'summary' || roundItems.length === 0) {
+      storage.clearGameSession(show.id, game.id);
+      return;
+    }
+    storage.saveGameSession(show.id, game.id, {
+      roundRefs: roundItems.map((it) => ({
+        season: it.episode.season,
+        number: it.episode.number,
+        thumbUrl: it.thumbUrl,
+        fullUrl: it.fullUrl,
+        source: it.source,
+      })),
+      roundIndex,
+      pinAbs,
+      totalScore,
+      closeStreak,
+      bestCloseStreak,
+      closeHits,
+      roundResults: roundResults.map((r) => ({
+        guessSeason: r.guessEp.season,
+        guessNumber: r.guessEp.number,
+        targetSeason: r.targetEp.season,
+        targetNumber: r.targetEp.number,
+        distance: r.distance,
+        points: r.points,
+      })),
+      phase,
+    });
+  }
+
   function startNewGame() {
     roundItems = pickFairRoundItems(episodesWithImages, Math.min(TOTAL_ROUNDS, episodesWithImages.length));
     roundIndex = 0;
@@ -71,7 +104,52 @@ export async function mount(container, { show, game, showData, storage, ui }) {
     roundResults = [];
     phase = 'playing';
     lastSavedResult = null;
+    storage.clearGameSession(show.id, game.id);
+    persistSession();
     render();
+  }
+
+  function tryRestoreSession() {
+    const saved = storage.loadGameSession(show.id, game.id);
+    if (!saved || !Array.isArray(saved.roundRefs) || saved.roundRefs.length === 0) return false;
+
+    const restoredItems = [];
+    for (const ref of saved.roundRefs) {
+      const ep = index.getEpisode(ref.season, ref.number);
+      if (!ep) return false;
+      restoredItems.push({
+        episode: ep,
+        thumbUrl: ref.thumbUrl || ep.image || ep.imageOriginal,
+        fullUrl: ref.fullUrl || ep.imageOriginal || ep.image,
+        source: ref.source || 'tvmaze',
+      });
+    }
+
+    const restoredResults = [];
+    if (Array.isArray(saved.roundResults)) {
+      for (const rr of saved.roundResults) {
+        const gEp = index.getEpisode(rr.guessSeason, rr.guessNumber);
+        const tEp = index.getEpisode(rr.targetSeason, rr.targetNumber);
+        if (!gEp || !tEp) return false;
+        restoredResults.push({
+          guessEp: gEp,
+          targetEp: tEp,
+          distance: Number(rr.distance) || 0,
+          points: Number(rr.points) || 0,
+        });
+      }
+    }
+
+    roundItems = restoredItems;
+    roundIndex = Math.max(0, Math.min(restoredItems.length - 1, Number(saved.roundIndex) || 0));
+    pinAbs = Math.max(1, Math.min(index.total, Number(saved.pinAbs) || Math.round(index.total / 2)));
+    totalScore = Number(saved.totalScore) || 0;
+    closeStreak = Number(saved.closeStreak) || 0;
+    bestCloseStreak = Number(saved.bestCloseStreak) || 0;
+    closeHits = Number(saved.closeHits) || 0;
+    roundResults = restoredResults;
+    phase = saved.phase === 'revealed' && roundResults[roundIndex] ? 'revealed' : 'playing';
+    return true;
   }
 
   function updatePin(newAbs) {
@@ -106,8 +184,10 @@ export async function mount(container, { show, game, showData, storage, ui }) {
       closeStreak = 0;
     }
 
-    roundResults.push({ item, guessEp, targetEp, distance, points });
+    roundResults.push({ guessEp, targetEp, distance, points });
+    storage.syncLiveHighScore(show.id, game.id, { score: totalScore, bestStreak: bestCloseStreak });
     phase = 'revealed';
+    persistSession();
     render();
 
     if (distance <= 3) {
@@ -119,6 +199,7 @@ export async function mount(container, { show, game, showData, storage, ui }) {
     if (phase !== 'revealed') return;
     if (roundIndex + 1 >= roundItems.length) {
       phase = 'summary';
+      storage.clearGameSession(show.id, game.id);
       lastSavedResult = storage.recordGameResult(show.id, game.id, {
         score: totalScore,
         bestStreak: bestCloseStreak,
@@ -134,12 +215,14 @@ export async function mount(container, { show, game, showData, storage, ui }) {
     roundIndex += 1;
     pinAbs = Math.max(1, Math.round(index.total / 2));
     phase = 'playing';
+    persistSession();
     render();
   }
 
   function handleKeyDown(event) {
     if (destroyed) return;
     if (event.metaKey || event.ctrlKey || event.altKey) return;
+    if (event.target && (event.target.tagName === 'INPUT' || event.target.tagName === 'TEXTAREA')) return;
     if (phase === 'playing' && event.key === 'Enter') {
       event.preventDefault();
       lockPin();
@@ -374,7 +457,10 @@ export async function mount(container, { show, game, showData, storage, ui }) {
             <h1>📍 Friends-GeoGuessr</h1>
             <p>${counts.total} Szenenbilder · Wo auf dem Zeitstrahl gehört dieses Bild hin?</p>
           </div>
-          <span class="pill pill-yellow">Runde ${roundIndex + 1} / ${roundItems.length}</span>
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem;">
+            <span class="pill pill-yellow">Runde ${roundIndex + 1} / ${roundItems.length}</span>
+            ${(roundIndex > 0 || phase === 'revealed') ? '<button type="button" class="btn btn-secondary btn-sm" id="restart-run-btn">Neue Runde</button>' : ''}
+          </div>
         </div>
 
         ${hudHtml}
@@ -403,7 +489,7 @@ export async function mount(container, { show, game, showData, storage, ui }) {
       </div>
     `;
 
-    // Wire image error fallback (try thumbUrl first, then offer replacement episode)
+    // Wire image error fallback
     const geoImg = container.querySelector('.geo-img');
     geoImg?.addEventListener('error', () => {
       const triedThumb = geoImg.dataset.triedThumb === '1';
@@ -425,13 +511,13 @@ export async function mount(container, { show, game, showData, storage, ui }) {
           const replacement = fallbackDeck.nextExcluding(usedIds);
           if (replacement) {
             roundItems[roundIndex] = replacement;
+            persistSession();
             render();
           }
         });
       }
     });
 
-    // Wire season jump blocks
     container.querySelectorAll('.timeline-season-block[data-mid]').forEach((btn) => {
       btn.addEventListener('click', () => {
         updatePin(Number(btn.getAttribute('data-mid')));
@@ -446,10 +532,16 @@ export async function mount(container, { show, game, showData, storage, ui }) {
     container.querySelector('#geo-plus-btn')?.addEventListener('click', () => updatePin(pinAbs + 1));
     container.querySelector('#geo-lock-btn')?.addEventListener('click', lockPin);
     container.querySelector('#geo-next-btn')?.addEventListener('click', nextStep);
+    container.querySelector('#restart-run-btn')?.addEventListener('click', startNewGame);
   }
 
   window.addEventListener('keydown', handleKeyDown);
-  startNewGame();
+  if (tryRestoreSession()) {
+    render();
+    ui.showToast('Laufende Runde fortgesetzt! 📍');
+  } else {
+    startNewGame();
+  }
 
   return {
     unmount() {
