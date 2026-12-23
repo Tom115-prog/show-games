@@ -95,7 +95,7 @@
 /* Footer */
 .site-footer {
   border-top: 2px dashed #D3C0AA;
-  padding: 1.5rem 0 2rem;
+  padding: 1.5rem 0 calc(2rem + env(safe-area-inset-bottom, 0px));
   color: var(--ink-secondary);
   font-size: 0.86rem;
 }
@@ -593,14 +593,6 @@
 
   .show-card-soon {
     grid-column: span 6;
-  }
-
-  .games-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .games-upcoming-card {
-    grid-column: span 1;
   }
 }
 
@@ -1725,22 +1717,48 @@
   gap: 0.5rem;
 }
 
-@media (max-width: 980px) {
-  .show-showcase-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+/* ==========================================================================
+   iPad & Mobile Responsive Layout (Laptop >= 1025px stays unchanged!)
+   ========================================================================== */
+@media (max-width: 1024px) {
+  :root {
+    --container-max: 780px;
   }
-}
 
-@media (max-width: 720px) {
+  /* Stack all 3 shows & all games vertically for smooth scrolling */
   .show-showcase-grid {
     grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .games-grid {
+    grid-template-columns: 1fr;
+    gap: 1.1rem;
+  }
+
+  .games-upcoming-card,
+  .games-upcoming-card-single {
+    grid-column: span 1;
   }
 
   .show-banner-b99-inner,
   .show-banner-himym-inner {
+    padding: 1.5rem 1.6rem;
+  }
+
+  /* Prevent iOS Safari auto-zoom on input focus */
+  .player-name-input,
+  .player-rename-input {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 720px) {
+  .show-banner-b99-inner,
+  .show-banner-himym-inner {
     flex-direction: column;
     align-items: flex-start;
-    padding: 1.4rem;
+    padding: 1.35rem;
   }
 
   .preview-banner-art {
@@ -1755,5 +1773,97 @@
 
   .filmstrip-divider span:nth-child(n+8) {
     display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 0 0.9rem;
+  }
+
+  .header-inner {
+    min-height: 58px;
+    gap: 0.5rem;
+  }
+
+  .brand {
+    font-size: 1.05rem;
+    gap: 0.45rem;
+    min-width: 0;
+  }
+
+  .player-pill {
+    min-height: 36px;
+    padding: 0.2rem 0.65rem 0.2rem 0.3rem;
+    font-size: 0.8rem;
+    max-width: 145px;
+  }
+
+  .player-pill > span:nth-child(2) {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .nav-crumb {
+    padding: 0.3rem 0.6rem;
+    font-size: 0.8rem;
+    max-width: 155px;
+  }
+
+  .nav-crumb span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .hollywood-hero-inner {
+    padding: 1.4rem 1.05rem 1.55rem;
+  }
+
+  .show-banner {
+    padding: 1.25rem;
+  }
+
+  .himym-sign-top {
+    font-size: 0.72rem;
+    letter-spacing: 0.07em;
+    padding: 0.38rem 0.65rem;
+  }
+
+  .leaderboard-card {
+    padding: 1.15rem;
+  }
+
+  .leaderboard-tabs {
+    width: 100%;
+    border-radius: var(--radius-md);
+  }
+
+  .leaderboard-row {
+    padding: 0.55rem 0.7rem;
+    gap: 0.55rem;
+  }
+
+  .player-modal {
+    max-height: 90dvh;
+    overflow-y: auto;
+    padding: 1.25rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .preview-poster {
+    width: 86px;
+  }
+
+  .preview-side-emblem {
+    width: 72px;
+  }
+}
+
+@media (max-width: 420px) {
+  .player-add-row {
+    flex-direction: column;
   }
 }

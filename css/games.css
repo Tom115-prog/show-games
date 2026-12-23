@@ -1456,21 +1456,108 @@
   color: var(--ink-secondary);
 }
 
-@media (max-width: 860px) {
+/* Hide keyboard shortcut badges on touchscreens (laptop keeps them) */
+@media (hover: none) and (pointer: coarse) {
+  .keyboard-hint,
+  .character-key,
+  .plot-opt-key,
+  .choice-key {
+    display: none;
+  }
+}
+
+@media (max-width: 1024px) {
   .who-play-grid {
     grid-template-columns: 1fr;
   }
 
   .characters-grid-side,
-  .characters-grid-side.is-count-5,
-  .characters-grid-side.is-count-7 {
+  .characters-grid-side.is-count-5 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .characters-grid-side.is-count-7 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  /* Prevent iOS Safari auto-zoom on search focus */
+  .search-input {
+    font-size: 16px;
+  }
+
+  /* Larger touch-friendly timeline slider thumb */
+  .timeline-slider::-webkit-slider-thumb {
+    width: 34px;
+    height: 34px;
+  }
+
+  .timeline-slider::-moz-range-thumb {
+    width: 34px;
+    height: 34px;
   }
 }
 
 @media (max-width: 560px) {
-  .characters-grid-side {
+  .characters-grid-side,
+  .characters-grid-side.is-count-5,
+  .characters-grid-side.is-count-7 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .characters-grid-side.is-count-7 .character-btn-compact {
+    min-height: 96px;
+    padding: 0.6rem 0.45rem;
+  }
+
+  .characters-grid-side.is-count-7 .character-name {
+    font-size: 0.88rem;
+  }
+
+  .game-topbar > div:last-child {
+    width: 100%;
+  }
+
+  .mode-pills {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .mode-pill {
+    padding: 0.28rem 0.7rem;
+    font-size: 0.8rem;
+    min-height: 36px;
+  }
+
+  .timeline-season-block {
+    font-size: 0.68rem;
+    padding: 0;
+    min-height: 38px;
+  }
+
+  .timeline-result-wrap {
+    padding: 0 0.5rem;
+  }
+
+  .guess-row {
+    padding: 0.65rem 0.75rem;
+  }
+
+  .guess-row-clues .pill {
+    font-size: 0.74rem;
+    padding: 0.2rem 0.55rem;
+  }
+
+  .geo-recap-title strong {
+    white-space: normal;
+  }
+
+  .duel-actions {
+    gap: 0.45rem;
+  }
+
+  .duel-btn {
+    min-height: 46px;
+    font-size: 0.9rem;
   }
 }
 
@@ -1796,21 +1883,42 @@
   color: var(--ink-secondary);
 }
 
-@media (max-width: 740px) {
+@media (max-width: 900px) {
   .duel-grid {
     grid-template-columns: 1fr;
-    gap: 1.6rem;
+    gap: 0.75rem;
   }
 
   .duel-vs-badge {
-    width: 44px;
-    height: 44px;
-    font-size: 0.9rem;
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    margin: -1.1rem auto;
+    width: 46px;
+    height: 46px;
+    font-size: 0.92rem;
   }
 
-  .plot-options-grid,
+  .plot-options-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 740px) {
   .plot-mix-grid {
     grid-template-columns: 1fr;
+    gap: 1.15rem;
+  }
+
+  .plot-mix-col:last-child {
+    padding-top: 1rem;
+    border-top: 2px dashed var(--border-soft);
+  }
+
+  .mix-tile {
+    min-height: auto;
+    padding: 0.85rem 0.95rem;
   }
 }
 
